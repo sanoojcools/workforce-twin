@@ -76,6 +76,14 @@ class Conversion(unittest.TestCase):
         target = rebuilt.change(ps, st, pays, 2.5)
         self.assertAlmostEqual(rebuilt.implied_response(ps, st, pays, target), 2.5, places=3)
 
+    def test_gains_and_losses_learn_apart(self):
+        l = rebuilt.learn_by_direction([(1, 8), (1, 8), (-1, 1.2)])
+        self.assertGreater(l["gain"]["mu"], l["loss"]["mu"])
+        self.assertEqual(rebuilt.learn_by_direction([(1, 8)])["loss"], LEARNED)
+        c = OLD["rto_sp500"]
+        self.assertEqual(rebuilt.forecast(c, fake_runs(c, -30), l)["A"]["each_run"],
+                         rebuilt.forecast(c, fake_runs(c, -30), {**l, "gain": LEARNED})["A"]["each_run"])
+
     def test_range_holds_the_forecast_and_new_policies_stay_uncertain(self):
         c = OLD["rto_sp500"]; f = rebuilt.forecast(c, fake_runs(c, -6), LEARNED)["A"]
         self.assertTrue(f["range"][0] <= f["change"] <= f["range"][1])

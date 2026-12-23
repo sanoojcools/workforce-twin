@@ -76,7 +76,7 @@ def forecast(learned):
     missing = [v for v, r in out.items() if set(METHODS) - set(r)]
     if missing:
         raise SystemExit(f"no forecast from every method for {missing}")
-    FORECASTS.write_text(json.dumps({"version": rebuilt.VERSION, "learned": learned, "forecasts": out}, indent=1))
+    FORECASTS.write_text(json.dumps({"version": rebuilt.VERSION, "engine": rebuilt.ENGINE, "learned": learned, "forecasts": out}, indent=1))
     print(f"written {FORECASTS.name}: {len(out)} variants. Commit it before unsealing.")
 
 
@@ -186,8 +186,7 @@ if __name__ == "__main__":
     if c == "recognise" and not api_key():
         raise SystemExit("No API key.")
     if c == "forecast":
-        from .holdout import implied, runs_for
-        from .studies import OLD
-        forecast(rebuilt.learn_response([implied(x, runs_for(x, False)) for x in OLD]))
+        from .holdout import learned_all
+        forecast(learned_all())
     else:
         {"recognise": recognise, "unseal": unseal, "score": score}[c]()

@@ -28,6 +28,12 @@ def runs_for(cid, proxy):
     return out
 
 
+def halve_losses(runs):
+    """Stated losses count about double (Brown et al. 2024, average loss aversion 1.96). Tested, not used."""
+    return [{**r, "answers": [{"A": {**a["A"], "pay": a["A"]["pay"] / (1.96 if a["A"]["pay"] < 0 else 1)}} for a in r["answers"]]}
+            for r in runs]
+
+
 def implied(cid, runs):
     case, xs = OLD[cid], []
     base = sources.BASE_RATES[case["base"]]["rate"][1]
@@ -48,7 +54,21 @@ def learned_for(train, imp, variant):
     return rebuilt.learn_response([imp[c] for c in train])
 
 
-VARIANTS = ("published response, updated by the other studies", "published response only", "old studies only")
+def sign_of(runs):
+    """Does the change make the job better (+1) or worse (-1), according to the voices. Never the published result."""
+    return 1 if median(sum(p["weight"] * a["A"]["pay"] for p, a in zip(r["people"], r["answers"])) for r in runs) >= 0 else -1
+
+
+CHOSEN = "gains and losses learned apart"
+
+
+def learned_all():
+    """What the frozen twin uses: every old study, gains and losses apart."""
+    runs = {c: runs_for(c, False) for c in OLD}
+    return rebuilt.learn_by_direction([(sign_of(runs[c]), implied(c, runs[c])) for c in OLD])
+
+
+VARIANTS = (CHOSEN, "gains and losses apart, losses halved", "published response, updated by the other studies", "published response only", "old studies only")
 
 
 def main(argv=None):
@@ -63,8 +83,13 @@ def main(argv=None):
     for v in VARIANTS:
         table[v] = {}
         for held in OLD:
-            learned = learned_for([c for c in OLD if c != held], imp, v)
-            f = rebuilt.forecast(OLD[held], runs[held], learned)["A"]
+            train, use = [c for c in OLD if c != held], runs
+            if v in VARIANTS[:2]:
+                use = {c: halve_losses(r) for c, r in runs.items()} if v == VARIANTS[1] else runs
+                learned = rebuilt.learn_by_direction([(sign_of(use[c]), implied(c, use[c])) for c in train])
+            else:
+                learned = learned_for(train, imp, v)
+            f = rebuilt.forecast(OLD[held], use[held], learned)["A"]
             table[v][held] = {"forecast": f["change"], "range": f["range"], "truth": truth[held],
                               "error": abs(f["change"] - truth[held]) * 100,
                               "inside": f["range"][0] <= truth[held] <= f["range"][1],

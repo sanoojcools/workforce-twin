@@ -1,0 +1,396 @@
+{
+ "twin": "new",
+ "case": "fourday_uk",
+ "seed": 9,
+ "model": "claude-sonnet-5-5",
+ "effort": "low",
+ "via": "batch",
+ "version": "r1",
+ "answers": {
+  "43": {
+   "A": {
+    "pay": 9.0,
+    "feeling": 1.0,
+    "quote": "An extra day off every week is lovely, though I'll be a bit nervous about hitting the same output as a junior and it's only a trial.",
+    "what_changes": "Work about 5.5 fewer hours weekly, same pay, but must maintain output."
+   }
+  },
+  "2": {
+   "A": {
+    "pay": 9.0,
+    "feeling": 1.0,
+    "quote": "A free extra day off every week is great, though I'll have to be tighter on focus to keep output the same, and it's only a trial so far.",
+    "what_changes": "Work about 5.5 fewer hours weekly, same pay, same output expected."
+   }
+  },
+  "38": {
+   "A": {
+    "pay": 12.0,
+    "feeling": 2,
+    "quote": "An extra day off with no pay cut and no 87-minute commute each way is brilliant, even if I'll have to work a bit tighter to hit the same output.",
+    "what_changes": "Work about 32 hours over four days, same pay, same output expected."
+   }
+  },
+  "28": {
+   "A": {
+    "pay": 10.0,
+    "feeling": 1.0,
+    "quote": "An extra day off with no pay cut and no 71-minute commute each way is lovely, though I'm wary of cramming five days of work into four.",
+    "what_changes": "Work four days, about 32 hours, same pay, same output expected."
+   }
+  },
+  "5": {
+   "A": {
+    "pay": 8.0,
+    "feeling": 1.0,
+    "quote": "A free day every week is lovely, though I'll be squeezing the same work into fewer hours and hoping it doesn't get stressful.",
+    "what_changes": "Work about 32 hours over four days, same pay, same output expected"
+   }
+  },
+  "46": {
+   "A": {
+    "pay": 9.0,
+    "feeling": 1.0,
+    "quote": "A free day every week is great, though I'll have to see how we fit the same work into four days at month end.",
+    "what_changes": "One fewer working day weekly, 5.5 fewer hours, same pay, same output expected."
+   }
+  },
+  "29": {
+   "A": {
+    "pay": 12.0,
+    "feeling": 2,
+    "quote": "A free day every week with no commute is brilliant, even if I have to work a bit tighter to keep up.",
+    "what_changes": "One fewer working day and about 5.5 fewer hours, same pay, same output expected."
+   }
+  },
+  "23": {
+   "A": {
+    "pay": 9.0,
+    "feeling": 1.0,
+    "quote": "A free day every week is great, though as team lead I'll probably end up squeezing five days of work into four, so I'm not getting carried away.",
+    "what_changes": "Work about 32 hours over four days, same pay, same output expected."
+   }
+  },
+  "40": {
+   "A": {
+    "pay": 9.0,
+    "feeling": 1.0,
+    "quote": "An extra day off with no commute is lovely, though as director of operations I'll probably end up squeezing five days of worry into four.",
+    "what_changes": "Work about 32 hours over four days, same pay, same output expected"
+   }
+  },
+  "27": {
+   "A": {
+    "pay": 7.0,
+    "feeling": 1.0,
+    "quote": "A free day every week is lovely, but as the ops director I'll be the one making sure the output promise actually holds, so I'm not expecting it to be all upside.",
+    "what_changes": "Work 32 hours over four days, same pay, but I must keep output level."
+   }
+  },
+  "37": {
+   "A": {
+    "pay": 10.0,
+    "feeling": 1.0,
+    "quote": "A free day every week is brilliant, though I'll be a bit wary of cramming five days of work into four.",
+    "what_changes": "One extra day off weekly, 5.5 fewer hours, same pay, same output expected."
+   }
+  },
+  "42": {
+   "A": {
+    "pay": 9.0,
+    "feeling": 1.0,
+    "quote": "An extra day with my toddler and no commute is lovely, though squeezing the same output into four days will be tight, and I'm new and don't want to slip.",
+    "what_changes": "Work about 32 hours over four days, same pay, same output expected."
+   }
+  },
+  "4": {
+   "A": {
+    "pay": 12.0,
+    "feeling": 1.0,
+    "quote": "An extra day off every week without losing pay is great, though I'll be squeezing five days of finance work into four, especially around month-end.",
+    "what_changes": "Work about 32 hours over four days, same pay, same output expected."
+   }
+  },
+  "3": {
+   "A": {
+    "pay": 11.0,
+    "feeling": 2,
+    "quote": "An extra day off every week for the same money is brilliant, though I'll need to watch that the output commitment doesn't leave me squeezed into the four days.",
+    "what_changes": "Work about 32 hours over four days, same pay, same output expected."
+   }
+  },
+  "8": {
+   "A": {
+    "pay": 12.0,
+    "feeling": 1.0,
+    "quote": "An extra day off and no 81-minute commute twice is brilliant, though I'll be wary of cramming five days of finance work into four, especially at month-end.",
+    "what_changes": "Work about 32 hours over four days, same pay, same output expected."
+   }
+  },
+  "24": {
+   "A": {
+    "pay": 9.0,
+    "feeling": 1.0,
+    "quote": "An extra day off with no pay cut is lovely, though I'll have to be careful the same workload doesn't just get crammed into fewer hours.",
+    "what_changes": "Work four days, 32 hours, same pay, but must hold output steady."
+   }
+  },
+  "16": {
+   "A": {
+    "pay": 12.0,
+    "feeling": 2,
+    "quote": "An extra day off with the same pay is brilliant, even if I'm a bit more squeezed on the other four days.",
+    "what_changes": "Work about 32 hours over four days, same pay, same output expected."
+   }
+  },
+  "1": {
+   "A": {
+    "pay": 9.0,
+    "feeling": 1.0,
+    "quote": "An extra day off and no 128-minute commute that day is great, though squeezing the same work into four days might get tight around month-end.",
+    "what_changes": "Work about 32 hours over four days, same pay, same output expected"
+   }
+  },
+  "14": {
+   "A": {
+    "pay": 10.0,
+    "feeling": 1.5,
+    "quote": "An extra day to help with my parent and catch my breath is great, even if I'll have to squeeze the same work into four days.",
+    "what_changes": "One extra day off weekly, about 5.5 fewer hours, same pay, same output expected."
+   }
+  },
+  "36": {
+   "A": {
+    "pay": 10.0,
+    "feeling": 1.0,
+    "quote": "An extra day off every week for the same money is great, though I'm a bit wary of keeping output the same with less time.",
+    "what_changes": "Work about 5.5 fewer hours weekly, one extra day off, same pay, same output expected"
+   }
+  },
+  "45": {
+   "A": {
+    "pay": 10.0,
+    "feeling": 1.0,
+    "quote": "An extra day off every week is brilliant, though I'll be keeping an eye on whether the output target creeps up the pressure.",
+    "what_changes": "Work 32 hours over four days, same pay, same output expected"
+   }
+  },
+  "6": {
+   "A": {
+    "pay": 9.0,
+    "feeling": 1.0,
+    "quote": "An extra day a week for Mum's appointments and for catching my breath is great, as long as month-end doesn't get squeezed into four days.",
+    "what_changes": "Work about 5.5 fewer hours a week, same pay, same output expected."
+   }
+  },
+  "19": {
+   "A": {
+    "pay": 8.0,
+    "feeling": 1.0,
+    "quote": "An extra day off every week is great, though I'll have to be sharper to hit the same output, and it's only a trial for now.",
+    "what_changes": "Work four days, about 32 hours, same pay, same output expected."
+   }
+  },
+  "18": {
+   "A": {
+    "pay": 12.0,
+    "feeling": 2,
+    "quote": "An extra day with my toddler and no 2.5-hour commute is huge, even if I have to pack the same work into four days.",
+    "what_changes": "One fewer working day and commute, about 5.5 fewer hours, same pay, same output expected"
+   }
+  },
+  "9": {
+   "A": {
+    "pay": 9.0,
+    "feeling": 1.0,
+    "quote": "An extra day with the kids and no commute is lovely, but I'll be the one making sure the team still hits its numbers, so I'm not expecting it to be pure bliss.",
+    "what_changes": "Work about 32 hours over four days, same pay, but same output expected."
+   }
+  },
+  "33": {
+   "A": {
+    "pay": 9.0,
+    "feeling": 1.0,
+    "quote": "An extra day off every week is brilliant, though I'll be watching whether the same workload gets squeezed into fewer hours and leaves me frazzled.",
+    "what_changes": "Work about 32 hours over four days, same pay, same output expected"
+   }
+  },
+  "13": {
+   "A": {
+    "pay": 9.0,
+    "feeling": 1.0,
+    "quote": "An extra day with my toddler is great, though I'll have to work tighter to keep output up, especially around month-end.",
+    "what_changes": "One extra day off weekly, 5.5 fewer hours, same pay, same output expected."
+   }
+  },
+  "15": {
+   "A": {
+    "pay": 9.0,
+    "feeling": 1.0,
+    "quote": "An extra day with my toddler is brilliant, though I'm a bit wary of cramming the same workload into four days, and it's only a trial.",
+    "what_changes": "One extra day off weekly, 5.5 fewer hours, same pay, same output expected"
+   }
+  },
+  "12": {
+   "A": {
+    "pay": 11.0,
+    "feeling": 2,
+    "quote": "An extra day off with no pay cut, and if I'm in the office one day fewer I save nearly three hours of commuting, so I'd take that happily even if the workload gets a bit tighter.",
+    "what_changes": "Work about 32 hours over four days, same pay, same output expected."
+   }
+  },
+  "30": {
+   "A": {
+    "pay": 9.0,
+    "feeling": 1.5,
+    "quote": "An extra day off every week is brilliant, though I'll be a bit anxious about fitting the same testing into fewer hours.",
+    "what_changes": "Work about 32 hours over four days, same pay, same output expected."
+   }
+  },
+  "39": {
+   "A": {
+    "pay": 8.0,
+    "feeling": 1.0,
+    "quote": "An extra day to help with Mum and catch my breath is great, though I'll have to be sharper to keep the output up and it's only a trial.",
+    "what_changes": "Work about 32 hours over four days, same pay, same output expected"
+   }
+  },
+  "20": {
+   "A": {
+    "pay": 12.0,
+    "feeling": 1.0,
+    "quote": "A day back and no 146-minute commute is great, though I'll have to be tight on output as a manager, and I'm wary of what happens when the trial ends.",
+    "what_changes": "One fewer day each week, about 5.5 fewer hours, same pay, same output expected."
+   }
+  },
+  "32": {
+   "A": {
+    "pay": 9.0,
+    "feeling": 1.0,
+    "quote": "An extra day off every week is brilliant, though I'll be keeping an eye on whether the same workload gets squeezed into fewer hours.",
+    "what_changes": "Work 32 hours over four days, same pay, must keep output the same."
+   }
+  },
+  "7": {
+   "A": {
+    "pay": 10.0,
+    "feeling": 1.0,
+    "quote": "An extra day off with no pay cut, and no 2-hour commute that day, is lovely, though as team lead I'll probably end up squeezing five days of work into four.",
+    "what_changes": "One fewer working day (about 5.5 fewer hours) at same pay, same output expected."
+   }
+  },
+  "47": {
+   "A": {
+    "pay": 9.0,
+    "feeling": 1.0,
+    "quote": "An extra day with my daughter and getting life admin done sounds brilliant, though I'll be watching whether the workload really shrinks to fit, especially around month-end close.",
+    "what_changes": "Work about 32 hours over four days, same pay, same output expected."
+   }
+  },
+  "10": {
+   "A": {
+    "pay": 15.0,
+    "feeling": 2,
+    "quote": "Losing a 3-hour round trip every week plus a free day is huge, even if I have to squeeze the work into four days.",
+    "what_changes": "One fewer commute day and about 5.5 fewer hours, same pay, same output expected."
+   }
+  },
+  "11": {
+   "A": {
+    "pay": 7.0,
+    "feeling": 1.0,
+    "quote": "A day back every week is lovely, but as director of operations I'll probably end up squeezing five days of problems into four and still getting pinged on my day off.",
+    "what_changes": "Work about 32 hours over four days, same pay, same output expected."
+   }
+  },
+  "25": {
+   "A": {
+    "pay": 12.0,
+    "feeling": 2,
+    "quote": "A free day every week with the same pay is brilliant, even if the other four days get a bit busier and it's only a trial.",
+    "what_changes": "One fewer working day weekly, 5.5 fewer hours, same pay, same output expected."
+   }
+  },
+  "34": {
+   "A": {
+    "pay": 8.0,
+    "feeling": 1.0,
+    "quote": "An extra day with my kid and no pay cut is lovely, though I'm wary of cramming the same workload into four days and the trial ending in six months.",
+    "what_changes": "One extra day off weekly, 5.5 fewer hours, same pay, same output expected"
+   }
+  },
+  "31": {
+   "A": {
+    "pay": 9.0,
+    "feeling": 1.0,
+    "quote": "An extra day off every week is brilliant, though I'll be a bit nervous about squeezing the same testing into four days, and it's only a trial.",
+    "what_changes": "Work about 5.5 fewer hours weekly, same pay, but must keep output the same."
+   }
+  },
+  "21": {
+   "A": {
+    "pay": 9.0,
+    "feeling": 1.0,
+    "quote": "An extra day off every week is great, though as a manager I'll be the one making sure the team still hits the same output, so I won't get all of that time back.",
+    "what_changes": "Work about 32 hours over four days, same pay, but output must hold."
+   }
+  },
+  "26": {
+   "A": {
+    "pay": 9.0,
+    "feeling": 1.0,
+    "quote": "An extra day off every week with the same pay is great, though I'll have to be strict about getting the same work done in less time.",
+    "what_changes": "Work about 32 hours over four days, same pay, same output expected"
+   }
+  },
+  "41": {
+   "A": {
+    "pay": 9.0,
+    "feeling": 1.5,
+    "quote": "An extra day off every week is brilliant, though I'll have to be sharper to get the same work done in less time.",
+    "what_changes": "Work about 32 hours over four days, same pay, same output expected."
+   }
+  },
+  "22": {
+   "A": {
+    "pay": 9.0,
+    "feeling": 1.0,
+    "quote": "An extra day off every week is great, though I'll need to squeeze the same work into fewer hours and it's only a trial, so I'm not counting on it yet.",
+    "what_changes": "Work about 32 hours over four days, same pay, same output expected."
+   }
+  },
+  "35": {
+   "A": {
+    "pay": 12.0,
+    "feeling": 2,
+    "quote": "An extra day without that 85-minute commute each way is huge, even if the four days get a bit more intense.",
+    "what_changes": "Work four days, 32 hours, same pay, but must keep output the same."
+   }
+  },
+  "17": {
+   "A": {
+    "pay": 10.0,
+    "feeling": 2,
+    "quote": "Losing a day of that 74-minute commute each way and getting a long weekend every week is brilliant, even if the work gets a bit more intense.",
+    "what_changes": "One fewer day, about 5.5 fewer hours, same pay, same output expected."
+   }
+  },
+  "44": {
+   "A": {
+    "pay": 9.0,
+    "feeling": 1.0,
+    "quote": "An extra day with my toddler and no commute is brilliant, even if I'll have to work a bit tighter to keep our output up and the trial isn't permanent.",
+    "what_changes": "One extra day off weekly, 5.5 fewer hours, but must keep output same."
+   }
+  },
+  "0": {
+   "A": {
+    "pay": 9.0,
+    "feeling": 1.0,
+    "quote": "A day more with the kids is great, though as a manager I'll probably end up squeezing five days of work into four.",
+    "what_changes": "One extra day off weekly, same pay, but must hold output; trial only."
+   }
+  }
+ },
+ "expected": 48
+}

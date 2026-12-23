@@ -14,7 +14,8 @@ from statistics import NormalDist, median
 from . import sources
 from .population import AGE, NAMES, ROLES, TENURE
 
-VERSION = "r1"
+VERSION = "r1"                  # prompt and people. Change it with every prompt change; it also seeds who is drawn
+ENGINE = "e2"                   # worth-to-leaving conversion: e1 one response rate, e2 gains and losses learned apart
 SEEDS = (7, 8, 9)
 PER_STRATUM = 6                 # 8 groups x 6 = 48 voices, the same as the old twin
 SHARES = {"high": 0.20, "critical": 0.15, "options": 0.30}   # assumption unless the case overrides it
@@ -182,14 +183,16 @@ def leave_with_policy(start, pay, response):
     return 1 - math.exp(-hazard * (1 + pay / 100) ** -response)
 
 
-def _responses(ps, response, k, options_share):
-    weak = response / (options_share * k + 1 - options_share)   # average response over the workforce stays `response`
-    return [weak * k if p["options"] else weak for p in ps]
+def _responses(ps, response, k, options_share, pays=None):
+    """response: one rate, or (rate when the job gets better, rate when it gets worse)."""
+    scale = 1 / (options_share * k + 1 - options_share)         # average response over the workforce stays `response`
+    rate = (lambda i: response[0 if pays[i] >= 0 else 1]) if isinstance(response, tuple) else (lambda i: response)
+    return [rate(i) * scale * (k if p["options"] else 1) for i, p in enumerate(ps)]
 
 
 def change(ps, starts, pays, response, k=1.5, options_share=0.3, idx=None, keep=None):
     """Relative change in people leaving, for everyone or for the people `keep` selects."""
-    rs, before, after = _responses(ps, response, k, options_share), 0.0, 0.0
+    rs, before, after = _responses(ps, response, k, options_share, pays), 0.0, 0.0
     for i in idx if idx is not None else range(len(ps)):
         if keep and not keep(ps[i]):
             continue
@@ -226,6 +229,12 @@ def learn_response(implied):
     return {"mu": mu, "sd": math.sqrt(1 / prec + tau2), "n": len(xs)}
 
 
+def learn_by_direction(implied):
+    """implied: [(better_or_worse sign, response rate)]. Gains learn only from gains and losses only from losses.
+    Both start from the same published rate, so a direction with no old study falls back to it."""
+    return {name: learn_response([x for sign, x in implied if sign == want]) for name, want in (("gain", 1), ("loss", -1))}
+
+
 SEGMENTS = {
     "High performers": lambda p: p["high"], "Everyone else (performance)": lambda p: not p["high"],
     "Critical roles": lambda p: p["critical"], "Other roles": lambda p: not p["critical"],
@@ -243,7 +252,10 @@ def _q(xs, q):
 def forecast(case, runs, learned, recognised=None, draws=DRAWS):
     """runs: [{seed, people, answers}]. Returns, for each option: forecast, range, segments, feeling and trust flag."""
     low, mid, high = sources.BASE_RATES[case["base"]]["rate"]
-    n, e_mid = case.get("employees", 5000), math.exp(learned["mu"])
+    n = case.get("employees", 5000)
+    both = learned if "gain" in learned else {"gain": learned, "loss": learned}
+    rates = lambda z: tuple(math.exp(both[k]["mu"] + z * both[k]["sd"]) for k in ("gain", "loss"))
+    e_mid = rates(0)
     opt_share = {**SHARES, **case.get("shares", {})}["options"]
     ready = []
     for r in runs:
@@ -257,7 +269,7 @@ def forecast(case, runs, learned, recognised=None, draws=DRAWS):
     rng, sims = random.Random(f"range-{case['title']}"), []
     for _ in range(draws):
         r = rng.choice(ready)
-        sims.append((r, math.exp(rng.gauss(learned["mu"], learned["sd"])), rng.uniform(*sources.OPTIONS_RESPONSE["range"]),
+        sims.append((r, rates(rng.gauss(0, 1)), rng.uniform(*sources.OPTIONS_RESPONSE["range"]),
                      rng.gauss(0, NOISE_SD), rng.triangular(low, high, mid), [rng.randrange(len(r["ps"])) for _ in r["ps"]]))
     for o in options_of(case):
         oid = o["id"]

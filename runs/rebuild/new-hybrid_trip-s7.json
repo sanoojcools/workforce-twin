@@ -1,0 +1,388 @@
+{
+ "twin": "new",
+ "case": "hybrid_trip",
+ "seed": 7,
+ "model": "claude-sonnet-5-5",
+ "effort": "low",
+ "via": "batch",
+ "version": "r1",
+ "answers": {
+  "40": {
+   "A": {
+    "pay": 9.0,
+    "feeling": 1.0,
+    "quote": "Not commuting on Wednesdays and Fridays gives me my evenings and some extra sleep back, and that really matters to me.",
+    "what_changes": "Two fewer commute days weekly, saving about 6 hours of travel."
+   }
+  },
+  "36": {
+   "A": {
+    "pay": 4.0,
+    "feeling": 1.0,
+    "quote": "Two days without the commute is nice, but my commute is short anyway, so it's a small plus rather than a big deal.",
+    "what_changes": "Two days a week at home, saving about 76 minutes of commuting on those days."
+   }
+  },
+  "16": {
+   "A": {
+    "pay": 9.0,
+    "feeling": 1.0,
+    "quote": "Two days without nearly four hours on the metro is a real gain, and I still see the team three days a week.",
+    "what_changes": "Two fewer commute days weekly, saving about 3 hours each of those days"
+   }
+  },
+  "45": {
+   "A": {
+    "pay": 2.5,
+    "feeling": 1.0,
+    "quote": "Nice to have two days at home, but my commute is short anyway, so it's a small perk rather than a big deal.",
+    "what_changes": "Two WFH days; skip an 11-minute commute on those days."
+   }
+  },
+  "38": {
+   "A": {
+    "pay": 2.5,
+    "feeling": 1.0,
+    "quote": "Nice to have a couple of quieter days at home, but my commute is short, so it's a small perk rather than a big deal.",
+    "what_changes": "Two home days a week; saves only a 30-minute daily commute."
+   }
+  },
+  "27": {
+   "A": {
+    "pay": 3.0,
+    "feeling": 1.0,
+    "quote": "My commute is short so it's not huge, but being home two days with the little one is a nice bonus.",
+    "what_changes": "Two commute-free home days weekly; 19-minute commute saved, toddler time gained."
+   }
+  },
+  "46": {
+   "A": {
+    "pay": 4.0,
+    "feeling": 1.0,
+    "quote": "My commute isn't terrible, but skipping it twice a week and getting some quiet focus time is a nice perk.",
+    "what_changes": "Two commutes a week saved; work from home Wednesdays and Fridays."
+   }
+  },
+  "34": {
+   "A": {
+    "pay": 5.0,
+    "feeling": 1.0,
+    "quote": "Saving over an hour of commuting on two days a week is nice, though my commute isn't terrible, so it's a pleasant perk rather than life-changing.",
+    "what_changes": "Two fewer commuting days weekly; work from home Wednesdays and Fridays."
+   }
+  },
+  "15": {
+   "A": {
+    "pay": 8.0,
+    "feeling": 1.0,
+    "quote": "Getting back about four and a half hours every week without changing anything else about my job is really nice, even though I live alone and will miss some office company.",
+    "what_changes": "Two commutes of 128 minutes round trip saved weekly; home on Wed and Fri."
+   }
+  },
+  "43": {
+   "A": {
+    "pay": 9.0,
+    "feeling": 2,
+    "quote": "Two days without the commute means I'm home for my toddler's bedtime and get real sleep, that's a big deal to me.",
+    "what_changes": "Two commute-free home days weekly, saving about 3.7 hours and giving more time with toddler."
+   }
+  },
+  "18": {
+   "A": {
+    "pay": 2.5,
+    "feeling": 1.0,
+    "quote": "It's nice to skip the commute twice a week, though my commute is short and I live alone, so I might miss the office company.",
+    "what_changes": "Two office days become home days; saves 36 minutes commute each, lives alone."
+   }
+  },
+  "23": {
+   "A": {
+    "pay": 9.0,
+    "feeling": 2,
+    "quote": "Skipping a 200-minute round trip twice a week means more sleep and actual evenings with my partner, and I'm still in the office three days for visibility.",
+    "what_changes": "Two fewer commute days weekly, saving about 6.5 hours of travel"
+   }
+  },
+  "1": {
+   "A": {
+    "pay": 4.0,
+    "feeling": 1.0,
+    "quote": "My commute is short so it's not huge, but two days at home with my toddler around in the evenings and no rush is a nice bonus.",
+    "what_changes": "Two office days become home days; saves 32 minutes commuting each of those days"
+   }
+  },
+  "24": {
+   "A": {
+    "pay": 4.0,
+    "feeling": 1.0,
+    "quote": "Two days at home saves me a fair bit of time and hassle, so it's a nice perk, though my commute was never terrible.",
+    "what_changes": "Two commute-free home days weekly, saving about 100 minutes each of those days."
+   }
+  },
+  "9": {
+   "A": {
+    "pay": 7.0,
+    "feeling": 1.0,
+    "quote": "Skipping the commute twice a week gives me my evenings back and more focused coding time, which is nice, though I'd still be in three days.",
+    "what_changes": "Two fewer commutes weekly, saving about 4.2 hours and commute costs."
+   }
+  },
+  "47": {
+   "A": {
+    "pay": 4.0,
+    "feeling": 1.0,
+    "quote": "My commute is short, so it's not huge, but being home two days for school pickup and dinner is a nice bonus.",
+    "what_changes": "Two fewer commuting days weekly; home on Wednesdays and Fridays, same pay and process."
+   }
+  },
+  "6": {
+   "A": {
+    "pay": 4.0,
+    "feeling": 1.0,
+    "quote": "It's a nice perk, with less commuting and a bit more flexibility, but my commute is short so it's not life-changing.",
+    "what_changes": "Two office days become home days; saves 50 minutes commuting each of those days."
+   }
+  },
+  "13": {
+   "A": {
+    "pay": 5.0,
+    "feeling": 1.0,
+    "quote": "Two days at home means I'm back for the kids' dinner and skip 70 minutes of commuting each of those days, which is nice, though it's not life-changing.",
+    "what_changes": "Two fewer commute days weekly, 2.3 hours saved, more time with kids"
+   }
+  },
+  "35": {
+   "A": {
+    "pay": 7.0,
+    "feeling": 1.0,
+    "quote": "Getting two days back from the commute is a real, noticeable relief, though it's not life-changing.",
+    "what_changes": "Two fewer commute days weekly, saving about four hours and some fatigue."
+   }
+  },
+  "29": {
+   "A": {
+    "pay": 8.0,
+    "feeling": 1.0,
+    "quote": "Skipping the commute twice a week gives me back hours I can spend at home with my parent, and I'm happy about that.",
+    "what_changes": "Two fewer commute days weekly, saving about 5 hours and home time with parent"
+   }
+  },
+  "11": {
+   "A": {
+    "pay": 11.0,
+    "feeling": 1.5,
+    "quote": "Skipping the 81-minute commute twice a week gives me back my evenings and some sleep, and I live alone so home is quiet enough to work well.",
+    "what_changes": "Two fewer office days weekly, saving about 5.4 commute hours."
+   }
+  },
+  "26": {
+   "A": {
+    "pay": 9.0,
+    "feeling": 1.0,
+    "quote": "Skipping that 72-minute commute twice a week gives me my evenings and some sleep back, and that matters a lot to me.",
+    "what_changes": "Two fewer commuting days weekly, saving about five hours of travel."
+   }
+  },
+  "21": {
+   "A": {
+    "pay": 9.0,
+    "feeling": 2,
+    "quote": "Skipping that 97-minute commute twice a week gives me my evenings and sleep back, and nothing else about my job changes.",
+    "what_changes": "Two fewer commute days weekly: saves about 6.5 hours of travel"
+   }
+  },
+  "8": {
+   "A": {
+    "pay": 5.0,
+    "feeling": 1.0,
+    "quote": "Two days without commuting and with calmer focus time is nice, though my commute is short so it's not life-changing.",
+    "what_changes": "Two office days become home days; saves 1 hour commute each"
+   }
+  },
+  "5": {
+   "A": {
+    "pay": 4.0,
+    "feeling": 1.0,
+    "quote": "My commute is short so it's not life-changing, but two quieter days at home without losing anything is a nice perk.",
+    "what_changes": "Two days a week at home, saving two 44-minute commutes weekly"
+   }
+  },
+  "2": {
+   "A": {
+    "pay": 4.0,
+    "feeling": 1.0,
+    "quote": "Two days at home saves me nearly an hour a day and some money, so it's a nice perk, though my commute isn't even that bad.",
+    "what_changes": "Two commute-free home days weekly; three office days stay"
+   }
+  },
+  "7": {
+   "A": {
+    "pay": 4.0,
+    "feeling": 1.0,
+    "quote": "Commute is only 21 minutes so it's not huge, but two quiet days at home to focus is a nice perk.",
+    "what_changes": "Two fewer office days weekly; no commute those days, more flexibility."
+   }
+  },
+  "0": {
+   "A": {
+    "pay": 7.0,
+    "feeling": 1.0,
+    "quote": "Getting back over four hours a week and being home for the kids' evenings on two days is a real help, even though I'm still in the office three days.",
+    "what_changes": "Two days a week save 2+ hours commuting; home with kids"
+   }
+  },
+  "37": {
+   "A": {
+    "pay": 5.0,
+    "feeling": 1.0,
+    "quote": "Two days at home saves me an hour of commuting each time and lets me keep an eye on my mother, which is nice, though not life-changing.",
+    "what_changes": "Two commute-free days a week at home, near my elderly parent"
+   }
+  },
+  "25": {
+   "A": {
+    "pay": 8.0,
+    "feeling": 1.0,
+    "quote": "Not having to spend two and a half hours on the subway on Wednesdays and Fridays gives me my evenings back, which I really like.",
+    "what_changes": "Two fewer commute days weekly, saving about 5 hours of travel"
+   }
+  },
+  "19": {
+   "A": {
+    "pay": 4.0,
+    "feeling": 1.0,
+    "quote": "Two days without the commute is nice, but I live alone, so I'll miss some of the office contact, and it's not a life-changing thing.",
+    "what_changes": "Two office days become home days; saves about 56 minutes commuting each of those days."
+   }
+  },
+  "3": {
+   "A": {
+    "pay": 2.0,
+    "feeling": 1.0,
+    "quote": "My commute is short anyway, so it's a nice perk, but I live alone and I don't mind the office, so it won't change my life.",
+    "what_changes": "Two days a week at home instead of the office; commute is only 11 minutes."
+   }
+  },
+  "12": {
+   "A": {
+    "pay": 12.0,
+    "feeling": 2,
+    "quote": "Skipping that 97-minute commute twice a week means I actually see my kids on those evenings, and that's worth a lot to me.",
+    "what_changes": "Two fewer commutes weekly: save about 6.5 hours, more time with kids."
+   }
+  },
+  "4": {
+   "A": {
+    "pay": 4.0,
+    "feeling": 1.0,
+    "quote": "My commute is short so it's not life-changing, but two quiet days at home for focused work is a nice perk.",
+    "what_changes": "Two days a week at home, saving about 84 minutes of commuting weekly."
+   }
+  },
+  "33": {
+   "A": {
+    "pay": 4.0,
+    "feeling": 1.0,
+    "quote": "Skipping the commute twice a week is nice, but my commute is short and I live alone, so I'd still miss the office a bit.",
+    "what_changes": "Two fewer commute days weekly; work from home Wednesdays and Fridays."
+   }
+  },
+  "42": {
+   "A": {
+    "pay": 3.0,
+    "feeling": 1.0,
+    "quote": "My commute is short so it's not huge, but being home two days with the little one and fewer office interruptions is a nice perk.",
+    "what_changes": "Two commute-free home days weekly; short 12-minute commute saves little; more toddler time."
+   }
+  },
+  "31": {
+   "A": {
+    "pay": 3.0,
+    "feeling": 1.0,
+    "quote": "It's nice to have two days at home, but my commute is short so it's not life-changing.",
+    "what_changes": "Two office days become home days; saves a short 30-minute daily commute."
+   }
+  },
+  "44": {
+   "A": {
+    "pay": 5.0,
+    "feeling": 1.0,
+    "quote": "Saving over two hours of commuting on those two days is nice, and my pay and review don't change, so I'll take it.",
+    "what_changes": "Two fewer commute days weekly; work from home Wednesdays and Fridays."
+   }
+  },
+  "41": {
+   "A": {
+    "pay": 3.0,
+    "feeling": 1.0,
+    "quote": "My commute is already short, so it's a nice perk, like sleeping in a bit and a quieter Friday, but not life-changing.",
+    "what_changes": "Two days a week at home; saves a short 12-minute commute"
+   }
+  },
+  "22": {
+   "A": {
+    "pay": 4.0,
+    "feeling": 1.0,
+    "quote": "My commute is short already, so it's not life-changing, but being home with my toddler on two days and skipping the office noise is a nice bonus.",
+    "what_changes": "Two office days become home days; saves 32 minutes commute on each"
+   }
+  },
+  "14": {
+   "A": {
+    "pay": 3.5,
+    "feeling": 1.0,
+    "quote": "Skipping the commute twice a week gives me back about an hour and a bit a day, and I can focus better at home, so it's a nice perk, not life-changing.",
+    "what_changes": "Two commute-free home days weekly; three office days remain."
+   }
+  },
+  "17": {
+   "A": {
+    "pay": 7.0,
+    "feeling": 1.0,
+    "quote": "Skipping the commute two days a week gives me my evenings and some sleep back, which is nice, though I'd still be fine without it.",
+    "what_changes": "Two fewer commutes weekly, saving about 2.5 hours and travel costs"
+   }
+  },
+  "39": {
+   "A": {
+    "pay": 4.0,
+    "feeling": 1.0,
+    "quote": "Honestly it's nice to skip the commute twice a week and sleep a bit more, though my 30 minutes each way isn't terrible, so it's not life-changing.",
+    "what_changes": "Two commutes a week saved; home on Wednesdays and Fridays."
+   }
+  },
+  "32": {
+   "A": {
+    "pay": 6.0,
+    "feeling": 1.0,
+    "quote": "Skipping two 2-hour round trips a week gives me real time back, and I'd still be in the office for the main team days.",
+    "what_changes": "Two fewer commute days weekly; saves about 4 hours and some money"
+   }
+  },
+  "28": {
+   "A": {
+    "pay": 9.0,
+    "feeling": 1.5,
+    "quote": "Getting back almost five hours a week and being home for my kid on two evenings is a real gain, though not life-changing.",
+    "what_changes": "Two days a week skip 148-minute commute, home with toddler nearby"
+   }
+  },
+  "10": {
+   "A": {
+    "pay": 7.0,
+    "feeling": 1.0,
+    "quote": "Skipping the commute twice a week gives me my evenings and some sleep back, and I'd miss nothing important in the office.",
+    "what_changes": "Two fewer commute days weekly, saving about 4.5 hours of travel"
+   }
+  },
+  "30": {
+   "A": {
+    "pay": 6.0,
+    "feeling": 1.0,
+    "quote": "Two days without the commute gives me back real time, and nothing else about my job changes, so I'm happy with that.",
+    "what_changes": "Two fewer commute days weekly; about 2.3 hours saved, more flexibility."
+   }
+  }
+ },
+ "expected": 48
+}
