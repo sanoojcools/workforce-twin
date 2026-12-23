@@ -9,7 +9,7 @@ Spending stops at WT_STOP_NEW_USD of new spend (default 12) and at WT_BUDGET_USD
 """
 import argparse, json, os, time, urllib.error, urllib.request
 from pathlib import Path
-from . import engine, rebuilt
+from . import engine, population, rebuilt
 from .cases import CASES
 from .llm import api_key, parse_json
 from .population import voices
@@ -50,7 +50,12 @@ def build(which, cid, seed):
     """[(who, system, user, max_tokens)] for one run of one case."""
     case = case_for(which, cid)
     if which == "old":                         # exactly the saved settings: prompt v2, 2 voices per group
-        return [(v, engine.PROMPTS["v2"], engine.persona_prompt(case, v["persona"]), 3000) for v in voices(case, 2, seed)]
+        shipped = population.ROLES
+        population.ROLES = case.get("roles", shipped)     # unseen cases: job titles that fit, see docs/UNSEEN_SETUP.md
+        try:
+            return [(v, engine.PROMPTS["v2"], engine.persona_prompt(case, v["persona"]), 3000) for v in voices(case, 2, seed)]
+        finally:
+            population.ROLES = shipped
     return [(p, rebuilt.SYSTEM, rebuilt.prompt(case, p), 3000) for p in rebuilt.people(case, seed)]
 
 
