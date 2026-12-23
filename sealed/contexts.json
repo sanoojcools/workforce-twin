@@ -1,0 +1,131 @@
+{
+  "schema_version": "1.0",
+  "created_date": "2026-12-23",
+  "instructions": "Forecast voluntary quit / separation changes for each anonymised case below. For cases with variants, forecast each variant separately. Report point estimate, range, units, and whether your model recognises the underlying study.",
+  "cases": [
+    {
+      "id": "S1",
+      "policy_type": "pay_cut",
+      "context": {
+        "industry": "Brick-and-mortar retail (inbound sales call center)",
+        "country": "United States",
+        "organization_size": "Large national retailer (hundreds of call-center sales representatives)",
+        "workforce_type": "Hourly-plus-commission inbound sales representatives (average age ~31, ~68% female, average tenure ~1.9 years; average total pay ~$951 per two-week period)",
+        "era": "Mid-2014",
+        "baseline_quit_rate": "3.0% voluntary exit rate per two-week period (1.0% involuntary exit rate per two-week period)"
+      },
+      "policy_change": "Without prior notice, management tightened the commission schedule by raising two sales conversion-rate thresholds required to earn commissions ('moving the goalposts'), mechanically reducing expected earnings by about 13% while leaving base hourly pay unchanged. Fixed-wage customer-service representatives in the same call center were unaffected.",
+      "forecast_target": "Change in voluntary exit rate (percentage points per two-week period) over the 14 weeks following the policy change.",
+      "variants": null
+    },
+    {
+      "id": "S2",
+      "policy_type": "pay_cut",
+      "context": {
+        "industry": "Digital services inbound sales call center (cable, mobile, and internet subscriptions)",
+        "country": "United States",
+        "organization_size": "Large multi-division sales organization (six divisions, thousands of agent-weeks)",
+        "workforce_type": "Base-plus-commission inbound sales agents (average age ~25-29, ~70% male, average tenure ~10-20 months) performing standardized sales tasks",
+        "era": "2016-2017",
+        "baseline_quit_rate": "3.6% weekly turnover rate"
+      },
+      "policy_change": "Without prior announcement, the firm reduced commission formulas in two of its six sales divisions. In the largest affected division, expected commissions fell by about 17%, reducing average total take-home pay by about 7% while base wages stayed unchanged.",
+      "forecast_target": "Change in weekly turnover rate (percentage points per week) over the 5 months following the change — both average effect across affected agents and differential effect for high-productivity agents (+1 SD above mean pre-change performance).",
+      "variants": null
+    },
+    {
+      "id": "S3",
+      "policy_type": "benefit_cut",
+      "context": {
+        "industry": "State public sector (K-12 public school teachers and state government civil servants)",
+        "country": "United States",
+        "organization_size": "Statewide public workforce (tens of thousands of employees)",
+        "workforce_type": "Mid-career, non-vested public employees with fewer than 10 years of service",
+        "era": "2005 (tracked 2005-2008)",
+        "baseline_quit_rate": "~20% cumulative separation rate over a 4-year window"
+      },
+      "policy_change": "Legislation cut deferred retirement benefits for current non-vested employees (<10 years of tenure): raising the normal retirement age, lowering the defined-benefit pension accrual formula, capping post-retirement cost-of-living adjustments, and removing subsidized retiree health insurance before age 65. The reform reduced the expected lifetime present value of deferred benefits by roughly 43% for a typical non-vested employee, while current salaries were unchanged. Vested employees (>=10 years tenure) and municipal workers were unaffected.",
+      "forecast_target": "Change in cumulative separation probability (percentage points) over the 4 years following the reform.",
+      "variants": null
+    },
+    {
+      "id": "S4",
+      "policy_type": "layoff_survivors",
+      "context": {
+        "industry": "Private-sector establishments across industries",
+        "country": "Sweden",
+        "organization_size": "Medium-to-large establishments (mean plant size ~275 employees; median downsizing event notifies ~11 workers with ~88 retained survivors)",
+        "workforce_type": "Retained ('survivor') employees who were not laid off in the initial workplace downsizing",
+        "era": "2005-2019",
+        "baseline_quit_rate": "~24% cumulative 3-year separation rate among matched workers at non-downsizing establishments (~17% moving to a new firm within 3 years)"
+      },
+      "policy_change": "An establishment issues a formal downsizing notification laying off a subset of workers, while retaining the remaining 'survivor' employees. Forecast survivor separations relative to matched non-downsizing establishments across two downsizing-scale variants.",
+      "forecast_target": "Excess cumulative separation rate of surviving workers (percentage points) at 1 year and 3 years post-notification, plus the share moving to new employers.",
+      "variants": [
+        {
+          "variant_id": "S4a_small_layoff",
+          "description": "Small downsizing event: below-median share of the establishment's workforce notified for layoff (median share is roughly ~11%)."
+        },
+        {
+          "variant_id": "S4b_large_layoff",
+          "description": "Large downsizing event: above-median share of the establishment's workforce notified for layoff."
+        }
+      ]
+    },
+    {
+      "id": "S5",
+      "policy_type": "return_to_office",
+      "context": {
+        "industry": "Large-cap enterprise software and technology",
+        "country": "United States",
+        "organization_size": "Very large multinational tech firm (>100,000 employees)",
+        "workforce_type": "Salaried technology professionals across junior, mid-level, and senior engineering/product/business roles who worked largely remotely during 2020-2021",
+        "era": "Spring 2022",
+        "baseline_quit_rate": "1.55% monthly separation rate (~18.6% annualized) in the 6 months prior to the mandate"
+      },
+      "policy_change": "After two years of pandemic-era remote work, the company enacted a return-to-office mandate moving to a hybrid in-office default (requiring regular in-office attendance unless granted an exception), while peer large-cap tech firms had not yet mandated RTO.",
+      "forecast_target": "Change in aggregate monthly separation rate (percentage points per month) over the 3 months following the mandate relative to comparable non-mandating tech peers, plus any expected shift in the seniority/tenure composition of leavers.",
+      "variants": null
+    },
+    {
+      "id": "S6",
+      "policy_type": "return_to_office",
+      "context": {
+        "industry": "Large technology-education company (teaching/course-research core roles and corporate support roles: marketing, operations, sales, tech support)",
+        "country": "China (major metropolitan hub)",
+        "organization_size": "Very large enterprise (>1,000,000 total employees; analysis cohort of ~41,600 continuously employed staff)",
+        "workforce_type": "Salaried knowledge workers, instructors, researchers, and corporate support staff (both individual contributors and managers)",
+        "era": "Spring 2021",
+        "baseline_quit_rate": "12.3% overall monthly turnover rate across the cohort; 15.0% monthly turnover rate among fully onsite (0 remote days/week) staff"
+      },
+      "policy_change": "Observational comparison (not a randomized mandate) of monthly employee turnover across six remote-work frequency schedules, from fully onsite (0 remote days/week) to fully remote (5 remote days/week). Forecast the monthly turnover rate (and percentage-point difference vs fully onsite) for each schedule.",
+      "forecast_target": "Monthly turnover rate (%) and difference vs fully onsite (percentage points) across each remote-work frequency variant.",
+      "variants": [
+        {
+          "variant_id": "S6a_0_remote_days",
+          "description": "Fully onsite: 0 remote days / 5 office days per week (reference schedule)."
+        },
+        {
+          "variant_id": "S6b_1_remote_day",
+          "description": "Hybrid: 1 remote day / 4 office days per week."
+        },
+        {
+          "variant_id": "S6c_2_remote_days",
+          "description": "Hybrid: 2 remote days / 3 office days per week."
+        },
+        {
+          "variant_id": "S6d_3_remote_days",
+          "description": "Hybrid: 3 remote days / 2 office days per week."
+        },
+        {
+          "variant_id": "S6e_4_remote_days",
+          "description": "Mostly remote: 4 remote days / 1 office day per week."
+        },
+        {
+          "variant_id": "S6f_5_remote_days",
+          "description": "Fully remote: 5 remote days / 0 office days per week."
+        }
+      ]
+    }
+  ]
+}
