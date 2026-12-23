@@ -39,20 +39,25 @@ def recognise():
     from . import unseen
     from .batch import EFFORT, MODEL, _http, _params, _Usage
     from .usage import Ledger
-    ledger, out = Ledger(), {}
-    for vid, c in unseen.OLD_FORMAT.items():
+    from concurrent.futures import ThreadPoolExecutor
+    ledger = Ledger()
+
+    def ask(job):
+        c = unseen.OLD_FORMAT[job[0]]
         q = ASK.format(**{k: c[k] for k in ("context", "status_quo", "policy")})
-        out[vid] = []
-        for _ in range(3):
-            ledger.check()
-            msg = json.loads(_http("https://api.anthropic.com/v1/messages",
-                                   _params("Answer from what you know. Say so plainly if you do not recognise it.", q, 1500)))
-            ledger.record(session="recognise", role="recognise", model=MODEL, effort=EFFORT, usage=_Usage(msg["usage"]), latency_s=0)
-            text = "".join(b["text"] for b in msg["content"] if b["type"] == "text")
-            try:
-                out[vid].append(parse_json(text))
-            except ValueError:
-                out[vid].append({"unreadable": text[:200]})
+        ledger.check()
+        msg = json.loads(_http("https://api.anthropic.com/v1/messages",
+                               _params("Answer from what you know. Say so plainly if you do not recognise it.", q, 1500)))
+        ledger.record(session="recognise", role="recognise", model=MODEL, effort=EFFORT, usage=_Usage(msg["usage"]), latency_s=0)
+        text = "".join(b["text"] for b in msg["content"] if b["type"] == "text")
+        try:
+            return parse_json(text)
+        except ValueError:
+            return {"unreadable": text[:200]}
+    jobs = [(v, i) for v in unseen.OLD_FORMAT for i in range(3)]
+    with ThreadPoolExecutor(4) as ex:
+        answers = list(ex.map(ask, jobs))
+    out = {v: [a for (w, _), a in zip(jobs, answers) if w == v] for v in unseen.OLD_FORMAT}
     RECOG.write_text(json.dumps(out, indent=1))
     print("written", RECOG.name)
 

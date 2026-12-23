@@ -1,0 +1,348 @@
+{
+ "twin": "old",
+ "case": "S6b",
+ "seed": 7,
+ "model": "claude-sonnet-5-5",
+ "effort": "low",
+ "via": "batch",
+ "version": "v2",
+ "answers": {
+  "15": {
+   "base": 25.0,
+   "policy": 22.0,
+   "feeling": 1.0,
+   "quote": "One day a week at home is nice, saves me a commute and some energy. It's not going to change my life, but I'll take it. The bigger worries in our industry right now are the regulations and job security, not this.",
+   "top_factor": "Small perk, minor relief"
+  },
+  "43": {
+   "base": 15.0,
+   "policy": 12.0,
+   "feeling": 1.0,
+   "quote": "One day a week at home saves me a 140-minute round trip, so I'll take it. Nothing dramatic, but it's a small relief, and in this industry right now I'm not going to complain.",
+   "top_factor": "Saves commute time"
+  },
+  "14": {
+   "base": 25.0,
+   "policy": 22.0,
+   "feeling": 1.0,
+   "quote": "One day at home is nice, though not a big deal with my commute being short. I'll take it, but what actually matters to me is workload and what happens with the whole tutoring crackdown.",
+   "top_factor": "Minor perk, bigger industry worries"
+  },
+  "44": {
+   "base": 14.0,
+   "policy": 11.0,
+   "feeling": 1.0,
+   "quote": "One day a week at home is nice, saves me a commute and lets me see the kids a bit more. It's not life-changing, but I'll take it. Honestly, with the industry the way it is in 2021, I'm just glad to have a stable job.",
+   "top_factor": "One day less commuting"
+  },
+  "25": {
+   "base": 25.0,
+   "policy": 20.0,
+   "feeling": 1.0,
+   "quote": "One day less of that three-hour commute is a real plus for me, and I get a bit more time with my kid. It doesn't change the job itself, but I'll take it.",
+   "top_factor": "One fewer commute day"
+  },
+  "1": {
+   "base": 25.0,
+   "policy": 20.0,
+   "feeling": 1.0,
+   "quote": "One day at home a week is nice, saves me almost two hours on the road and I can be there for my parent. It's not life-changing, but I'll take it.",
+   "top_factor": "One less commute day"
+  },
+  "33": {
+   "base": 22.0,
+   "policy": 18.0,
+   "feeling": 1.0,
+   "quote": "One day a week at home is nice, saves me a two-hour commute and I get to see the kids before bedtime. It's not huge, but it's better than five days in the office. The bigger worry is still the whole industry situation, not this.",
+   "top_factor": "Saved commute, more family time"
+  },
+  "47": {
+   "base": 15.0,
+   "policy": 13.0,
+   "feeling": 1.0,
+   "quote": "One day at home is fine by me, a bit less running around. My commute is short anyway, so it doesn't change much, but I'll take it.",
+   "top_factor": "Small perk, short commute"
+  },
+  "16": {
+   "base": 22.0,
+   "policy": 17.0,
+   "feeling": 1.0,
+   "quote": "One day at home a week is honestly welcome. That's almost three hours of commuting saved, and I can actually be there for the kids. It doesn't fix everything, but it makes the job easier to keep.",
+   "top_factor": "Saved commute time, kids"
+  },
+  "34": {
+   "base": 22.0,
+   "policy": 18.0,
+   "feeling": 1.0,
+   "quote": "One day at home a week is nice, it saves me almost three hours of commuting. It doesn't change much overall, but I'll take it. With everything going on in ed-tech right now, I'm not rushing anywhere.",
+   "top_factor": "Less commuting time"
+  },
+  "27": {
+   "base": 25.0,
+   "policy": 21.0,
+   "feeling": 1.0,
+   "quote": "One day a week at home saves me a 2+ hour commute, so honestly that's welcome. It's not going to change my life, but it's better than five days in the office.",
+   "top_factor": "Saving commute time"
+  },
+  "32": {
+   "base": 22.0,
+   "policy": 17.0,
+   "feeling": 1.0,
+   "quote": "One day a week at home is nice, saves me a 2+ hour commute and lets me be around for my kid. It's not life-changing, but I'll take it. Honestly, with the regulatory crackdown on tutoring, job security worries me more than where I sit.",
+   "top_factor": "Saves one day's commute"
+  },
+  "3": {
+   "base": 30.0,
+   "policy": 24.0,
+   "feeling": 1.0,
+   "quote": "One day a week at home saves me 3+ hours on the road, honestly that's welcome. It's not a big change, but I'll take it. I'm still going to keep my eyes open since the industry's shaky.",
+   "top_factor": "Saves 200 minutes commuting"
+  },
+  "11": {
+   "base": 22.0,
+   "policy": 19.0,
+   "feeling": 1.0,
+   "quote": "One day a week at home saves me a bit over two hours on the road, so I'll take it. It's not a huge change, but it's better than five days in the office.",
+   "top_factor": "Saves one commute day"
+  },
+  "10": {
+   "base": 22.0,
+   "policy": 18.0,
+   "feeling": 1.0,
+   "quote": "One day at home a week is nice, saves me almost three hours of commuting. It's not life-changing, but I'll take it. I'm not going anywhere over this.",
+   "top_factor": "Saves one day's commute"
+  },
+  "9": {
+   "base": 22.0,
+   "policy": 17.0,
+   "feeling": 1.0,
+   "quote": "One day a week at home saves me about three and a half hours on the road and I can actually see the kids before bedtime. It's not much, but I'll take it, and I'm not going anywhere over this.",
+   "top_factor": "Saves a day of commuting"
+  },
+  "41": {
+   "base": 12.0,
+   "policy": 10.0,
+   "feeling": 1.0,
+   "quote": "One day a week at home is nice, saves me a commute and gives me a bit more time with the kid. It's not a big change, but I'll take it.",
+   "top_factor": "One fewer long commute"
+  },
+  "19": {
+   "base": 14.0,
+   "policy": 11.0,
+   "feeling": 1.0,
+   "quote": "One day a week at home saves me almost three hours on the road, so I'll take it. It's not going to change my life, but I'm not complaining.",
+   "top_factor": "Saves 3 hours commuting"
+  },
+  "38": {
+   "base": 25.0,
+   "policy": 23.0,
+   "feeling": 1.0,
+   "quote": "One day at home is nice, but my commute is only ten minutes so it doesn't change much for me. It's a small perk, fine, I'll take it. What I actually worry about is where the industry is heading this year.",
+   "top_factor": "Small perk, short commute"
+  },
+  "18": {
+   "base": 22.0,
+   "policy": 19.0,
+   "feeling": 1.0,
+   "quote": "One day a week at home is nice, saves me a 2+ hour commute that day, so I'll take it. It's not going to change whether I stay, but I won't complain.",
+   "top_factor": "Saves one commute day"
+  },
+  "30": {
+   "base": 30.0,
+   "policy": 26.0,
+   "feeling": 1.0,
+   "quote": "One day at home a week is nice, saves me a commute and some tiredness. It's not going to change much, but I'll take it. What I actually worry about in this industry is the regulations and job security, not this.",
+   "top_factor": "Small commute relief"
+  },
+  "2": {
+   "base": 30.0,
+   "policy": 24.0,
+   "feeling": 1.0,
+   "quote": "One day a week at home is nice, it saves me almost three hours of commuting that day. It won't change my life, but I'm happy to get it, and I'm not going anywhere over this.",
+   "top_factor": "Less commuting, one day"
+  },
+  "40": {
+   "base": 15.0,
+   "policy": 13.0,
+   "feeling": 1.0,
+   "quote": "One day a week at home is a real help with the long commute and the little one, so I'm happy to take it. It won't change my plans, but it makes the job easier to live with.",
+   "top_factor": "Saves one commute day"
+  },
+  "22": {
+   "base": 12.0,
+   "policy": 10.0,
+   "feeling": 1.0,
+   "quote": "One day at home is nice, saves me a commute and some energy, no complaints. Doesn't change much about whether I stay, though, the bigger worries in this industry right now are the regulations and the business itself.",
+   "top_factor": "Small perk, minor commute savings"
+  },
+  "0": {
+   "base": 25.0,
+   "policy": 18.0,
+   "feeling": 1.0,
+   "quote": "One day less on the commute is a real help with the kids, I'll take it. It doesn't fix the long hours, but it makes staying easier to justify.",
+   "top_factor": "One less commute day"
+  },
+  "12": {
+   "base": 22.0,
+   "policy": 19.0,
+   "feeling": 1.0,
+   "quote": "One day at home a week is nice, especially with a toddler, and it costs me nothing. It won't change the bigger things like workload or the 2021 regulation uncertainty, but I'll take it.",
+   "top_factor": "One day less commuting"
+  },
+  "35": {
+   "base": 22.0,
+   "policy": 19.0,
+   "feeling": 1.0,
+   "quote": "One day less of that commute is a real plus, honestly, I'll take it. Wish it were two days, but it's better than nothing and I'm not going anywhere over this.",
+   "top_factor": "Saves one long commute"
+  },
+  "4": {
+   "base": 25.0,
+   "policy": 21.0,
+   "feeling": 1.0,
+   "quote": "One day at home is nice, especially with my parent at home, but my commute is only 12 minutes so it's not a big deal either way. I'm more worried about what's happening to the tutoring industry than the office schedule.",
+   "top_factor": "Small perk, short commute"
+  },
+  "28": {
+   "base": 30.0,
+   "policy": 27.0,
+   "feeling": 1.0,
+   "quote": "One day a week at home is nice, especially with my parent at home, and my commute is short anyway. It won't change much for me, but I'll take it.",
+   "top_factor": "Small perk, short commute"
+  },
+  "17": {
+   "base": 14.0,
+   "policy": 11.0,
+   "feeling": 1.0,
+   "quote": "One day a week at home saves me two hours on the road and lets me be around my mother more. It's not a big change, but I'll take it, and it makes staying easier.",
+   "top_factor": "Saves commute, eldercare flexibility"
+  },
+  "42": {
+   "base": 22.0,
+   "policy": 18.0,
+   "feeling": 1.0,
+   "quote": "One day at home saves me almost three hours on the road, so I'll take it. It's not a big change, but it helps. The real worry for me is the industry and job security, not where I sit on Wednesdays.",
+   "top_factor": "Saves 3 hours commuting"
+  },
+  "13": {
+   "base": 15.0,
+   "policy": 13.0,
+   "feeling": 1.0,
+   "quote": "One day at home a week is nice, especially with a toddler, and it costs me nothing. My commute is short anyway, so it's a small bonus, not something that changes my plans.",
+   "top_factor": "Small flexibility gain with toddler"
+  },
+  "31": {
+   "base": 30.0,
+   "policy": 27.0,
+   "feeling": 1.0,
+   "quote": "One day a week at home is nice, saves me a commute and some money, no complaints. Doesn't change much about whether I stay, though, since the real worries in this industry are the pay and whether the company stays stable.",
+   "top_factor": "One less commute day"
+  },
+  "36": {
+   "base": 15.0,
+   "policy": 12.0,
+   "feeling": 1.0,
+   "quote": "One day a week at home is a nice bonus, since I can see the kids a bit more and skip the commute. It won't change much for me, but I'm not going to complain about it.",
+   "top_factor": "One extra day at home"
+  },
+  "24": {
+   "base": 25.0,
+   "policy": 19.0,
+   "feeling": 1.0,
+   "quote": "One day a week at home is nice, it saves me a 2.5-hour round trip and I can see the kids more. It's not a game changer, but I'm not complaining.",
+   "top_factor": "One less long commute"
+  },
+  "37": {
+   "base": 25.0,
+   "policy": 22.0,
+   "feeling": 1.0,
+   "quote": "One day a week at home is a nice bonus, especially with a toddler. It's not going to change whether I stay, though. What matters more is what happens with the industry and my workload this year.",
+   "top_factor": "Small perk, toddler flexibility"
+  },
+  "29": {
+   "base": 22.0,
+   "policy": 19.0,
+   "feeling": 1.0,
+   "quote": "One day at home is nice, saves a commute and helps with the kid. It's not life-changing, but I'll take it, and it doesn't change my plans.",
+   "top_factor": "One less commute day"
+  },
+  "8": {
+   "base": 22.0,
+   "policy": 17.0,
+   "feeling": 1.0,
+   "quote": "One day a week at home is nice, saves me a two-hour commute and gives me a bit more time with the kids. It's not a big change, but I'll take it, and honestly it makes me a little less eager to look around right now.",
+   "top_factor": "Saved commute, kids time"
+  },
+  "7": {
+   "base": 22.0,
+   "policy": 19.0,
+   "feeling": 1.0,
+   "quote": "One day at home is nice, honestly, saves me the commute once a week and I don't have to change anything else. It's not going to change my plans, but I won't complain.",
+   "top_factor": "Small perk, one day WFH"
+  },
+  "45": {
+   "base": 14.0,
+   "policy": 12.0,
+   "feeling": 1.0,
+   "quote": "One day a week at home is a small perk, and it helps with my parent. My commute is short, so it's no big change, but I'll take it. The real worries in ed-tech right now are the regulations and job security, not this.",
+   "top_factor": "Small flexibility help with parent"
+  },
+  "20": {
+   "base": 12.0,
+   "policy": 10.0,
+   "feeling": 1.0,
+   "quote": "One day at home a week is a nice bonus, especially with the little one, and my commute is short anyway so it's not a big deal. I'm not going anywhere over this.",
+   "top_factor": "Small perk, short commute"
+  },
+  "26": {
+   "base": 25.0,
+   "policy": 21.0,
+   "feeling": 1.0,
+   "quote": "One day less of the 59-minute commute each way is nice, no complaints. It won't change whether I stay, since that depends on my commissions and how the industry looks after the tutoring crackdown.",
+   "top_factor": "One fewer commute day"
+  },
+  "6": {
+   "base": 25.0,
+   "policy": 22.0,
+   "feeling": 1.0,
+   "quote": "One day at home is nice, I guess, though my commute is short so it's not a huge deal for me. Sales targets are what actually matter, and the industry is shaky right now anyway.",
+   "top_factor": "Small perk, short commute"
+  },
+  "46": {
+   "base": 15.0,
+   "policy": 13.0,
+   "feeling": 0.5,
+   "quote": "One day at home is fine, though my commute is only 12 minutes so it doesn't change much for me. I'm more worried about what the regulators do to our industry than about this.",
+   "top_factor": "Minor perk, short commute"
+  },
+  "23": {
+   "base": 14.0,
+   "policy": 11.0,
+   "feeling": 1.0,
+   "quote": "One day a week at home is nice, saves me a commute and some of the constant face time. It's not going to change my life, but I'll take it.",
+   "top_factor": "One day less commuting"
+  },
+  "21": {
+   "base": 12.0,
+   "policy": 10.0,
+   "feeling": 1.0,
+   "quote": "One day a week at home is nice with a toddler, and it saves me a commute. It won't change whether I stay, but I'll take it.",
+   "top_factor": "One day less commuting"
+  },
+  "39": {
+   "base": 22.0,
+   "policy": 20.0,
+   "feeling": 1.0,
+   "quote": "One day at home is nice, I guess, but my commute is only 14 minutes so it doesn't change much for me. The bigger worry is what's happening to the industry right now, not where I sit on Wednesdays.",
+   "top_factor": "Minor perk, short commute"
+  },
+  "5": {
+   "base": 22.0,
+   "policy": 18.0,
+   "feeling": 1.0,
+   "quote": "One day at home a week is nice, I can get some things done for the kids and skip the commute once. It's not going to change my life, but it's better than five days in the office.",
+   "top_factor": "One extra day at home"
+  }
+ },
+ "expected": 48
+}

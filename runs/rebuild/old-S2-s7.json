@@ -1,0 +1,348 @@
+{
+ "twin": "old",
+ "case": "S2",
+ "seed": 7,
+ "model": "claude-sonnet-5-5",
+ "effort": "low",
+ "via": "batch",
+ "version": "v2",
+ "answers": {
+  "34": {
+   "base": 25.0,
+   "policy": 38.0,
+   "feeling": -1.0,
+   "quote": "Cutting commission with zero notice, and only in two divisions, is a crappy move. It's about a 7% hit to my pay, so I'm not walking out tomorrow, but I'll be looking more seriously, especially with this 99-minute commute each way.",
+   "top_factor": "Unannounced unequal pay cut"
+  },
+  "0": {
+   "base": 35.0,
+   "policy": 45.0,
+   "feeling": -1.0,
+   "quote": "Seriously, a pay cut with no warning, and only two divisions get hit? With two kids and an 85-minute drive each way, 7% hurts, but I can't just walk out without another job lined up. I'll start looking closer to home though.",
+   "top_factor": "Unannounced unequal pay cut"
+  },
+  "36": {
+   "base": 15.0,
+   "policy": 27.0,
+   "feeling": -1.5,
+   "quote": "Seven percent off my take-home with no warning, and only two divisions get hit? That's not great with a toddler at home, but I'm not walking out tomorrow. I'll start looking around quietly and see what's out there.",
+   "top_factor": "Unfair pay cut, family budget"
+  },
+  "1": {
+   "base": 30.0,
+   "policy": 40.0,
+   "feeling": -1.0,
+   "quote": "Seven percent less with no warning is annoying, and it's worse that the other four divisions didn't get cut. I've got a kid and a 74-minute commute each way, so I'll start looking around, but I can't just walk out without something lined up.",
+   "top_factor": "Unfair, unannounced pay cut"
+  },
+  "43": {
+   "base": 15.0,
+   "policy": 24.0,
+   "feeling": -1.0,
+   "quote": "Cutting it with zero notice and only in two divisions stinks, and a 7% hit to my take-home isn't nothing. But I'm 49 with five years in, and finding something comparable with an 84-minute commute already behind me isn't simple, so I'll grumble and keep my eyes open.",
+   "top_factor": "Unfair unannounced pay cut"
+  },
+  "14": {
+   "base": 15.0,
+   "policy": 28.0,
+   "feeling": -1.5,
+   "quote": "Cutting it with no warning, and only in two divisions, is insulting. It's about 7% of my pay, so I'm not walking out tomorrow, but I'm going to start looking around and see what else is out there.",
+   "top_factor": "Unfair, unannounced pay cut"
+  },
+  "6": {
+   "base": 35.0,
+   "policy": 45.0,
+   "feeling": -1.0,
+   "quote": "Ugh, a 7% pay cut with zero warning, and only two divisions got hit? That's annoying and kind of insulting, but I'm not quitting over it tomorrow. I'll start keeping an eye on other listings though.",
+   "top_factor": "Unannounced, unequal pay cut"
+  },
+  "37": {
+   "base": 15.0,
+   "policy": 27.0,
+   "feeling": -1.0,
+   "quote": "Cutting it with no warning and only in two divisions is a slap in the face, especially for the people who actually carry the numbers. It's a 7% hit with a toddler at home, so I'll quietly start looking, but I'm not walking out tomorrow with a 12-minute commute and six years in.",
+   "top_factor": "Unfair, unannounced pay cut"
+  },
+  "2": {
+   "base": 35.0,
+   "policy": 45.0,
+   "feeling": -1.0,
+   "quote": "Ugh, seriously? No heads up and only two divisions get hit? It's about 7% less in my check, which stings, but I'm not walking out tomorrow. I'll start looking a bit more seriously though, especially with this 95-minute commute.",
+   "top_factor": "Unannounced pay cut, unfair"
+  },
+  "12": {
+   "base": 15.0,
+   "policy": 27.0,
+   "feeling": -1.5,
+   "quote": "Seriously, no notice and only two divisions get hit? It's a 7% pay cut for me and I've got two kids to cover, so yeah, I'm annoyed and I'll be quietly looking, but I'm not walking out until I have something better lined up.",
+   "top_factor": "Unannounced unfair pay cut"
+  },
+  "35": {
+   "base": 20.0,
+   "policy": 32.0,
+   "feeling": -1.5,
+   "quote": "Cutting commission with zero notice, and only in two divisions, is a slap in the face, especially after six years. I'm not walking out tomorrow, but I'm going to start looking, because a 70-minute commute each way isn't worth it for less money.",
+   "top_factor": "Unannounced unequal pay cut"
+  },
+  "38": {
+   "base": 15.0,
+   "policy": 28.0,
+   "feeling": -1.0,
+   "quote": "A 7% pay cut with no warning, and only two divisions get hit? That's annoying and a little insulting, but I've got seven years in and a short commute, so I'm not walking out tomorrow. I'll start looking around quietly and see what's out there.",
+   "top_factor": "Unannounced, unequal pay cut"
+  },
+  "4": {
+   "base": 25.0,
+   "policy": 37.0,
+   "feeling": -1.0,
+   "quote": "Seriously, no warning? I'm a top performer and I'm taking a pay cut while four other divisions aren't. I've got a kid and bills, so I'm not walking out tomorrow, but I'll definitely start looking around.",
+   "top_factor": "Unfair unannounced pay cut"
+  },
+  "44": {
+   "base": 12.0,
+   "policy": 20.0,
+   "feeling": -1.0,
+   "quote": "A 7% cut with no warning, and only two divisions hit, is lousy, but I've got a kid in school and six years in here, so I'm not walking out tomorrow. I'll keep my head down, watch what happens with my team's turnover, and quietly see what else is out there.",
+   "top_factor": "Unannounced pay cut, unfair targeting"
+  },
+  "15": {
+   "base": 15.0,
+   "policy": 27.0,
+   "feeling": -1.5,
+   "quote": "Seriously, no notice, and only two divisions got hit? That's a real pay cut and it feels unfair, but I've got six years in and I'm not walking out without something solid lined up. I'll start looking around and see if I can transfer to one of the other divisions.",
+   "top_factor": "Unannounced unequal pay cut"
+  },
+  "26": {
+   "base": 40.0,
+   "policy": 52.0,
+   "feeling": -1.0,
+   "quote": "Cutting commission with no warning, and only in our division, is annoying, especially with my 81-minute drive each way. I'm not quitting tomorrow, but I'll look harder for something closer.",
+   "top_factor": "Unannounced pay cut, long commute"
+  },
+  "32": {
+   "base": 15.0,
+   "policy": 27.0,
+   "feeling": -1.5,
+   "quote": "Cutting commission with zero notice, and only in two divisions, is a slap in the face after eight years. I'm not walking out tomorrow because I've got my dad at home and I need the steady paycheck, but I'll be quietly looking, and if something closer to home shows up I'm gone.",
+   "top_factor": "Unfair unannounced pay cut"
+  },
+  "18": {
+   "base": 12.0,
+   "policy": 22.0,
+   "feeling": -1.0,
+   "quote": "It's annoying, and the no-notice part and only hitting two divisions feels pretty unfair. But a 7% dip isn't enough to make me walk after ten years, so I'll grumble and keep an eye on what else is out there.",
+   "top_factor": "Unfair, unannounced pay cut"
+  },
+  "5": {
+   "base": 30.0,
+   "policy": 42.0,
+   "feeling": -1.5,
+   "quote": "Cutting it with no warning is not okay, and the fact that only two divisions got hit makes it feel even worse. I can't absorb a 7% pay cut with my dad living with me, so I'll quietly start looking, but I'm not walking out until I have something better.",
+   "top_factor": "Unannounced pay cut, unfair targeting"
+  },
+  "16": {
+   "base": 12.0,
+   "policy": 22.0,
+   "feeling": -1.0,
+   "quote": "Seven percent off my take-home with no warning, and only two divisions get hit? That's insulting, but I've got my mom at home and eight years here, so I'm not walking out tomorrow. I'll start quietly looking, though.",
+   "top_factor": "Unfair, unannounced pay cut"
+  },
+  "40": {
+   "base": 12.0,
+   "policy": 22.0,
+   "feeling": -1.0,
+   "quote": "Cutting it with no warning, and only in two divisions, is a slap in the face, especially after 11 years. I'm not walking out tomorrow with a toddler at home, but I'll be looking around, and I'll hear it if something closer to home comes up.",
+   "top_factor": "Unannounced unequal pay cut"
+  },
+  "13": {
+   "base": 15.0,
+   "policy": 27.0,
+   "feeling": -1.0,
+   "quote": "It's annoying and the no-notice part is worse than the cut itself, especially since four other divisions weren't touched. A 7% hit hurts with a kid at home, but my commute is short and I know the place, so I'll start quietly looking around before I do anything drastic.",
+   "top_factor": "Unfair, unannounced pay cut"
+  },
+  "21": {
+   "base": 8.0,
+   "policy": 14.0,
+   "feeling": -1.0,
+   "quote": "Seven percent off my take-home with no warning, and only two divisions hit, is frustrating and it feels unfair. But I've got twelve years here, a kid in school, and a short commute, so I'm not walking out the door. I'll grumble, keep an eye on what else is out there, and keep my team from jumping ship.",
+   "top_factor": "Unfair, unannounced pay cut"
+  },
+  "24": {
+   "base": 35.0,
+   "policy": 45.0,
+   "feeling": -1.0,
+   "quote": "Seriously, no heads-up? A 7% hit on what I take home hurts, especially with the long drive and looking after my dad, and it's galling that four other divisions kept their rate. I'll start looking around, but I'm not walking out until I've got something better lined up.",
+   "top_factor": "Unannounced pay cut, unfair split"
+  },
+  "45": {
+   "base": 8.0,
+   "policy": 16.0,
+   "feeling": -1.0,
+   "quote": "Cutting it with no warning, and only in two divisions, is a lousy way to do it. But I've got two kids and 11 years in here, so I'm not walking out tomorrow. I'll start quietly looking around and see what my team does.",
+   "top_factor": "Unannounced, unequal pay cut"
+  },
+  "11": {
+   "base": 25.0,
+   "policy": 38.0,
+   "feeling": -1.5,
+   "quote": "Seriously, cutting it with no warning and only in our division? That's a 7% pay cut for the same work, and I'm already driving over an hour each way. I'm not walking out tomorrow, but I'm going to start looking around.",
+   "top_factor": "Unannounced, unequal pay cut"
+  },
+  "41": {
+   "base": 12.0,
+   "policy": 22.0,
+   "feeling": -1.0,
+   "quote": "A 7% cut with no warning, and only in two divisions, is insulting, especially with two kids at home and a long commute. I'll grumble and start looking around, but I've got seven years here and a team, so I'm not walking out tomorrow.",
+   "top_factor": "Unannounced unequal pay cut"
+  },
+  "42": {
+   "base": 15.0,
+   "policy": 24.0,
+   "feeling": -1.0,
+   "quote": "It's a pay cut with no warning, and only two divisions got hit, which is what really bugs me. I'm not walking out tomorrow, but I'll be looking at what else is out there and my team will be even more restless.",
+   "top_factor": "Unfair, unannounced pay cut"
+  },
+  "29": {
+   "base": 30.0,
+   "policy": 45.0,
+   "feeling": -1.5,
+   "quote": "As a top performer I'm the one getting hit hardest, and they did it with zero notice, and only in two divisions? That's not cool. I've got my parent at home so I can't just quit tomorrow, but I'm going to start looking around and see who's hiring.",
+   "top_factor": "Unannounced pay cut, unfair"
+  },
+  "23": {
+   "base": 12.0,
+   "policy": 20.0,
+   "feeling": -1.0,
+   "quote": "Cutting it with no warning and only in two divisions is insulting, and I'll have a hard time selling it to my team. But a 7% hit isn't enough to make me walk away from twelve years, so I'll grumble, keep an eye on what's out there, and see who leaves first.",
+   "top_factor": "Unfair, unannounced pay cut"
+  },
+  "19": {
+   "base": 15.0,
+   "policy": 27.0,
+   "feeling": -1.0,
+   "quote": "Cutting commission with no warning in just two divisions is insulting, especially when I'm one of the ones bringing in the numbers. It's about a 7% hit, so I'm not walking out tomorrow, but I'll be quietly looking, especially with a 91-minute commute each way.",
+   "top_factor": "Unannounced unequal pay cut"
+  },
+  "30": {
+   "base": 30.0,
+   "policy": 42.0,
+   "feeling": -1.0,
+   "quote": "Cutting commission with no warning, and only in two divisions, is pretty insulting, especially for those of us who actually hit numbers. It's about a 7% hit, so I'm not walking out tomorrow, but I'll be looking around more seriously.",
+   "top_factor": "Unfair, unannounced commission cut"
+  },
+  "27": {
+   "base": 35.0,
+   "policy": 48.0,
+   "feeling": -1.5,
+   "quote": "Seriously, a pay cut with zero notice, and only for two divisions? That's insulting, but I'm not walking out tomorrow. I'll start looking more seriously, though, especially since I already drive almost an hour each way for this.",
+   "top_factor": "Unannounced unfair pay cut"
+  },
+  "22": {
+   "base": 12.0,
+   "policy": 20.0,
+   "feeling": -1.0,
+   "quote": "Seven percent off my take-home with no warning is annoying, and it's worse that only two divisions got hit. I'm not walking out over it after ten years, but I'll be keeping an eye on what else is out there, and my team is going to be a mess.",
+   "top_factor": "Unannounced pay cut, unfair targeting"
+  },
+  "10": {
+   "base": 25.0,
+   "policy": 38.0,
+   "feeling": -1.5,
+   "quote": "Cutting commission with no warning, and only in two divisions, is insulting, especially for those of us who actually bring in the sales. I'm not walking out tomorrow, but I'll start looking, because a 63-minute commute each way isn't worth it for less money.",
+   "top_factor": "Unannounced unequal pay cut"
+  },
+  "9": {
+   "base": 30.0,
+   "policy": 42.0,
+   "feeling": -1.5,
+   "quote": "Seriously, a pay cut with no warning, and only for two divisions? With a 97-minute commute each way and a kid at home, every dollar counts. I'm not walking out tomorrow, but I'll be quietly looking now.",
+   "top_factor": "Unannounced pay cut, unfair"
+  },
+  "33": {
+   "base": 15.0,
+   "policy": 28.0,
+   "feeling": -1.5,
+   "quote": "Seven percent off my take-home with zero warning, and only two divisions get hit? That's insulting, especially after five years of hitting numbers. I'm not walking out tomorrow with a kid to take care of, but I'll start quietly looking, especially for something closer to home.",
+   "top_factor": "Unfair, unannounced pay cut"
+  },
+  "7": {
+   "base": 35.0,
+   "policy": 50.0,
+   "feeling": -1.0,
+   "quote": "Ugh, cutting commission with zero notice and only in two divisions feels pretty shady, especially for those of us actually closing. I'm not storming out, but I'll be keeping an eye out for something better.",
+   "top_factor": "Unfair, unannounced commission cut"
+  },
+  "17": {
+   "base": 10.0,
+   "policy": 16.0,
+   "feeling": -1.0,
+   "quote": "It's annoying, especially with no warning and only two divisions getting hit, but a 7% cut isn't enough to make me walk away after 15 years. I'll grumble, watch my team's numbers, and keep an eye out for something closer to home.",
+   "top_factor": "Unannounced pay cut, unfair targeting"
+  },
+  "47": {
+   "base": 12.0,
+   "policy": 20.0,
+   "feeling": -1.0,
+   "quote": "A 7% pay cut with no warning, and only two divisions get hit, is irritating and I'll say so. But I've got ten years in and I'm not walking into a job search over it right now, though I'll start looking around.",
+   "top_factor": "Unannounced unequal pay cut"
+  },
+  "31": {
+   "base": 40.0,
+   "policy": 48.0,
+   "feeling": -1.0,
+   "quote": "Seriously, a pay cut with no warning, and only for two divisions? It's annoying, but it's about 7% overall and I'd have to find something better first, so I'm not walking out tomorrow. I'll keep an eye on job postings though.",
+   "top_factor": "Unannounced unequal pay cut"
+  },
+  "39": {
+   "base": 20.0,
+   "policy": 32.0,
+   "feeling": -1.0,
+   "quote": "Cutting commission with no warning and only in two divisions is lousy, and I'm not thrilled about 7% less take-home. But my commute is short and I know how things work here, so I'll grumble and start looking around before I do anything drastic.",
+   "top_factor": "Unannounced pay cut, unfair"
+  },
+  "28": {
+   "base": 30.0,
+   "policy": 42.0,
+   "feeling": -1.5,
+   "quote": "Cutting commission with zero notice, and only in our division and one other, is pretty insulting. A 7% pay drop hurts with my dad at home, so I'll grumble and start looking, but I'm not walking out until I've got something real lined up.",
+   "top_factor": "Unannounced, unequal pay cut"
+  },
+  "8": {
+   "base": 25.0,
+   "policy": 36.0,
+   "feeling": -1.5,
+   "quote": "A 7% hit to my take-home with zero warning, and only two divisions? That's insulting, and with a toddler and a 74-minute commute every dollar counts. I'm not walking out tomorrow, but I'll start quietly looking, especially at anything closer to home.",
+   "top_factor": "Unannounced pay cut, unfair targeting"
+  },
+  "46": {
+   "base": 10.0,
+   "policy": 17.0,
+   "feeling": -1.0,
+   "quote": "Seven percent off my take-home with no warning, and only two divisions get hit? That's not great, and it'll make my team even harder to keep. But I've got nine years in and at my age I'm not jumping ship over this alone, so I'll grumble and keep my eyes open.",
+   "top_factor": "Unfair unannounced pay cut"
+  },
+  "25": {
+   "base": 40.0,
+   "policy": 52.0,
+   "feeling": -1.0,
+   "quote": "Seven percent off my check with two kids at home is not nothing, and the fact that only two divisions got hit makes it feel unfair. I'm not walking out tomorrow, but I'll be looking harder at anything closer to home that pays the same or better.",
+   "top_factor": "Pay cut, unfair targeting"
+  },
+  "20": {
+   "base": 8.0,
+   "policy": 14.0,
+   "feeling": -1.0,
+   "quote": "It's annoying, especially with no warning and only two divisions getting hit, but 7% isn't going to make me walk after 12 years with a kid in school and a short commute. I'll grumble, keep an eye on what's out there, and my team will be the ones actually jumping ship.",
+   "top_factor": "Unfair, unannounced pay cut"
+  },
+  "3": {
+   "base": 30.0,
+   "policy": 42.0,
+   "feeling": -1.0,
+   "quote": "Cutting commission with no warning, and only in two divisions, is pretty insulting, especially when I'm hitting my numbers. It's about a 7% pay drop, so I'll start looking around, but I'm not walking out until I actually have something better lined up.",
+   "top_factor": "Unfair, unannounced pay cut"
+  }
+ },
+ "expected": 48
+}

@@ -1,0 +1,348 @@
+{
+ "twin": "old",
+ "case": "S4b",
+ "seed": 9,
+ "model": "claude-sonnet-5-5",
+ "effort": "low",
+ "via": "batch",
+ "version": "v2",
+ "answers": {
+  "31": {
+   "base": 10.0,
+   "policy": 20.0,
+   "feeling": -1.0,
+   "quote": "It's rough seeing that many people go, and I'm glad I'm still here, but I'm worried about what's next and how much more work lands on us. I'll keep my head down and perform, but I'll quietly keep an eye on other openings.",
+   "top_factor": "Job insecurity after layoffs"
+  },
+  "33": {
+   "base": 12.0,
+   "policy": 22.0,
+   "feeling": -1.0,
+   "quote": "Glad it wasn't me, but it's rough watching colleagues go, and the workload will land on us who are left. With my commute and the kids I'm not jumping ship now, but I'll keep an eye out for something closer to home.",
+   "top_factor": "Job insecurity and survivor workload"
+  },
+  "17": {
+   "base": 8.0,
+   "policy": 14.0,
+   "feeling": -1.0,
+   "quote": "It's awful watching colleagues I've worked with for years get let go, and I'll be the one picking up the extra work and the mood in the office. But I've got a long commute and my parent at home, so I'm not jumping anywhere right now. I'll keep my head down and see how things settle.",
+   "top_factor": "Survivor workload and uncertainty"
+  },
+  "15": {
+   "base": 8.0,
+   "policy": 20.0,
+   "feeling": -1.0,
+   "quote": "It's unsettling to watch colleagues get cut, and I'm glad it wasn't me, but now we'll be doing more with fewer people and I don't know if there's another round coming. I'll keep my head down and quietly look around, but I'm not jumping without something better.",
+   "top_factor": "Job insecurity and workload"
+  },
+  "40": {
+   "base": 12.0,
+   "policy": 20.0,
+   "feeling": -1.0,
+   "quote": "It's rough watching colleagues go, and I'll be the one stuck running production with fewer people. I'm safe for now, but I'm not going to pretend I won't keep an eye on what else is out there, especially with this commute and my dad at home.",
+   "top_factor": "Survivor workload and insecurity"
+  },
+  "5": {
+   "base": 8.0,
+   "policy": 16.0,
+   "feeling": -1.0,
+   "quote": "It's scary, I'm glad I'm still here but I'm new and with a toddler I can't take chances. I'll keep my head down and work, but I'll quietly keep an eye out for other jobs in case things get worse.",
+   "top_factor": "Job insecurity with toddler"
+  },
+  "11": {
+   "base": 12.0,
+   "policy": 24.0,
+   "feeling": -1.0,
+   "quote": "It's grim watching colleagues get walked out, and now we'll be covering more work with fewer people. I'm not panicking since I'm safe for now, but I'll quietly keep an eye on what else is out there, especially with this commute.",
+   "top_factor": "Survivor workload and job insecurity"
+  },
+  "8": {
+   "base": 12.0,
+   "policy": 20.0,
+   "feeling": -1.0,
+   "quote": "I'm glad it wasn't me, but it's grim watching colleagues get walked out, and the workload will land on those of us left. With a 94-minute commute and two small kids I'll quietly keep an eye on what else is out there, but I'm not jumping without something solid.",
+   "top_factor": "Job insecurity and survivor workload"
+  },
+  "25": {
+   "base": 12.0,
+   "policy": 20.0,
+   "feeling": -1.0,
+   "quote": "It's rough seeing that many people go, and I'm glad I'm top performer and kept my job, but now everyone left will be stretched thin and nobody feels safe. I'm not rushing out the door with my dad at home and the long commute, but I'll keep an eye on what else is around.",
+   "top_factor": "Job insecurity after layoffs"
+  },
+  "0": {
+   "base": 14.0,
+   "policy": 22.0,
+   "feeling": -1.0,
+   "quote": "Of course I'm relieved it wasn't me, but it's scary to see so many go, and the rest of us will probably get more work. With the long commute and Mom at home I can't just jump, but I'll keep an eye out for something closer.",
+   "top_factor": "Job insecurity, heavier workload"
+  },
+  "12": {
+   "base": 8.0,
+   "policy": 18.0,
+   "feeling": -1.0,
+   "quote": "It's unsettling, and I feel bad for the ones who got let go. I'm glad I still have my job, but the workload will probably go up and I'll keep an eye on the market. With a toddler at home I won't jump without something solid, though.",
+   "top_factor": "Job insecurity and survivor workload"
+  },
+  "20": {
+   "base": 5.0,
+   "policy": 9.0,
+   "feeling": -1.0,
+   "quote": "It's awful watching colleagues I've worked with for years get let go, and I'll be the one holding the pieces together with a heavier workload. But with two small kids and a secure job on the same pay, I'm not going anywhere right now, though I'll keep my eyes open.",
+   "top_factor": "Survivor workload and uncertainty"
+  },
+  "43": {
+   "base": 8.0,
+   "policy": 14.0,
+   "feeling": -1.0,
+   "quote": "Survivor's job, same pay, so I'm not walking out, but I'll have more work on fewer people and I'll be sitting in that car 90 minutes each way for it. I'll keep my head down and keep an eye on what else is out there.",
+   "top_factor": "Survivor workload and job insecurity"
+  },
+  "38": {
+   "base": 10.0,
+   "policy": 22.0,
+   "feeling": -1.0,
+   "quote": "It's awful watching colleagues get cut, and I'm relieved it wasn't me, but I'll be keeping my CV updated and an eye out. Workload will go up and nobody knows if more cuts are coming.",
+   "top_factor": "Job insecurity and survivor workload"
+  },
+  "10": {
+   "base": 14.0,
+   "policy": 24.0,
+   "feeling": -1.0,
+   "quote": "Glad it wasn't me, but it's hard to feel safe when that many people are gone, and we'll all be doing more with fewer hands. I'm not rushing out the door, but I'll be keeping an eye on what else is out there, especially with this commute.",
+   "top_factor": "Job insecurity and workload after layoffs"
+  },
+  "16": {
+   "base": 8.0,
+   "policy": 16.0,
+   "feeling": -1.0,
+   "quote": "It's awful for the ones who got let go, and now we're supposed to do the same output with fewer people. I'm staying for now since I'm safe and the pay is the same, but I'll be keeping an eye on what else is out there, especially with that long commute.",
+   "top_factor": "Survivor workload and job insecurity"
+  },
+  "23": {
+   "base": 6.0,
+   "policy": 14.0,
+   "feeling": -1.0,
+   "quote": "It's awful watching colleagues I've worked with for years get let go, and I'll be the one running production with fewer people. I'm not going anywhere right now, but I'll be keeping an eye on what's out there.",
+   "top_factor": "Survivor workload and uncertainty"
+  },
+  "1": {
+   "base": 12.0,
+   "policy": 20.0,
+   "feeling": -1.0,
+   "quote": "It's scary seeing that many people go, and I'm glad it wasn't me, but now I'm wondering if I'm next and the workload will land on those of us left. I'm not running off though, with a kid and a 62-minute commute I can't just quit without something solid lined up.",
+   "top_factor": "Job insecurity after layoffs"
+  },
+  "36": {
+   "base": 7.0,
+   "policy": 14.0,
+   "feeling": -1.0,
+   "quote": "It's rough seeing colleagues go, and now we'll be carrying more work with less security. I'm fine for now since I kept my job, but I'll quietly keep my CV updated and see how things shake out.",
+   "top_factor": "Job insecurity and survivor workload"
+  },
+  "4": {
+   "base": 8.0,
+   "policy": 15.0,
+   "feeling": -1.0,
+   "quote": "It's scary seeing so many people go, and I'm glad it wasn't me, but now I'm wondering if I'm next and the workload will land on us who are left. With two kids I'm not going anywhere unless I have something solid lined up, but I'll keep my eyes open.",
+   "top_factor": "Job insecurity, more workload"
+  },
+  "28": {
+   "base": 8.0,
+   "policy": 16.0,
+   "feeling": -1.0,
+   "quote": "It's rough seeing a lot of people go, and I'm glad I'm still here, but now I'm wondering if I'm next round. I'm not going anywhere right now since my pay's the same and work is close to home, but I'll keep an eye out.",
+   "top_factor": "Job insecurity after survivors' layoffs"
+  },
+  "21": {
+   "base": 7.0,
+   "policy": 14.0,
+   "feeling": -1.0,
+   "quote": "It's awful seeing colleagues go, and I'll be the one stuck handling the fallout and the extra workload. But I've got two small kids and a secure job with the same pay, so I'm not rushing anywhere, though I'll keep my eyes open.",
+   "top_factor": "Survivor workload and job insecurity"
+  },
+  "30": {
+   "base": 8.0,
+   "policy": 17.0,
+   "feeling": -1.0,
+   "quote": "Glad I'm still here, but it's not nice seeing colleagues go, and now you wonder if more cuts are coming. I'll keep my head down and look around a bit, but I'm not rushing out.",
+   "top_factor": "Job insecurity after layoffs"
+  },
+  "6": {
+   "base": 10.0,
+   "policy": 20.0,
+   "feeling": -1.0,
+   "quote": "It's unsettling, I'm glad I'm still here and the top-performer label helps, but with only a year in I'm not exactly safe next round. I'll keep my head down, do my work, and quietly look at what else is out there.",
+   "top_factor": "Job insecurity after layoffs"
+  },
+  "32": {
+   "base": 10.0,
+   "policy": 20.0,
+   "feeling": -1.0,
+   "quote": "It's rough seeing that many colleagues go, and now we'll be stretched thinner doing the same work. I'm safe for now and I need the paycheck with my dad at home, so I'll keep my head down, but I'll quietly keep an eye out for something closer to home.",
+   "top_factor": "Job security and workload"
+  },
+  "39": {
+   "base": 10.0,
+   "policy": 20.0,
+   "feeling": -1.0,
+   "quote": "It's rough seeing that many colleagues go, and I'll be picking up extra work with less support. I'm glad I'm still here, but I'll keep an eye on the market and see how things settle.",
+   "top_factor": "Survivor workload and insecurity"
+  },
+  "2": {
+   "base": 15.0,
+   "policy": 24.0,
+   "feeling": -1.0,
+   "quote": "It's scary seeing that many people go, and I'm not sure my job is safe next round. But I'm not walking out of a permanent job on a hunch, so I'll keep my head down and quietly start looking.",
+   "top_factor": "Job insecurity after layoffs"
+  },
+  "44": {
+   "base": 5.0,
+   "policy": 9.0,
+   "feeling": -1.0,
+   "quote": "It's rough seeing colleagues I've worked with for years let go, and I'll be stuck with more work and a lot of worried people to manage. But I've got a secure job, short commute and a kid in school, so I'm not going anywhere unless things really fall apart.",
+   "top_factor": "Survivor stress, job security"
+  },
+  "14": {
+   "base": 8.0,
+   "policy": 17.0,
+   "feeling": -1.0,
+   "quote": "It's grim seeing colleagues go, and the workload will land on those of us left. I'm not running for the door, since my job and pay are safe for now, but I'll quietly keep an eye on what else is out there.",
+   "top_factor": "Survivor workload and job insecurity"
+  },
+  "3": {
+   "base": 25.0,
+   "policy": 35.0,
+   "feeling": -1.0,
+   "quote": "It's unsettling seeing so many people go, and I'm sure my workload will grow. I already have a long commute and I'm new here, so I'll quietly keep an eye on other openings, but I'm not walking out without something better.",
+   "top_factor": "Job insecurity, long commute"
+  },
+  "42": {
+   "base": 10.0,
+   "policy": 18.0,
+   "feeling": -1.0,
+   "quote": "It's grim, and as a production manager I'll be the one carrying the extra load and telling people who are left that things will be fine. I'm keeping my job and pay for now, so I'll stay put, but I'll quietly keep an eye on what else is out there, especially with this 70-minute commute.",
+   "top_factor": "Survivor workload and insecurity"
+  },
+  "18": {
+   "base": 10.0,
+   "policy": 20.0,
+   "feeling": -1.0,
+   "quote": "It's awful watching colleagues get let go, and I'll be the one picking up the pieces with a heavier workload. I'm keeping my head down for now, but I'll probably start looking around quietly, especially with that long commute.",
+   "top_factor": "Survivor stress, job insecurity"
+  },
+  "45": {
+   "base": 7.0,
+   "policy": 14.0,
+   "feeling": -1.0,
+   "quote": "It's rough seeing colleagues go, and I'll be the one carrying more work and delivering the bad news in my team. I'm keeping my job and my pay though, with two kids at home I'm not jumping anywhere, but I'll keep an ear out.",
+   "top_factor": "Survivor workload and job insecurity"
+  },
+  "7": {
+   "base": 12.0,
+   "policy": 22.0,
+   "feeling": -1.0,
+   "quote": "It's pretty awful watching people go, and I'm relieved it wasn't me, but now I'm wondering if I'm next round and whether the workload on the rest of us will get crazy. I'll keep my head down and see how it goes, but I'll probably glance at job ads more often.",
+   "top_factor": "Job insecurity and survivor workload"
+  },
+  "34": {
+   "base": 10.0,
+   "policy": 22.0,
+   "feeling": -1.0,
+   "quote": "It's unsettling, I kept my job but workload will land on those of us left and who knows if there's another round. I'm not walking out tomorrow, but I'll quietly keep an eye on what else is out there, especially with this long commute.",
+   "top_factor": "Job insecurity after layoffs"
+  },
+  "47": {
+   "base": 6.0,
+   "policy": 14.0,
+   "feeling": -1.0,
+   "quote": "It's rough. I keep my job, but I'm the one who has to run production with fewer people and look the others in the eye. I'll stay for now, but I'll be keeping an ear out.",
+   "top_factor": "Heavier workload, survivor guilt"
+  },
+  "13": {
+   "base": 8.0,
+   "policy": 17.0,
+   "feeling": -1.0,
+   "quote": "It's awful watching colleagues go, and now we'll be carrying more work with less certainty. I'm not leaving tomorrow, but I'll keep my CV updated and see how things look in a few months.",
+   "top_factor": "Job insecurity and workload"
+  },
+  "29": {
+   "base": 8.0,
+   "policy": 17.0,
+   "feeling": -1.0,
+   "quote": "It's rough seeing colleagues go, and I'm glad I'm still in, but it makes you wonder if I'm next. With a kid at home I'm not jumping ship, but I'll keep an eye on what else is out there.",
+   "top_factor": "Job insecurity after layoffs"
+  },
+  "19": {
+   "base": 7.0,
+   "policy": 14.0,
+   "feeling": -1.0,
+   "quote": "It's awful watching colleagues I've worked with for years get let go, and we'll be expected to deliver the same with far fewer people. I'm keeping my head down for now, but I'll be keeping an eye on what's out there.",
+   "top_factor": "Survivor workload and uncertainty"
+  },
+  "37": {
+   "base": 8.0,
+   "policy": 17.0,
+   "feeling": -1.0,
+   "quote": "It's rough seeing colleagues go, and I'm glad I kept my job, but now everyone's going to be doing more with less and nobody knows if there's a second round. I can't take risks with my dad living with me, so I'll keep my head down and quietly look around.",
+   "top_factor": "Job insecurity, survivor workload"
+  },
+  "9": {
+   "base": 12.0,
+   "policy": 20.0,
+   "feeling": -1.0,
+   "quote": "It's unsettling, and I'm glad it wasn't me, but now there's more work and I keep wondering if round two is coming. I'm not walking out, with Dad at home and the commute I'm not starting a job hunt lightly, but I'll keep my eyes open.",
+   "top_factor": "Job insecurity and extra workload"
+  },
+  "26": {
+   "base": 14.0,
+   "policy": 24.0,
+   "feeling": -1.0,
+   "quote": "It's a relief I'm still in, but it's unsettling to see this many people go, and I'm wondering if it's only the first round. I already spend three hours a day commuting, so if something closer turns up I'd look at it, but I'm not walking out without another job lined up.",
+   "top_factor": "Job insecurity after layoffs"
+  },
+  "22": {
+   "base": 8.0,
+   "policy": 17.0,
+   "feeling": -1.0,
+   "quote": "It's rough, and I'm relieved it wasn't me, but I'll be the one carrying the workload and telling my team who's gone. I'm not walking out, but I'll quietly keep an eye on what else is out there.",
+   "top_factor": "Survivor workload and uncertainty"
+  },
+  "46": {
+   "base": 6.0,
+   "policy": 14.0,
+   "feeling": -1.0,
+   "quote": "It's grim, and as a production manager I'll probably be the one carrying out a lot of it and then covering the extra workload. I'm keeping my job and my pay for now, so I'm staying put, but I'll be keeping an eye on the market quietly.",
+   "top_factor": "Survivor workload and uncertainty"
+  },
+  "41": {
+   "base": 8.0,
+   "policy": 15.0,
+   "feeling": -1.0,
+   "quote": "It's rough watching colleagues go, and I'll be the one running production with fewer people and having to deliver the news and the extra workload. I'm staying for now since my job is safe and I've got the kids, but I'll quietly keep an eye on what else is out there.",
+   "top_factor": "Survivor workload and uncertainty"
+  },
+  "24": {
+   "base": 14.0,
+   "policy": 22.0,
+   "feeling": -1.0,
+   "quote": "It's rough seeing a lot of people go, and now we'll probably have more work on fewer people. I'm glad I kept my job, but with a toddler and that long commute I'll keep an eye out for something closer.",
+   "top_factor": "Job insecurity after layoffs"
+  },
+  "35": {
+   "base": 12.0,
+   "policy": 22.0,
+   "feeling": -1.0,
+   "quote": "Glad I'm not on the list, but it's unsettling to watch that many people go, and the workload will land on those of us who stay. With a 90-minute commute each way I'll probably start looking around quietly, though I won't jump unless something clearly better comes up.",
+   "top_factor": "Job insecurity and survivor workload"
+  },
+  "27": {
+   "base": 25.0,
+   "policy": 33.0,
+   "feeling": -1.0,
+   "quote": "It's unsettling seeing so many people go, and I'll probably end up with more work. I'm glad I kept my job, but I'll keep an eye out for something closer to home.",
+   "top_factor": "Job insecurity and long commute"
+  }
+ },
+ "expected": 48
+}

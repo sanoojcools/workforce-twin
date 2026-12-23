@@ -1,0 +1,348 @@
+{
+ "twin": "old",
+ "case": "S5",
+ "seed": 9,
+ "model": "claude-sonnet-5-5",
+ "effort": "low",
+ "via": "batch",
+ "version": "v2",
+ "answers": {
+  "17": {
+   "base": 8.0,
+   "policy": 20.0,
+   "feeling": -1.0,
+   "quote": "Three hours a day in the car with a kid in school is brutal, and I'm annoyed, but I'll try to get an exception or work out a schedule before I think about leaving. If nobody else is making people come back, though, I'll start looking around.",
+   "top_factor": "86-minute commute, childcare"
+  },
+  "46": {
+   "base": 8.0,
+   "policy": 11.0,
+   "feeling": -1.0,
+   "quote": "Honestly it's a hassle but my commute is short and I live alone, so the office isn't the worst thing for me. I'd rather have the flexibility, but I'm not job hunting over a few days a week.",
+   "top_factor": "Loss of flexibility, short commute"
+  },
+  "39": {
+   "base": 10.0,
+   "policy": 15.0,
+   "feeling": -1.0,
+   "quote": "Honestly it's a bit annoying, but my commute is short and I live alone, so some office days won't kill me and I might even enjoy seeing people. I'll grumble, but I'm not going to uproot a good job over it, though I'll keep an eye on what other companies do.",
+   "top_factor": "Short commute, mild annoyance"
+  },
+  "7": {
+   "base": 12.0,
+   "policy": 15.0,
+   "feeling": -0.5,
+   "quote": "Honestly it's fine for me, I live fifteen minutes away and I'm new, so being around people probably helps. It's a bit annoying that nobody else is doing it yet, but I'm not going to quit over a few days in the office.",
+   "top_factor": "Short commute, new hire"
+  },
+  "14": {
+   "base": 10.0,
+   "policy": 16.0,
+   "feeling": -1.0,
+   "quote": "It's annoying and I'd rather keep the flexibility, but a 28-minute commute isn't awful and I live alone, so some office time might even help. I'm not quitting over it, though I'll quietly see what other places are doing.",
+   "top_factor": "Loss of flexibility, mild"
+  },
+  "8": {
+   "base": 10.0,
+   "policy": 22.0,
+   "feeling": -1.0,
+   "quote": "A 94-minute commute each way with a toddler at home is brutal, and I'm annoyed we're the only big tech company forcing it. I'll try for an exception first and grumble, but I'm not walking out unless it turns out to be really rigid.",
+   "top_factor": "Long commute with toddler"
+  },
+  "41": {
+   "base": 6.0,
+   "policy": 14.0,
+   "feeling": -1.0,
+   "quote": "A 77-minute commute each way with a toddler at home is a real hit, and I'm annoyed we're first to do this. But I've got 15 years here, so I'll push for an exception or a lighter schedule before I think about leaving.",
+   "top_factor": "Long commute, toddler at home"
+  },
+  "1": {
+   "base": 12.0,
+   "policy": 24.0,
+   "feeling": -1.0,
+   "quote": "Seventy-nine minutes each way with a kid in primary school is brutal, and I just got here. I'll try for an exception and see how it goes, but I'm not walking out over it before I've got another offer in hand.",
+   "top_factor": "Long commute with child"
+  },
+  "6": {
+   "base": 12.0,
+   "policy": 15.0,
+   "feeling": -1.0,
+   "quote": "Honestly it's annoying, but my commute is like 13 minutes so it's not the end of the world. I'd rather keep the flexibility, but I'm not job hunting over a few days a week in the office.",
+   "top_factor": "Short commute, mild annoyance"
+  },
+  "34": {
+   "base": 10.0,
+   "policy": 22.0,
+   "feeling": -1.0,
+   "quote": "A 94-minute commute each way for a few days a week is a real hit, and I haven't heard a good reason for it beyond 'we want people back.' I'll grumble, try for an exception, and probably comply while I quietly see what else is out there.",
+   "top_factor": "94-minute commute each way"
+  },
+  "31": {
+   "base": 15.0,
+   "policy": 22.0,
+   "feeling": -1.0,
+   "quote": "It's annoying, mostly because nobody else is making people come back yet, but 29 minutes isn't awful and I'll just go in on the required days. I'll keep an eye on what other companies do, but I'm not quitting over this.",
+   "top_factor": "Lost flexibility, short commute"
+  },
+  "19": {
+   "base": 8.0,
+   "policy": 16.0,
+   "feeling": -1.0,
+   "quote": "It's annoying, two hours a day in the car for work I do just as well from my desk at home, and nobody else in big tech is doing this yet. But I've got ten years in and a good role, so I'll probably grumble, push for an exception, and go in my days.",
+   "top_factor": "Commute time and lost flexibility"
+  },
+  "28": {
+   "base": 10.0,
+   "policy": 17.0,
+   "feeling": -1.0,
+   "quote": "It's annoying, especially with a toddler and daycare drop-offs to juggle, but hybrid isn't terrible and the commute is short. I'll grumble, keep an eye on what other companies do, but I'm not walking out over this.",
+   "top_factor": "Childcare logistics and flexibility loss"
+  },
+  "22": {
+   "base": 10.0,
+   "policy": 14.0,
+   "feeling": -1.0,
+   "quote": "Honestly it's annoying, but 31 minutes isn't terrible and no partner or kids to juggle. I'll grumble, go in a few days a week, and keep an eye on whether anyone else in tech follows suit.",
+   "top_factor": "Loss of remote flexibility"
+  },
+  "13": {
+   "base": 8.0,
+   "policy": 13.0,
+   "feeling": -1.0,
+   "quote": "It's annoying, but my commute is only ten minutes so it's not the end of the world. Daycare logistics get harder, and I'm irritated that we're first among the big tech companies to do this, but I'm not quitting over it.",
+   "top_factor": "Short commute, toddler logistics"
+  },
+  "27": {
+   "base": 12.0,
+   "policy": 22.0,
+   "feeling": -1.0,
+   "quote": "Ugh, 96 minutes each way is brutal, and I've barely been in since I started doing this remotely. I'll try to get an exception or just go in the minimum days, and I'll look around a bit, but I'm not walking out over this alone.",
+   "top_factor": "96-minute commute burden"
+  },
+  "33": {
+   "base": 10.0,
+   "policy": 20.0,
+   "feeling": -1.0,
+   "quote": "An hour each way with two little kids is a real hit, and I'm annoyed, but hybrid isn't full-time so I'll probably make it work. I'll quietly look around, and if other big companies stay flexible, that changes things.",
+   "top_factor": "Long commute, young kids"
+  },
+  "11": {
+   "base": 12.0,
+   "policy": 22.0,
+   "feeling": -1.0,
+   "quote": "Seventy-one minutes each way for a few days a week is a real hit, and I live alone so it's not like the office is where my life is. I'll grumble, ask about an exception, and probably comply while I quietly see what else is out there.",
+   "top_factor": "Long commute, lost flexibility"
+  },
+  "18": {
+   "base": 8.0,
+   "policy": 14.0,
+   "feeling": -1.0,
+   "quote": "Honestly it's annoying, over two hours a day in the car for work I've done fine from home for two years. I'll grumble, go in the days I have to, and keep an eye on what other places are doing, but I'm not walking out over it.",
+   "top_factor": "Long commute, lost flexibility"
+  },
+  "35": {
+   "base": 12.0,
+   "policy": 22.0,
+   "feeling": -1.0,
+   "quote": "A 78-minute commute each way to sit on video calls with people who are mostly elsewhere is pretty annoying, and I'll try for an exception first. I'm not walking out over it, but I'll start paying more attention to recruiter emails, especially if other big companies stay remote.",
+   "top_factor": "78-minute commute each way"
+  },
+  "4": {
+   "base": 12.0,
+   "policy": 16.0,
+   "feeling": -0.5,
+   "quote": "It's annoying to lose the flexibility, especially with school pickups, but my commute is only 11 minutes so it's not a big deal for me. I'll grumble and go in, and I'm not about to leave over it.",
+   "top_factor": "Short commute, childcare logistics"
+  },
+  "9": {
+   "base": 12.0,
+   "policy": 27.0,
+   "feeling": -1.0,
+   "quote": "Three hours a day in the car with a toddler at home is brutal, and nobody else is making people come back yet. I'll push for an exception and probably grudgingly comply, but I'll start quietly looking around if it sticks.",
+   "top_factor": "88-minute commute, toddler"
+  },
+  "47": {
+   "base": 8.0,
+   "policy": 12.0,
+   "feeling": -1.0,
+   "quote": "Not thrilled, since remote has worked fine for my team, but it's a 30-minute commute and hybrid is hardly the end of the world. I'll grumble, go in, and see whether competitors follow, because that would change things.",
+   "top_factor": "Loss of remote flexibility"
+  },
+  "24": {
+   "base": 12.0,
+   "policy": 22.0,
+   "feeling": -1.0,
+   "quote": "Ugh, almost an hour each way with a kid in school is a pain, and I just got here. But it's hybrid, not five days, so I'll probably grumble and deal with it while I keep an eye on what other companies do.",
+   "top_factor": "Long commute with child"
+  },
+  "12": {
+   "base": 10.0,
+   "policy": 17.0,
+   "feeling": -1.0,
+   "quote": "It's annoying, mostly because of the childcare scramble, but a 22-minute commute is manageable and hybrid isn't full-time. I'll grumble and adjust, though I'll quietly look around if other big companies stay flexible and we get strict about it.",
+   "top_factor": "Childcare logistics, loss of flexibility"
+  },
+  "21": {
+   "base": 6.0,
+   "policy": 11.0,
+   "feeling": -1.0,
+   "quote": "It's annoying, especially with my mom at home and a half-hour drive each way, but I've been here eleven years and I'll work out a schedule. I'll ask about flexibility, but I'm not walking out over this unless every other company stays remote.",
+   "top_factor": "Elder care and commute"
+  },
+  "29": {
+   "base": 10.0,
+   "policy": 16.0,
+   "feeling": -1.0,
+   "quote": "It's a pain with a toddler and my partner's job, and daycare pickup gets tighter. But hybrid isn't full-time, and I'm junior with two years in, so I'll probably just make it work and see how rigid they actually are.",
+   "top_factor": "Childcare logistics and lost flexibility"
+  },
+  "15": {
+   "base": 12.0,
+   "policy": 20.0,
+   "feeling": -1.0,
+   "quote": "Ugh, I'm not thrilled, and I'll miss the flexibility, but a 30-minute commute and living alone means the office isn't the worst thing. I'll grumble, go in my days, and keep an eye on what other companies do.",
+   "top_factor": "Loss of flexibility, short commute"
+  },
+  "16": {
+   "base": 8.0,
+   "policy": 17.0,
+   "feeling": -1.0,
+   "quote": "A 68-minute commute each way with my mom at home is a real hit, and I'm annoyed that I'm the first big tech company doing this. But I've got 14 years here and a team I like, so I'll ask for flexibility on days and see how it plays out before I think about anything bigger.",
+   "top_factor": "Commute and elder care"
+  },
+  "23": {
+   "base": 8.0,
+   "policy": 11.0,
+   "feeling": 0.0,
+   "quote": "Honestly it's fine for me, I'm 17 minutes away and live alone, so a bit of office time won't hurt and might even be nice. I do feel for my team members with long commutes or kids, and I'll be the one fielding their complaints.",
+   "top_factor": "Short commute, lives alone"
+  },
+  "37": {
+   "base": 12.0,
+   "policy": 17.0,
+   "feeling": -1.0,
+   "quote": "Honestly it's annoying but not a dealbreaker, I live 13 minutes away so the commute isn't the issue. It's more that other big tech companies aren't forcing it yet, and school pickups get harder to juggle. I'll grumble, go in my days, and see how the rest of the industry moves.",
+   "top_factor": "Lost flexibility, short commute"
+  },
+  "45": {
+   "base": 8.0,
+   "policy": 13.0,
+   "feeling": -1.0,
+   "quote": "Honestly it's annoying, but my commute is 14 minutes so it's not like I'm getting hit the way some people are. The toddler daycare logistics are a hassle, though, and I don't love being first to do this when the other big tech companies haven't.",
+   "top_factor": "Childcare logistics, short commute"
+  },
+  "25": {
+   "base": 12.0,
+   "policy": 18.0,
+   "feeling": -1.0,
+   "quote": "A 56-minute commute each way with a toddler at home is going to make my days a lot harder, and daycare pickup gets messy. I'll grumble and try to ask for an exception, but I'm a year in and not about to quit over it unless something better comes along.",
+   "top_factor": "Commute plus toddler logistics"
+  },
+  "36": {
+   "base": 8.0,
+   "policy": 17.0,
+   "feeling": -1.0,
+   "quote": "It's annoying, especially with a toddler and daycare pickup juggling, but hybrid isn't the end of the world. I'll see how strict they are, and if competitors stay remote I'll quietly start looking around.",
+   "top_factor": "Toddler logistics, lost flexibility"
+  },
+  "5": {
+   "base": 10.0,
+   "policy": 17.0,
+   "feeling": -1.0,
+   "quote": "Ugh, daycare drop-off plus a 30-minute commute each way is going to make my days a lot tighter, but I'm not going to quit over it. I'll ask about flexibility and see how strict they actually are.",
+   "top_factor": "Toddler logistics and commute"
+  },
+  "20": {
+   "base": 8.0,
+   "policy": 14.0,
+   "feeling": -1.0,
+   "quote": "It's a pain with a toddler and a partner who also works full time, and I'm not thrilled that we're going first while everyone else is still remote. But 35 minutes isn't awful, and I've put in eleven years here, so I'll make the schedule work and see how my team reacts before I even think about looking around.",
+   "top_factor": "Toddler logistics, being first mover"
+  },
+  "43": {
+   "base": 8.0,
+   "policy": 17.0,
+   "feeling": -1.0,
+   "quote": "Eighty minutes each way for a few days a week is a real hit, and I'm annoyed, but I'm not walking out over it. I'll push for an exception or the lightest schedule I can get, and I'll quietly start looking around if others don't force it.",
+   "top_factor": "80-minute commute burden"
+  },
+  "38": {
+   "base": 12.0,
+   "policy": 17.0,
+   "feeling": -1.0,
+   "quote": "It's annoying, but a 26-minute commute and a few days a week is manageable. I'd rather have the flexibility, but I'm not quitting over it unless they get strict about it.",
+   "top_factor": "Lost flexibility, manageable commute"
+  },
+  "32": {
+   "base": 8.0,
+   "policy": 20.0,
+   "feeling": -1.0,
+   "quote": "Eighty minutes each way with a toddler is brutal, and I'm annoyed we're first to force it. I'll ask for an exception and grumble, but I'm not walking away from seven years unless they get strict and I find something remote that's actually better.",
+   "top_factor": "80-minute commute, toddler"
+  },
+  "10": {
+   "base": 10.0,
+   "policy": 22.0,
+   "feeling": -1.5,
+   "quote": "Three hours a day in the car for meetings I can take on Zoom is ridiculous, and nobody else big is doing this yet. I'll push for an exception and start quietly looking, but I'm not walking out tomorrow.",
+   "top_factor": "98-minute commute each way"
+  },
+  "26": {
+   "base": 12.0,
+   "policy": 22.0,
+   "feeling": -1.0,
+   "quote": "A 73-minute commute each way a few days a week is a real hit on my time and money, and I'm annoyed that we're first among the big companies to do this. But I'm junior, I live alone so the office isn't the worst for social stuff, and I'm not quitting over it yet. I'll comply and see whether peers follow or whether other places stay remote.",
+   "top_factor": "Long commute, peers still remote"
+  },
+  "42": {
+   "base": 8.0,
+   "policy": 18.0,
+   "feeling": -1.5,
+   "quote": "A three-hour round trip on office days is a big hit for me, and I've been fully productive at home for two years. I'll push for an exception first, and if that fails I'll grumble and comply while keeping an eye on what else is out there.",
+   "top_factor": "92-minute each-way commute"
+  },
+  "3": {
+   "base": 12.0,
+   "policy": 22.0,
+   "feeling": -1.0,
+   "quote": "An hour+ each way is rough and nobody else big is forcing people back yet, so it's annoying. But I'm only three years in and I like my team, so I'll probably grumble, come in on the required days, and see how things play out before I think about leaving.",
+   "top_factor": "Long commute, no competitor mandates"
+  },
+  "2": {
+   "base": 12.0,
+   "policy": 25.0,
+   "feeling": -1.0,
+   "quote": "A 91-minute commute each way for days I'd be on Zoom with my team anyway is miserable, and I'm annoyed. But I'm junior and the job market is still decent, so I'll probably try for an exception first and start casually looking if it doesn't work out.",
+   "top_factor": "91-minute commute each way"
+  },
+  "40": {
+   "base": 6.0,
+   "policy": 14.0,
+   "feeling": -1.0,
+   "quote": "A 73-minute commute each way with my dad at home is a real hit, and I'm annoyed. But thirteen years in, I'm not walking out over this. I'll ask for an exception and try to cut down the days if they say no.",
+   "top_factor": "Long commute, parent care"
+  },
+  "0": {
+   "base": 12.0,
+   "policy": 22.0,
+   "feeling": -1.0,
+   "quote": "A 63-minute commute each way with two little kids is a real hit on childcare and my days, and I'm annoyed that other big tech isn't doing this. But I'm new, I need this job, so I'll probably ask for an exception and otherwise just deal with it while I quietly look around.",
+   "top_factor": "Long commute, young kids"
+  },
+  "44": {
+   "base": 10.0,
+   "policy": 16.0,
+   "feeling": -1.0,
+   "quote": "It's annoying, and the 33-minute commute each way plus school pickups gets messy, but hybrid is livable and I'm not walking away from five years here over it. If other big tech stays fully remote for long though, I'll at least start looking around.",
+   "top_factor": "Lost flexibility, manageable commute"
+  },
+  "30": {
+   "base": 12.0,
+   "policy": 20.0,
+   "feeling": -1.0,
+   "quote": "Honestly it's annoying, but I live alone and the commute is only about 25 minutes, so a few days in the office isn't going to wreck me. I'll grumble, but I'm not walking away from a good job over it, though I'll probably start looking at who's still flexible.",
+   "top_factor": "Loss of remote flexibility"
+  }
+ },
+ "expected": 48
+}

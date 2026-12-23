@@ -1,0 +1,1537 @@
+{
+ "version": "r1",
+ "engine": "e2",
+ "learned": {
+  "gain": {
+   "mu": 1.6621965347618086,
+   "sd": 0.4637229793314781,
+   "n": 2
+  },
+  "loss": {
+   "mu": 0.4453234699437743,
+   "sd": 0.49386244937843193,
+   "n": 1
+  }
+ },
+ "forecasts": {
+  "S1": {
+   "study": "S1",
+   "old": {
+    "change": 0.527,
+    "each_run": [
+     0.522,
+     0.571,
+     0.527
+    ],
+    "range": [
+     0.522,
+     0.571
+    ]
+   },
+   "rule": {
+    "change": 0.241
+   },
+   "nothing": {
+    "change": 0.0
+   },
+   "new": {
+    "change": 0.26685415390592837,
+    "each_run": [
+     0.26471948044554616,
+     0.26885928987891017,
+     0.26685415390592837
+    ],
+    "range": [
+     0.11101759805469287,
+     0.5919737150942816
+    ],
+    "start_rate": 0.03,
+    "quit_rate_points": 0.8005624617177851,
+    "leavers_before": 30.0,
+    "extra_leavers": 8.005624617177851,
+    "extra_range": [
+     3.340267412906431,
+     17.76995570885058
+    ],
+    "pay_equivalent": -13.373999999999995,
+    "feeling": -1.7089999999999992,
+    "no_difference_share": 0,
+    "order_fixes": 0,
+    "segments": {
+     "High performers": {
+      "people": 200,
+      "start_rate": 0.01378699917649556,
+      "change": 0.27578981620376286,
+      "range": [
+       0.13368815661105932,
+       0.6435742701628265
+      ],
+      "extra_leavers": 0.7604627937774276,
+      "extra_range": [
+       0.36863170102077664,
+       1.774591586549723
+      ]
+     },
+     "Everyone else (performance)": {
+      "people": 800,
+      "start_rate": 0.03405325020587612,
+      "change": 0.2659497177067631,
+      "range": [
+       0.133192866751281,
+       0.6253774785633154
+      ],
+      "extra_leavers": 7.245161823400417,
+      "extra_range": [
+       3.62852001369543,
+       17.036908600509197
+      ]
+     },
+     "Critical roles": {
+      "people": 150,
+      "start_rate": 0.03000000000000001,
+      "change": 0.2689096244681428,
+      "range": [
+       0.1352472075998683,
+       0.6235981152931225
+      ],
+      "extra_leavers": 1.2100933101066422,
+      "extra_range": [
+       0.6086124341994071,
+       2.80619151881905
+      ]
+     },
+     "Other roles": {
+      "people": 850,
+      "start_rate": 0.03000000000000001,
+      "change": 0.266491423806714,
+      "range": [
+       0.13276910815286508,
+       0.6289076867647769
+      ],
+      "extra_leavers": 6.795531307071203,
+      "extra_range": [
+       3.3856122578980576,
+       16.037146012501804
+      ]
+     },
+     "Strong outside options": {
+      "people": 300,
+      "start_rate": 0.05078170384825881,
+      "change": 0.3182071617864586,
+      "range": [
+       0.15110153598340922,
+       0.7372092796053197
+      ],
+      "extra_leavers": 4.847730555670471,
+      "extra_range": [
+       2.3019580353979507,
+       11.23102299333166
+      ]
+     },
+     "Weak outside options": {
+      "people": 700,
+      "start_rate": 0.02109355549360338,
+      "change": 0.21457184482352143,
+      "range": [
+       0.10654626593705341,
+       0.49219106172061655
+      ],
+      "extra_leavers": 3.168258181304859,
+      "extra_range": [
+       1.5732077012256205,
+       7.267441631701568
+      ]
+     }
+    },
+    "trust": {
+     "trust": false,
+     "label": "Don't trust the number here",
+     "why": [
+      "this kind of policy was never checked against a real outcome while the twin was built"
+     ]
+    }
+   }
+  },
+  "S2": {
+   "study": "S2",
+   "old": {
+    "change": 0.369,
+    "each_run": [
+     0.369,
+     0.444,
+     0.361
+    ],
+    "range": [
+     0.361,
+     0.444
+    ]
+   },
+   "rule": {
+    "change": 0.236
+   },
+   "nothing": {
+    "change": 0.0
+   },
+   "new": {
+    "change": 0.15345171744528785,
+    "each_run": [
+     0.15838521406447925,
+     0.15345171744528785,
+     0.15115895369589838
+    ],
+    "range": [
+     0.04050161337185727,
+     0.344961844459488
+    ],
+    "start_rate": 0.036,
+    "quit_rate_points": 0.5524261828030362,
+    "leavers_before": 36.0,
+    "extra_leavers": 5.524261828030363,
+    "extra_range": [
+     1.464355274151769,
+     12.452318345497128
+    ],
+    "pay_equivalent": -8.308999999999996,
+    "feeling": -1.4999999999999991,
+    "no_difference_share": 0,
+    "order_fixes": 0,
+    "segments": {
+     "High performers": {
+      "people": 200,
+      "start_rate": 0.016966680977173933,
+      "change": 0.1653007493247416,
+      "range": [
+       0.08369429606106804,
+       0.3448836800448703
+      ],
+      "extra_leavers": 0.5609210158161376,
+      "extra_range": [
+       0.2840028841754571,
+       1.1703062747110078
+      ]
+     },
+     "Everyone else (performance)": {
+      "people": 800,
+      "start_rate": 0.04075832975570652,
+      "change": 0.15174823379441227,
+      "range": [
+       0.07597600172284436,
+       0.30647505839820866
+      ],
+      "extra_leavers": 4.948003642270959,
+      "extra_range": [
+       2.477323945391852,
+       9.993129193674875
+      ]
+     },
+     "Critical roles": {
+      "people": 150,
+      "start_rate": 0.03600000000000002,
+      "change": 0.16016331835350894,
+      "range": [
+       0.07926689991674081,
+       0.3224409752320665
+      ],
+      "extra_leavers": 0.8648819191089481,
+      "extra_range": [
+       0.4280412595504003,
+       1.7411812662531587
+      ]
+     },
+     "Other roles": {
+      "people": 850,
+      "start_rate": 0.036000000000000004,
+      "change": 0.15174109322760088,
+      "range": [
+       0.07567496255371707,
+       0.3154012153500097
+      ],
+      "extra_leavers": 4.6432774527645835,
+      "extra_range": [
+       2.315653854143741,
+       9.65127718971029
+      ]
+     },
+     "Strong outside options": {
+      "people": 300,
+      "start_rate": 0.06007750038191963,
+      "change": 0.18620069249361593,
+      "range": [
+       0.08701670230466,
+       0.37821452514308934
+      ],
+      "extra_leavers": 3.3559416523196703,
+      "extra_range": [
+       1.5683237897824782,
+       6.816654983619444
+      ]
+     },
+     "Weak outside options": {
+      "people": 700,
+      "start_rate": 0.0256810712648916,
+      "change": 0.12401847099306273,
+      "range": [
+       0.06344322024580716,
+       0.25865322831312215
+      ],
+      "extra_leavers": 2.2294490342150133,
+      "extra_range": [
+       1.1405029022847502,
+       4.649744392442494
+      ]
+     }
+    },
+    "trust": {
+     "trust": false,
+     "label": "Don't trust the number here",
+     "why": [
+      "this kind of policy was never checked against a real outcome while the twin was built"
+     ]
+    }
+   }
+  },
+  "S3": {
+   "study": "S3",
+   "old": {
+    "change": 0.613,
+    "each_run": [
+     0.6,
+     0.628,
+     0.613
+    ],
+    "range": [
+     0.6,
+     0.628
+    ]
+   },
+   "rule": {
+    "change": 0.242
+   },
+   "nothing": {
+    "change": 0.0
+   },
+   "new": {
+    "change": 0.11484663089468561,
+    "each_run": [
+     0.11699059120624833,
+     0.1129183114601271,
+     0.11484663089468561
+    ],
+    "range": [
+     0.017024099736017716,
+     0.26014165739715445
+    ],
+    "start_rate": 0.2,
+    "quit_rate_points": 2.296932617893712,
+    "leavers_before": 200.0,
+    "extra_leavers": 22.969326178937123,
+    "extra_range": [
+     3.3103256243903765,
+     51.636900711265625
+    ],
+    "pay_equivalent": -7.542999999999995,
+    "feeling": -1.2620833333333328,
+    "no_difference_share": 0,
+    "order_fixes": 0,
+    "segments": {
+     "High performers": {
+      "people": 200,
+      "start_rate": 0.12435626288263545,
+      "change": 0.1161983810236431,
+      "range": [
+       0.060274899998690026,
+       0.20729495990622182
+      ],
+      "extra_leavers": 2.889999283422558,
+      "extra_range": [
+       1.4991122618923307,
+       5.155685305668695
+      ]
+     },
+     "Everyone else (performance)": {
+      "people": 800,
+      "start_rate": 0.21891093427934102,
+      "change": 0.11429641083169884,
+      "range": [
+       0.0617112753105183,
+       0.20473880640564446
+      ],
+      "extra_leavers": 20.016587263954055,
+      "extra_range": [
+       10.807418347036146,
+       35.855650714797385
+      ]
+     },
+     "Critical roles": {
+      "people": 150,
+      "start_rate": 0.1999999999999999,
+      "change": 0.11443226622173097,
+      "range": [
+       0.060507731164202674,
+       0.2033249365152422
+      ],
+      "extra_leavers": 3.4329679866519247,
+      "extra_range": [
+       1.815231934926078,
+       6.099748095457258
+      ]
+     },
+     "Other roles": {
+      "people": 850,
+      "start_rate": 0.19999999999999993,
+      "change": 0.11491975407226596,
+      "range": [
+       0.06102724984592361,
+       0.20564314186052876
+      ],
+      "extra_leavers": 19.53635819228519,
+      "extra_range": [
+       10.374632473807,
+       34.959334116289845
+      ]
+     },
+     "Strong outside options": {
+      "people": 300,
+      "start_rate": 0.28110377408366766,
+      "change": 0.12729727368249444,
+      "range": [
+       0.06597688213714137,
+       0.22566883788196876
+      ],
+      "extra_leavers": 10.73512321881321,
+      "extra_range": [
+       5.563905171307122,
+       19.030908606509016
+      ]
+     },
+     "Weak outside options": {
+      "people": 700,
+      "start_rate": 0.16524123967842805,
+      "change": 0.10723250711864374,
+      "range": [
+       0.05662703836657508,
+       0.19644593633492605
+      ],
+      "extra_leavers": 12.403462687077376,
+      "extra_range": [
+       6.549985413307536,
+       22.722679034840894
+      ]
+     }
+    },
+    "trust": {
+     "trust": false,
+     "label": "Don't trust the number here",
+     "why": [
+      "this kind of policy was never checked against a real outcome while the twin was built"
+     ]
+    }
+   }
+  },
+  "S4a": {
+   "study": "S4",
+   "old": {
+    "change": 0.476,
+    "each_run": [
+     0.455,
+     0.476,
+     0.481
+    ],
+    "range": [
+     0.455,
+     0.481
+    ]
+   },
+   "rule": {
+    "change": 0.242
+   },
+   "nothing": {
+    "change": 0.0
+   },
+   "new": {
+    "change": 0.02939950530553337,
+    "each_run": [
+     0.03216698909315241,
+     0.02908263503250641,
+     0.02939950530553337
+    ],
+    "range": [
+     -0.04286995664000306,
+     0.12022188938461816
+    ],
+    "start_rate": 0.24,
+    "quit_rate_points": 0.7055881273328009,
+    "leavers_before": 240.0,
+    "extra_leavers": 7.0558812733280085,
+    "extra_range": [
+     -10.284695536108282,
+     28.623183142080148
+    ],
+    "pay_equivalent": -2.252083333333332,
+    "feeling": -0.8593333333333328,
+    "no_difference_share": 0,
+    "order_fixes": 0,
+    "segments": {
+     "High performers": {
+      "people": 200,
+      "start_rate": 0.1546721029485553,
+      "change": 0.023140015888284182,
+      "range": [
+       0.01243139273403424,
+       0.047364301496552665
+      ],
+      "extra_leavers": 0.7158229839407788,
+      "extra_range": [
+       0.38455793135049304,
+       1.46518722343224
+      ]
+     },
+     "Everyone else (performance)": {
+      "people": 800,
+      "start_rate": 0.2613319742628613,
+      "change": 0.030325691619207173,
+      "range": [
+       0.016741349131049365,
+       0.06248305849252198
+      ],
+      "extra_leavers": 6.34005828938729,
+      "extra_range": [
+       3.5000398561927724,
+       13.063056827066081
+      ]
+     },
+     "Critical roles": {
+      "people": 150,
+      "start_rate": 0.24,
+      "change": 0.022510786513928016,
+      "range": [
+       0.01215201314257106,
+       0.04641272984702132
+      ],
+      "extra_leavers": 0.8103883145014079,
+      "extra_range": [
+       0.4374724731325578,
+       1.6708582744927662
+      ]
+     },
+     "Other roles": {
+      "people": 850,
+      "start_rate": 0.24000000000000016,
+      "change": 0.030859132796166477,
+      "range": [
+       0.016850070732394286,
+       0.06392535225819396
+      ],
+      "extra_leavers": 6.2952630904179605,
+      "extra_range": [
+       3.4374144294084337,
+       13.040771860671565
+      ]
+     },
+     "Strong outside options": {
+      "people": 300,
+      "start_rate": 0.3292447383930716,
+      "change": 0.02498657071693522,
+      "range": [
+       0.012681147976663178,
+       0.05055130859168554
+      ],
+      "extra_leavers": 2.468009081711194,
+      "extra_range": [
+       1.2525603744300882,
+       4.9931257118090775
+      ]
+     },
+     "Weak outside options": {
+      "people": 700,
+      "start_rate": 0.20175225497439797,
+      "change": 0.03353663222007208,
+      "range": [
+       0.01759474919467736,
+       0.06642753125715126
+      ],
+      "extra_leavers": 4.736263822252611,
+      "extra_range": [
+       2.484846228014589,
+       9.381332956458792
+      ]
+     }
+    },
+    "trust": {
+     "trust": false,
+     "label": "Don't trust the number here",
+     "why": [
+      "this kind of policy was never checked against a real outcome while the twin was built",
+      "the range includes no change at all, so even the direction is unsure"
+     ]
+    }
+   }
+  },
+  "S4b": {
+   "study": "S4",
+   "old": {
+    "change": 0.94,
+    "each_run": [
+     0.931,
+     0.94,
+     0.945
+    ],
+    "range": [
+     0.931,
+     0.945
+    ]
+   },
+   "rule": {
+    "change": 0.242
+   },
+   "nothing": {
+    "change": 0.0
+   },
+   "new": {
+    "change": 0.09284770777149176,
+    "each_run": [
+     0.09845786000378509,
+     0.09284770777149176,
+     0.09198714419373344
+    ],
+    "range": [
+     0.004232953060953571,
+     0.22642029312068612
+    ],
+    "start_rate": 0.24,
+    "quit_rate_points": 2.2283449865158023,
+    "leavers_before": 240.0,
+    "extra_leavers": 22.283449865158023,
+    "extra_range": [
+     1.0115480251993159,
+     54.568509416418486
+    ],
+    "pay_equivalent": -6.755666666666662,
+    "feeling": -1.6528166666666655,
+    "no_difference_share": 0,
+    "order_fixes": 0,
+    "segments": {
+     "High performers": {
+      "people": 200,
+      "start_rate": 0.1546721029485553,
+      "change": 0.08388214924554771,
+      "range": [
+       0.04310102551030364,
+       0.17347033655907773
+      ],
+      "extra_leavers": 2.5948456847306853,
+      "extra_range": [
+       1.3333052509835976,
+       5.366204350957237
+      ]
+     },
+     "Everyone else (performance)": {
+      "people": 800,
+      "start_rate": 0.2613319742628613,
+      "change": 0.09417429801674193,
+      "range": [
+       0.051110758431599006,
+       0.19582605523380575
+      ],
+      "extra_leavers": 19.688604180427372,
+      "extra_range": [
+       10.685500325601556,
+       40.94048770108684
+      ]
+     },
+     "Critical roles": {
+      "people": 150,
+      "start_rate": 0.24,
+      "change": 0.07961236498943669,
+      "range": [
+       0.04253424017399756,
+       0.165668161445199
+      ],
+      "extra_leavers": 2.8660451396197186,
+      "extra_range": [
+       1.531232646263911,
+       5.964053812027159
+      ]
+     },
+     "Other roles": {
+      "people": 850,
+      "start_rate": 0.24000000000000016,
+      "change": 0.0951833564977369,
+      "range": [
+       0.0516334564766668,
+       0.1992370989490068
+      ],
+      "extra_leavers": 19.417404725538326,
+      "extra_range": [
+       10.533225121240026,
+       40.64436818559738
+      ]
+     },
+     "Strong outside options": {
+      "people": 300,
+      "start_rate": 0.3292447383930716,
+      "change": 0.07945488480939211,
+      "range": [
+       0.042350997492764164,
+       0.17223476932004775
+      ],
+      "extra_leavers": 7.848030828935977,
+      "extra_range": [
+       4.183152927057227,
+       17.012217470091034
+      ]
+     },
+     "Weak outside options": {
+      "people": 700,
+      "start_rate": 0.20175225497439797,
+      "change": 0.10082749953986636,
+      "range": [
+       0.05259146998738538,
+       0.20914660395004264
+      ],
+      "extra_leavers": 14.239522776918665,
+      "extra_range": [
+       7.427313363661354,
+       29.537059277010876
+      ]
+     }
+    },
+    "trust": {
+     "trust": false,
+     "label": "Don't trust the number here",
+     "why": [
+      "this kind of policy was never checked against a real outcome while the twin was built"
+     ]
+    }
+   }
+  },
+  "S5": {
+   "study": "S5",
+   "old": {
+    "change": 0.719,
+    "each_run": [
+     0.693,
+     0.72,
+     0.719
+    ],
+    "range": [
+     0.693,
+     0.72
+    ]
+   },
+   "rule": {
+    "change": 0.257
+   },
+   "nothing": {
+    "change": 0.0
+   },
+   "new": {
+    "change": 0.12982901496290156,
+    "each_run": [
+     0.1356183965885187,
+     0.12982901496290156,
+     0.12175387646954405
+    ],
+    "range": [
+     0.027655329809945454,
+     0.29040038155064274
+    ],
+    "start_rate": 0.186,
+    "quit_rate_points": 2.414819678309969,
+    "leavers_before": 186.0,
+    "extra_leavers": 24.14819678309969,
+    "extra_range": [
+     5.190618892976171,
+     53.98167655355857
+    ],
+    "pay_equivalent": -7.573859522085442,
+    "feeling": -1.107711803041274,
+    "no_difference_share": 0,
+    "order_fixes": 0,
+    "segments": {
+     "High performers": {
+      "people": 200,
+      "start_rate": 0.1140681684506189,
+      "change": 0.12785906733727148,
+      "range": [
+       0.0557945983524268,
+       0.2569213587311433
+      ],
+      "extra_leavers": 2.91692992619338,
+      "extra_range": [
+       1.272877528699848,
+       5.8613097652611845
+      ]
+     },
+     "Everyone else (performance)": {
+      "people": 800,
+      "start_rate": 0.20398295788734536,
+      "change": 0.1349980821112149,
+      "range": [
+       0.06387754541892632,
+       0.27609041521553584
+      ],
+      "extra_leavers": 22.029846478531457,
+      "extra_range": [
+       10.423944525708663,
+       45.05419163200824
+      ]
+     },
+     "Critical roles": {
+      "people": 150,
+      "start_rate": 0.18600000000000005,
+      "change": 0.12726284677233535,
+      "range": [
+       0.05897454920684695,
+       0.27556536225205414
+      ],
+      "extra_leavers": 3.550633424948155,
+      "extra_range": [
+       1.6453899228710291,
+       7.688273606832307
+      ]
+     },
+     "Other roles": {
+      "people": 850,
+      "start_rate": 0.18600000000000008,
+      "change": 0.1300650639538432,
+      "range": [
+       0.0651636284169328,
+       0.2712148714805811
+      ],
+      "extra_leavers": 20.563286611102605,
+      "extra_range": [
+       10.30236965271707,
+       42.87907118107985
+      ]
+     },
+     "Strong outside options": {
+      "people": 300,
+      "start_rate": 0.26338425119373066,
+      "change": 0.16211178981152785,
+      "range": [
+       0.07720782674180451,
+       0.36057598835717347
+      ],
+      "extra_leavers": 12.809307710755407,
+      "extra_range": [
+       6.100597689805638,
+       28.491011007568023
+      ]
+     },
+     "Weak outside options": {
+      "people": 700,
+      "start_rate": 0.1526383859520705,
+      "change": 0.1025192993250883,
+      "range": [
+       0.04908162693339087,
+       0.20217121498632798
+      ],
+      "extra_leavers": 10.95386626454306,
+      "extra_range": [
+       5.244218220510113,
+       21.60136155903749
+      ]
+     }
+    },
+    "trust": {
+     "trust": true,
+     "label": "Trust the direction and rough size",
+     "why": [
+      "similar policies were checked against one randomised trial and one US study of office mandates, and the range is narrow enough to act on"
+     ]
+    }
+   }
+  },
+  "S6b": {
+   "study": "S6",
+   "old": {
+    "change": -0.154,
+    "each_run": [
+     -0.154,
+     -0.158,
+     -0.153
+    ],
+    "range": [
+     -0.158,
+     -0.153
+    ]
+   },
+   "rule": {
+    "change": -0.261
+   },
+   "nothing": {
+    "change": 0.0
+   },
+   "new": {
+    "change": -0.14592572141325877,
+    "each_run": [
+     -0.14592572141325877,
+     -0.1448403112501938,
+     -0.15663115607425937
+    ],
+    "range": [
+     -0.27454092306193917,
+     -0.05139688684383495
+    ],
+    "start_rate": 0.15,
+    "quit_rate_points": -2.1888858211988818,
+    "leavers_before": 150.0,
+    "extra_leavers": -21.888858211988815,
+    "extra_range": [
+     -40.926319269134574,
+     -7.780552120523275
+    ],
+    "pay_equivalent": 3.2367166666666645,
+    "feeling": 0.9553333333333327,
+    "no_difference_share": 0.0014999999999999992,
+    "order_fixes": 151,
+    "segments": {
+     "High performers": {
+      "people": 200,
+      "start_rate": 0.0884328583480699,
+      "change": -0.15524950447246133,
+      "range": [
+       -0.26242180450977876,
+       -0.08791914628053102
+      ],
+      "extra_leavers": -2.7458314875242413,
+      "extra_range": [
+       -4.641342053131627,
+       -1.5549882818218859
+      ]
+     },
+     "Everyone else (performance)": {
+      "people": 800,
+      "start_rate": 0.16539178541298252,
+      "change": -0.14668104759475564,
+      "range": [
+       -0.2653410892013204,
+       -0.08212304043116375
+      ],
+      "extra_leavers": -19.407872278354628,
+      "extra_range": [
+       -35.10818918914544,
+       -10.86598102436217
+      ]
+     },
+     "Critical roles": {
+      "people": 150,
+      "start_rate": 0.14999999999999997,
+      "change": -0.14803674254412091,
+      "range": [
+       -0.26193428239504263,
+       -0.08093668646449516
+      ],
+      "extra_leavers": -3.3308267072427173,
+      "extra_range": [
+       -5.893521353888453,
+       -1.8210754454511393
+      ]
+     },
+     "Other roles": {
+      "people": 850,
+      "start_rate": 0.15000000000000002,
+      "change": -0.14596653492387224,
+      "range": [
+       -0.2631181905442045,
+       -0.08205263759670163
+      ],
+      "extra_leavers": -18.610733202793696,
+      "extra_range": [
+       -33.54756929438605,
+       -10.461711293579452
+      ]
+     },
+     "Strong outside options": {
+      "people": 300,
+      "start_rate": 0.21837300682505018,
+      "change": -0.17646566803893404,
+      "range": [
+       -0.32248703095083264,
+       -0.09855491408529275
+      ],
+      "extra_leavers": -11.560601559315947,
+      "extra_range": [
+       -21.12673878324489,
+       -6.456519877856956
+      ]
+     },
+     "Weak outside options": {
+      "people": 700,
+      "start_rate": 0.12069728278926425,
+      "change": -0.12143162207719105,
+      "range": [
+       -0.224121548601102,
+       -0.06434895583298353
+      ],
+      "extra_leavers": -10.259526780586846,
+      "extra_range": [
+       -18.935603351472512,
+       -5.436720883557237
+      ]
+     }
+    },
+    "trust": {
+     "trust": true,
+     "label": "Trust the direction and rough size",
+     "why": [
+      "similar policies were checked against one randomised trial and one US study of office mandates, and the range is narrow enough to act on"
+     ]
+    }
+   }
+  },
+  "S6c": {
+   "study": "S6",
+   "old": {
+    "change": -0.255,
+    "each_run": [
+     -0.263,
+     -0.255,
+     -0.244
+    ],
+    "range": [
+     -0.263,
+     -0.244
+    ]
+   },
+   "rule": {
+    "change": -0.259
+   },
+   "nothing": {
+    "change": 0.0
+   },
+   "new": {
+    "change": -0.25756242755504477,
+    "each_run": [
+     -0.25756242755504477,
+     -0.24769390809475278,
+     -0.26457102268966537
+    ],
+    "range": [
+     -0.4238924277835875,
+     -0.1283508891372018
+    ],
+    "start_rate": 0.15,
+    "quit_rate_points": -3.8634364133256716,
+    "leavers_before": 150.0,
+    "extra_leavers": -38.63436413325672,
+    "extra_range": [
+     -64.19217883933156,
+     -19.322288344296034
+    ],
+    "pay_equivalent": 6.162612499999997,
+    "feeling": 0.9984999999999993,
+    "no_difference_share": 0.0014999999999999992,
+    "order_fixes": 151,
+    "segments": {
+     "High performers": {
+      "people": 200,
+      "start_rate": 0.0884328583480699,
+      "change": -0.2715028223328785,
+      "range": [
+       -0.4317834490478811,
+       -0.15612541794701715
+      ],
+      "extra_leavers": -4.801954125692922,
+      "extra_range": [
+       -7.6367689173384585,
+       -2.761323393968353
+      ]
+     },
+     "Everyone else (performance)": {
+      "people": 800,
+      "start_rate": 0.16539178541298252,
+      "change": -0.2603494734534646,
+      "range": [
+       -0.4241610458771502,
+       -0.14446648642639381
+      ],
+      "extra_leavers": -34.4477313966387,
+      "extra_range": [
+       -56.122202144207854,
+       -19.11485609792133
+      ]
+     },
+     "Critical roles": {
+      "people": 150,
+      "start_rate": 0.14999999999999997,
+      "change": -0.25663269729417115,
+      "range": [
+       -0.42844265394758524,
+       -0.14565963484388053
+      ],
+      "extra_leavers": -5.7742356891188455,
+      "extra_range": [
+       -9.639959713820659,
+       -3.2773417839873087
+      ]
+     },
+     "Other roles": {
+      "people": 850,
+      "start_rate": 0.15000000000000002,
+      "change": -0.25771599252587696,
+      "range": [
+       -0.42723620945809504,
+       -0.14551267411686625
+      ],
+      "extra_leavers": -32.85878904704929,
+      "extra_range": [
+       -54.47261670590708,
+       -18.552865949900433
+      ]
+     },
+     "Strong outside options": {
+      "people": 300,
+      "start_rate": 0.21837300682505018,
+      "change": -0.3024802052582227,
+      "range": [
+       -0.5214468949088029,
+       -0.17741591979553598
+      ],
+      "extra_leavers": -19.81605357818892,
+      "extra_range": [
+       -34.16097790224635,
+       -11.622854359314932
+      ]
+     },
+     "Weak outside options": {
+      "people": 700,
+      "start_rate": 0.12069728278926425,
+      "change": -0.20521272293021342,
+      "range": [
+       -0.3669458376059524,
+       -0.11253754552062237
+      ],
+      "extra_leavers": -17.338032636024018,
+      "extra_range": [
+       -31.002555870908324,
+       -9.50808316927857
+      ]
+     }
+    },
+    "trust": {
+     "trust": true,
+     "label": "Trust the direction and rough size",
+     "why": [
+      "similar policies were checked against one randomised trial and one US study of office mandates, and the range is narrow enough to act on"
+     ]
+    }
+   }
+  },
+  "S6d": {
+   "study": "S6",
+   "old": {
+    "change": -0.293,
+    "each_run": [
+     -0.293,
+     -0.293,
+     -0.307
+    ],
+    "range": [
+     -0.307,
+     -0.293
+    ]
+   },
+   "rule": {
+    "change": -0.259
+   },
+   "nothing": {
+    "change": 0.0
+   },
+   "new": {
+    "change": -0.3211662389412119,
+    "each_run": [
+     -0.3211662389412119,
+     -0.3078363044821555,
+     -0.33084155899798906
+    ],
+    "range": [
+     -0.5058367809045786,
+     -0.17297462699073973
+    ],
+    "start_rate": 0.15,
+    "quit_rate_points": -4.817493584118178,
+    "leavers_before": 150.0,
+    "extra_leavers": -48.174935841181785,
+    "extra_range": [
+     -76.17475607631661,
+     -25.954665710608932
+    ],
+    "pay_equivalent": 8.224341666666662,
+    "feeling": 1.4636666666666658,
+    "no_difference_share": 0.0014999999999999992,
+    "order_fixes": 151,
+    "segments": {
+     "High performers": {
+      "people": 200,
+      "start_rate": 0.0884328583480699,
+      "change": -0.33624802495073425,
+      "range": [
+       -0.5195423481695257,
+       -0.19482023375817956
+      ],
+      "extra_leavers": -5.947074792057306,
+      "extra_range": [
+       -9.188922976299848,
+       -3.4457020270549887
+      ]
+     },
+     "Everyone else (performance)": {
+      "people": 800,
+      "start_rate": 0.16539178541298252,
+      "change": -0.32549773958655004,
+      "range": [
+       -0.5079702410160437,
+       -0.18641627191485707
+      ],
+      "extra_leavers": -43.067721838487614,
+      "extra_range": [
+       -67.21128407864516,
+       -24.665376033624177
+      ]
+     },
+     "Critical roles": {
+      "people": 150,
+      "start_rate": 0.14999999999999997,
+      "change": -0.317583667263702,
+      "range": [
+       -0.5105931317016748,
+       -0.1851380834292044
+      ],
+      "extra_leavers": -7.145632513433289,
+      "extra_range": [
+       -11.48834546328767,
+       -4.165606877157095
+      ]
+     },
+     "Other roles": {
+      "people": 850,
+      "start_rate": 0.15000000000000002,
+      "change": -0.32163398778504115,
+      "range": [
+       -0.5142677481949663,
+       -0.18685492912149904
+      ],
+      "extra_leavers": -41.00833344259272,
+      "extra_range": [
+       -65.56913789485816,
+       -23.82400346299111
+      ]
+     },
+     "Strong outside options": {
+      "people": 300,
+      "start_rate": 0.21837300682505018,
+      "change": -0.37481059709429476,
+      "range": [
+       -0.6159535340755692,
+       -0.22755443023739494
+      ],
+      "extra_leavers": -24.55455512321205,
+      "extra_range": [
+       -40.35228759017939,
+       -14.907523544190305
+      ]
+     },
+     "Weak outside options": {
+      "people": 700,
+      "start_rate": 0.12069728278926425,
+      "change": -0.25590457204126693,
+      "range": [
+       -0.4407629643583474,
+       -0.14313105314840072
+      ],
+      "extra_leavers": -21.62089054911129,
+      "extra_range": [
+       -37.23922450653567,
+       -12.092870438444402
+      ]
+     }
+    },
+    "trust": {
+     "trust": true,
+     "label": "Trust the direction and rough size",
+     "why": [
+      "similar policies were checked against one randomised trial and one US study of office mandates, and the range is narrow enough to act on"
+     ]
+    }
+   }
+  },
+  "S6e": {
+   "study": "S6",
+   "old": {
+    "change": -0.341,
+    "each_run": [
+     -0.362,
+     -0.313,
+     -0.341
+    ],
+    "range": [
+     -0.362,
+     -0.313
+    ]
+   },
+   "rule": {
+    "change": -0.259
+   },
+   "nothing": {
+    "change": 0.0
+   },
+   "new": {
+    "change": -0.34761368961815076,
+    "each_run": [
+     -0.34761368961815076,
+     -0.33285209192915044,
+     -0.36954508317215595
+    ],
+    "range": [
+     -0.5401497264370867,
+     -0.19449470461672702
+    ],
+    "start_rate": 0.15,
+    "quit_rate_points": -5.214205344272261,
+    "leavers_before": 150.0,
+    "extra_leavers": -52.14205344272261,
+    "extra_range": [
+     -81.35815784512815,
+     -29.081753193004335
+    ],
+    "pay_equivalent": 9.251424999999996,
+    "feeling": 1.5626666666666658,
+    "no_difference_share": 0.0014999999999999992,
+    "order_fixes": 151,
+    "segments": {
+     "High performers": {
+      "people": 200,
+      "start_rate": 0.0884328583480699,
+      "change": -0.3592856101504669,
+      "range": [
+       -0.5518638764626748,
+       -0.21008606292866225
+      ],
+      "extra_leavers": -6.354530693787216,
+      "extra_range": [
+       -9.760580002928085,
+       -3.715702208774814
+      ]
+     },
+     "Everyone else (performance)": {
+      "people": 800,
+      "start_rate": 0.16539178541298252,
+      "change": -0.35230161774619584,
+      "range": [
+       -0.5468348034448133,
+       -0.20701167784865002
+      ],
+      "extra_leavers": -46.6142348503403,
+      "extra_range": [
+       -72.35358757415598,
+       -27.390424800580295
+      ]
+     },
+     "Critical roles": {
+      "people": 150,
+      "start_rate": 0.14999999999999997,
+      "change": -0.34431774096863677,
+      "range": [
+       -0.5486664399371416,
+       -0.20439363152147363
+      ],
+      "extra_leavers": -7.7471491717943195,
+      "extra_range": [
+       -12.344994898585675,
+       -4.598856709233153
+      ]
+     },
+     "Other roles": {
+      "people": 850,
+      "start_rate": 0.15000000000000002,
+      "change": -0.34836217441434403,
+      "range": [
+       -0.5499910256577987,
+       -0.20520673459455313
+      ],
+      "extra_leavers": -44.41617723782883,
+      "extra_range": [
+       -70.12385577136928,
+       -26.163858660805506
+      ]
+     },
+     "Strong outside options": {
+      "people": 300,
+      "start_rate": 0.21837300682505018,
+      "change": -0.40847636036096113,
+      "range": [
+       -0.6577557487735944,
+       -0.2512921647104982
+      ],
+      "extra_leavers": -26.76006330869273,
+      "extra_range": [
+       -43.09083018484561,
+       -16.462627679822166
+      ]
+     },
+     "Weak outside options": {
+      "people": 700,
+      "start_rate": 0.12069728278926425,
+      "change": -0.2831882876855992,
+      "range": [
+       -0.47016175927738607,
+       -0.15302387251719854
+      ],
+      "extra_leavers": -23.926039788977384,
+      "extra_range": [
+       -39.723072771340426,
+       -12.928695930301632
+      ]
+     }
+    },
+    "trust": {
+     "trust": true,
+     "label": "Trust the direction and rough size",
+     "why": [
+      "similar policies were checked against one randomised trial and one US study of office mandates, and the range is narrow enough to act on"
+     ]
+    }
+   }
+  },
+  "S6f": {
+   "study": "S6",
+   "old": {
+    "change": -0.316,
+    "each_run": [
+     -0.319,
+     -0.298,
+     -0.316
+    ],
+    "range": [
+     -0.319,
+     -0.298
+    ]
+   },
+   "rule": {
+    "change": -0.26
+   },
+   "nothing": {
+    "change": 0.0
+   },
+   "new": {
+    "change": -0.3500719990126605,
+    "each_run": [
+     -0.3500719990126605,
+     -0.3352918517662138,
+     -0.37599960620645945
+    ],
+    "range": [
+     -0.5438334345976972,
+     -0.19728417220044617
+    ],
+    "start_rate": 0.15,
+    "quit_rate_points": -5.251079985189907,
+    "leavers_before": 150.0,
+    "extra_leavers": -52.51079985189907,
+    "extra_range": [
+     -82.2299311766294,
+     -29.668428799723912
+    ],
+    "pay_equivalent": 9.39609166666666,
+    "feeling": 1.263749999999999,
+    "no_difference_share": 0.0014999999999999992,
+    "order_fixes": 151,
+    "segments": {
+     "High performers": {
+      "people": 200,
+      "start_rate": 0.0884328583480699,
+      "change": -0.361273457764114,
+      "range": [
+       -0.5576942163819065,
+       -0.21330570358302448
+      ],
+      "extra_leavers": -6.389688903074256,
+      "extra_range": [
+       -9.863698727767789,
+       -3.7726466139585946
+      ]
+     },
+     "Everyone else (performance)": {
+      "people": 800,
+      "start_rate": 0.16539178541298252,
+      "change": -0.3545342562080648,
+      "range": [
+       -0.5528294594937246,
+       -0.20847946187974742
+      ],
+      "extra_leavers": -46.909642899452464,
+      "extra_range": [
+       -73.14676106764892,
+       -27.584632337783386
+      ]
+     },
+     "Critical roles": {
+      "people": 150,
+      "start_rate": 0.14999999999999997,
+      "change": -0.3516815119294733,
+      "range": [
+       -0.5546116527689212,
+       -0.20900352746954534
+      ],
+      "extra_leavers": -7.912834018413141,
+      "extra_range": [
+       -12.478762187300715,
+       -4.702579368064765
+      ]
+     },
+     "Other roles": {
+      "people": 850,
+      "start_rate": 0.15000000000000002,
+      "change": -0.35026588483241794,
+      "range": [
+       -0.5530582408474847,
+       -0.20708886327626805
+      ],
+      "extra_leavers": -44.658900316133256,
+      "extra_range": [
+       -70.51492570805425,
+       -26.403830067724158
+      ]
+     },
+     "Strong outside options": {
+      "people": 300,
+      "start_rate": 0.21837300682505018,
+      "change": -0.41397705005238494,
+      "range": [
+       -0.6666288135818741,
+       -0.25547957934605997
+      ],
+      "extra_leavers": -27.12042395295106,
+      "extra_range": [
+       -43.672121537426875,
+       -16.73695317725942
+      ]
+     },
+     "Weak outside options": {
+      "people": 700,
+      "start_rate": 0.12069728278926425,
+      "change": -0.2839229805624698,
+      "range": [
+       -0.47028359657610946,
+       -0.15430706616697767
+      ],
+      "extra_leavers": -23.988112592723414,
+      "extra_range": [
+       -39.73336657296923,
+       -13.03711052107618
+      ]
+     }
+    },
+    "trust": {
+     "trust": true,
+     "label": "Trust the direction and rough size",
+     "why": [
+      "similar policies were checked against one randomised trial and one US study of office mandates, and the range is narrow enough to act on"
+     ]
+    }
+   }
+  }
+ }
+}

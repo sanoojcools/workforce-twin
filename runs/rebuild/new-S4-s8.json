@@ -1,0 +1,684 @@
+{
+ "twin": "new",
+ "case": "S4",
+ "seed": 8,
+ "model": "claude-sonnet-5-5",
+ "effort": "low",
+ "via": "batch",
+ "version": "r1",
+ "answers": {
+  "38": {
+   "S4a": {
+    "pay": -1.5,
+    "feeling": -0.5,
+    "quote": "A few people going is unpleasant, but my job feels safe and I can always find something else.",
+    "what_changes": "Small layoffs announced; I keep my job and pay, slightly more uncertainty."
+   },
+   "S4b": {
+    "pay": -5.0,
+    "feeling": -1.0,
+    "quote": "Losing that many colleagues means more work for me and a worse mood, even if I'm still here.",
+    "what_changes": "Large layoffs announced; I stay but face more workload and unease."
+   }
+  },
+  "18": {
+   "S4a": {
+    "pay": -2.0,
+    "feeling": -1.0,
+    "quote": "It's unsettling to see colleagues go, but I'm a top performer so I'm fairly safe and just have to pick up a bit more.",
+    "what_changes": "Small layoffs announced; I keep my job and pay, slightly more workload"
+   },
+   "S4b": {
+    "pay": -6.0,
+    "feeling": -1.5,
+    "quote": "With that many people gone the workload and mood will suffer, and with few openings out there I can't help feeling exposed.",
+    "what_changes": "Large layoffs announced; I stay, but more workload, worse atmosphere, less security"
+   }
+  },
+  "34": {
+   "S4a": {
+    "pay": -2.0,
+    "feeling": -1.0,
+    "quote": "It's unsettling to watch colleagues go, but my job is hard to replace so I feel fairly safe.",
+    "what_changes": "Small layoffs announced; I keep my job and pay, with some added worry."
+   },
+   "S4b": {
+    "pay": -7.0,
+    "feeling": -1.5,
+    "quote": "With that many people gone, I'm safe on paper but the workload and the mood will be rough, and few jobs are out there.",
+    "what_changes": "Large layoffs announced; I keep my job, but with more workload and insecurity."
+   }
+  },
+  "39": {
+   "S4a": {
+    "pay": -1.0,
+    "feeling": -0.5,
+    "quote": "Bit unsettling to see people go, but my job feels okay and I can always find another.",
+    "what_changes": "Small layoffs announced; I keep my job and pay, slightly more tension."
+   },
+   "S4b": {
+    "pay": -4.0,
+    "feeling": -1.0,
+    "quote": "Losing that many people means more work for the rest of us and a shaky mood, though I'm not too worried for myself.",
+    "what_changes": "Large layoffs announced; I stay but workload and uncertainty rise."
+   }
+  },
+  "30": {
+   "S4a": {
+    "pay": -2.0,
+    "feeling": -1.0,
+    "quote": "It's unpleasant seeing colleagues go, and I'll probably pick up some of their work, but my position feels fairly safe.",
+    "what_changes": "Small layoffs announced; I keep my job, pay unchanged; some extra workload and worry."
+   },
+   "S4b": {
+    "pay": -7.0,
+    "feeling": -2,
+    "quote": "With that many people gone I'll be carrying far more and managing a scared team, and I can't be sure I'm safe next round.",
+    "what_changes": "Large layoffs announced; I stay, but more workload, morale hit, insecurity."
+   }
+  },
+  "40": {
+   "S4a": {
+    "pay": -1.0,
+    "feeling": -0.5,
+    "quote": "Bit unsettling seeing a few people go, but my job's fine and I can always find another one.",
+    "what_changes": "Small layoffs announced; my job and pay stay the same."
+   },
+   "S4b": {
+    "pay": -4.0,
+    "feeling": -1.0,
+    "quote": "Losing that many people means more work for the rest of us and a gloomy place, even though I'm kept on.",
+    "what_changes": "Large layoffs announced; I stay, but workplace feels shaky."
+   }
+  },
+  "44": {
+   "S4a": {
+    "pay": -3.0,
+    "feeling": -1.0,
+    "quote": "It's unsettling that people are going, and as one of the newer ones I can't help wondering if I'm next time.",
+    "what_changes": "Layoffs announced for a few colleagues; I keep my job and pay."
+   },
+   "S4b": {
+    "pay": -8.0,
+    "feeling": -2,
+    "quote": "So many people are losing their jobs, and with few openings around I'd be really worried and the workload would likely get worse.",
+    "what_changes": "Large layoffs announced; I stay, but job feels much less safe."
+   }
+  },
+  "37": {
+   "S4a": {
+    "pay": -1.5,
+    "feeling": -0.5,
+    "quote": "It's a bit unsettling watching a few people go, but my job and pay are the same and I can find work easily.",
+    "what_changes": "Small layoffs announced; I keep my job and pay."
+   },
+   "S4b": {
+    "pay": -4.0,
+    "feeling": -1.0,
+    "quote": "So many people gone means more work on those of us left and a gloomy mood, though I'm not too worried about finding something else.",
+    "what_changes": "Large layoffs announced; I keep job, but workplace shaken."
+   }
+  },
+  "28": {
+   "S4a": {
+    "pay": -1.0,
+    "feeling": -0.5,
+    "quote": "A few people go, it's unpleasant, but my job is safe and I can always find another one.",
+    "what_changes": "Small layoffs announced; I keep my job and pay, slightly more tension."
+   },
+   "S4b": {
+    "pay": -4.0,
+    "feeling": -1.0,
+    "quote": "Losing that many colleagues means more work for me and a worse mood, even if my own spot is safe.",
+    "what_changes": "Large layoffs announced; I stay but with more workload and uncertainty."
+   }
+  },
+  "21": {
+   "S4a": {
+    "pay": -2.0,
+    "feeling": -1.0,
+    "quote": "It's unsettling to watch colleagues go, but as a top performer I figure I'm fairly safe.",
+    "what_changes": "Small layoffs announced; I keep my job and pay, with some added worry."
+   },
+   "S4b": {
+    "pay": -7.0,
+    "feeling": -2,
+    "quote": "With that many people gone, I'll be doing more work and wondering if I'm next, with few places to go.",
+    "what_changes": "Large layoffs announced; I stay but face heavier workload and insecurity."
+   }
+  },
+  "2": {
+   "S4a": {
+    "pay": -1.5,
+    "feeling": -0.5,
+    "quote": "Sad to see a few people go, but my job's safe and I'd barely notice day to day.",
+    "what_changes": "Some colleagues leave; I keep my job and pay, slightly more workload."
+   },
+   "S4b": {
+    "pay": -5.0,
+    "feeling": -1.0,
+    "quote": "Losing that many people means more work on my plate and a grim atmosphere, even if I'm safe.",
+    "what_changes": "Many colleagues gone; heavier workload, worse mood, some uncertainty even for me."
+   }
+  },
+  "1": {
+   "S4a": {
+    "pay": -1.0,
+    "feeling": -0.5,
+    "quote": "It's unpleasant to watch colleagues go, but my job is safe and I can find work elsewhere easily.",
+    "what_changes": "Small layoffs announced; my job and pay stay the same."
+   },
+   "S4b": {
+    "pay": -5.0,
+    "feeling": -1.0,
+    "quote": "Losing that many people means more work on me and a gloomy office, even if my own job is safe.",
+    "what_changes": "Large layoffs announced; I stay, but with more workload and a worse mood."
+   }
+  },
+  "29": {
+   "S4a": {
+    "pay": -1.5,
+    "feeling": -0.5,
+    "quote": "It's a bit unsettling to see a few people go, but my job feels safe and I can always find something else.",
+    "what_changes": "Small layoffs announced; I keep my job and pay, some colleagues go."
+   },
+   "S4b": {
+    "pay": -5.0,
+    "feeling": -1.0,
+    "quote": "Losing that many people means more work for those left and a gloomy place to be, even if I'm kept on.",
+    "what_changes": "Large layoffs announced; I stay, but workload and mood likely worsen."
+   }
+  },
+  "4": {
+   "S4a": {
+    "pay": -1.0,
+    "feeling": -0.5,
+    "quote": "It's unpleasant to watch colleagues go, but my job is safe and I'd barely notice it in my own week.",
+    "what_changes": "Small layoffs announced; my job and pay stay the same, slightly more workload."
+   },
+   "S4b": {
+    "pay": -4.0,
+    "feeling": -1.0,
+    "quote": "With that many people gone I'll be covering more, morale will be rough, and I'd be keeping an eye on the market.",
+    "what_changes": "Large layoffs announced; I stay but face more work, worse mood, some uncertainty."
+   }
+  },
+  "12": {
+   "S4a": {
+    "pay": -1.0,
+    "feeling": -0.5,
+    "quote": "Bit unsettling to see a few people go, but I'm a top seller and recruiters call me weekly, so I'm fine.",
+    "what_changes": "Small layoffs announced; I keep my job and pay."
+   },
+   "S4b": {
+    "pay": -4.0,
+    "feeling": -1.0,
+    "quote": "Losing that many people means more work on me and a worse mood, even if my own job feels safe.",
+    "what_changes": "Large layoffs announced; I stay, but workplace is shaken."
+   }
+  },
+  "3": {
+   "S4a": {
+    "pay": -1.0,
+    "feeling": -0.5,
+    "quote": "It's unpleasant to watch colleagues go, but my job is safe and I'd barely notice a difference in my week.",
+    "what_changes": "Small layoffs announced; my job and pay stay the same."
+   },
+   "S4b": {
+    "pay": -4.0,
+    "feeling": -1.0,
+    "quote": "With that many people gone I'll be picking up extra work and the atmosphere will be bad, though I can always find another job.",
+    "what_changes": "Large layoffs announced; I stay but workload and mood shift."
+   }
+  },
+  "17": {
+   "S4a": {
+    "pay": -1.0,
+    "feeling": -0.5,
+    "quote": "It's a bit unsettling, but I'm a top performer and could find something else easily.",
+    "what_changes": "Small layoffs announced; I keep my job and pay."
+   },
+   "S4b": {
+    "pay": -4.0,
+    "feeling": -1.0,
+    "quote": "A cut that big means more work for those left and a gloomy mood, even if I'm safe.",
+    "what_changes": "Large layoffs announced; I keep my job, but workplace shakes."
+   }
+  },
+  "32": {
+   "S4a": {
+    "pay": -2.0,
+    "feeling": -1.0,
+    "quote": "It's unsettling to see colleagues go, but my skills are hard to replace so I feel fairly safe.",
+    "what_changes": "Small layoffs announced; I keep my job and pay, with slightly more worry."
+   },
+   "S4b": {
+    "pay": -6.0,
+    "feeling": -1.0,
+    "quote": "With that many people gone the workload and the worry about what comes next will weigh on me, especially with a kid at home.",
+    "what_changes": "Large layoffs announced; I keep my job but face more workload and insecurity."
+   }
+  },
+  "46": {
+   "S4a": {
+    "pay": -3.0,
+    "feeling": -1.0,
+    "quote": "I'm still here, but I'd be lying if I said I wasn't checking over my shoulder, since others could cover my job and there's nothing else out there.",
+    "what_changes": "Small layoffs announced; I keep my job and pay, but feel less secure."
+   },
+   "S4b": {
+    "pay": -8.0,
+    "feeling": -2,
+    "quote": "With that many people gone, I'm waiting for the next round, and I'd probably be doing more work with fewer people and nowhere else to go.",
+    "what_changes": "Large layoffs announced; I survive but face insecurity, heavier workload, worse mood."
+   }
+  },
+  "15": {
+   "S4a": {
+    "pay": -1.0,
+    "feeling": -0.5,
+    "quote": "A few people are going, it's a bit unsettling, but I'm doing fine and nothing changes in my week.",
+    "what_changes": "Small layoffs announced; my job and pay stay the same"
+   },
+   "S4b": {
+    "pay": -4.0,
+    "feeling": -1.0,
+    "quote": "That's a lot of people gone, so the workload will probably go up and the mood will be bad, even if I'm safe and could find something else.",
+    "what_changes": "Large layoffs announced; I stay, but more work and worry"
+   }
+  },
+  "41": {
+   "S4a": {
+    "pay": -1.5,
+    "feeling": -0.5,
+    "quote": "It's unpleasant seeing colleagues go, but my job seems safe and I can always find something else.",
+    "what_changes": "Small layoffs announced; I keep my job and pay; some uncertainty and extra workload."
+   },
+   "S4b": {
+    "pay": -5.0,
+    "feeling": -1.5,
+    "quote": "With that many people gone, I'll be covering more work in a tense place, and I'd be looking around.",
+    "what_changes": "Large layoffs announced; I stay, but morale, workload and security worsen."
+   }
+  },
+  "14": {
+   "S4a": {
+    "pay": -1.0,
+    "feeling": -0.5,
+    "quote": "A few people are going, it's unpleasant, but I'm a top performer and I'd land on my feet anyway.",
+    "what_changes": "Small layoffs announced; I keep my job and pay, slightly more uncertainty."
+   },
+   "S4b": {
+    "pay": -4.0,
+    "feeling": -1.0,
+    "quote": "Losing that many colleagues means more work for me and a bad atmosphere, though my own job feels safe enough.",
+    "what_changes": "Large layoffs announced; I stay but face heavier workload and gloomier mood."
+   }
+  },
+  "33": {
+   "S4a": {
+    "pay": -1.5,
+    "feeling": -1.0,
+    "quote": "It's unsettling to watch a few colleagues go, but my skills are hard to replace so I'm fairly safe.",
+    "what_changes": "Small layoffs announced; I keep my job and pay, slightly more uncertainty."
+   },
+   "S4b": {
+    "pay": -6.0,
+    "feeling": -2,
+    "quote": "With that many gone I'll be covering more work, morale will be rough, and few other jobs match my skills if things get worse.",
+    "what_changes": "Large layoffs announced; I stay, but workload, morale and security worsen."
+   }
+  },
+  "26": {
+   "S4a": {
+    "pay": -1.5,
+    "feeling": -0.5,
+    "quote": "A few people went, it's unsettling, but my job feels safe and I can always find another.",
+    "what_changes": "Small layoffs announced; I keep my job and pay."
+   },
+   "S4b": {
+    "pay": -5.0,
+    "feeling": -1.5,
+    "quote": "So many people gone means more work on me and a gloomy office, even though I kept my job.",
+    "what_changes": "Large layoffs announced; I stay, but workplace is shaken."
+   }
+  },
+  "16": {
+   "S4a": {
+    "pay": -1.5,
+    "feeling": -0.5,
+    "quote": "It's a bit unsettling to watch a few people go, but I'm top of the team and I can always find something else.",
+    "what_changes": "Small layoffs announced; I keep my job, slightly more workload and unease."
+   },
+   "S4b": {
+    "pay": -5.0,
+    "feeling": -1.0,
+    "quote": "With that many people gone the workload and mood will be rough, even if I'm safe and could leave if I had to.",
+    "what_changes": "Large layoffs announced; I stay but face more work, worse mood, uncertainty."
+   }
+  },
+  "22": {
+   "S4a": {
+    "pay": -2.0,
+    "feeling": -1.0,
+    "quote": "I'm safe for now, but it makes me watch my back a bit more and I'll likely pick up some extra work.",
+    "what_changes": "Small layoffs announced; my job and pay stay the same, some added uncertainty."
+   },
+   "S4b": {
+    "pay": -7.0,
+    "feeling": -2,
+    "quote": "I keep my job, but with that many gone the workload and mood will be rough, and with two kids and few openings I can't relax.",
+    "what_changes": "Large layoffs announced; I stay, but heavier workload and real insecurity."
+   }
+  },
+  "42": {
+   "S4a": {
+    "pay": -3.0,
+    "feeling": -1.0,
+    "quote": "I wasn't picked this time, but I'm junior and replaceable, so it makes me look over my shoulder a bit.",
+    "what_changes": "Small layoffs announced; I keep my job and pay, but feel less secure."
+   },
+   "S4b": {
+    "pay": -8.0,
+    "feeling": -2,
+    "quote": "So many people gone and few jobs out there for me, so I'd be worried constantly and doing more work.",
+    "what_changes": "Large layoffs announced; I survive, but heavier workload and real insecurity."
+   }
+  },
+  "8": {
+   "S4a": {
+    "pay": -1.0,
+    "feeling": -0.5,
+    "quote": "It's unpleasant seeing colleagues go, but my job feels safe and I'm hard to replace.",
+    "what_changes": "Small layoffs announced; I keep my job and pay, slightly more uncertainty."
+   },
+   "S4b": {
+    "pay": -5.0,
+    "feeling": -1.5,
+    "quote": "With that many gone I'll end up covering more work, and with few openings out there it's unsettling.",
+    "what_changes": "Large layoffs announced; I stay but face heavier workload and insecurity."
+   }
+  },
+  "6": {
+   "S4a": {
+    "pay": -1.0,
+    "feeling": -0.5,
+    "quote": "It's unsettling to see colleagues go, but I'm hard to replace and my week stays the same.",
+    "what_changes": "Small layoffs announced; my job and pay stay the same."
+   },
+   "S4b": {
+    "pay": -4.0,
+    "feeling": -1.5,
+    "quote": "With that many people gone, there's more on my plate and I can't help wondering what comes next, especially with few openings elsewhere.",
+    "what_changes": "Large layoffs announced; I stay, but workload and uncertainty rise."
+   }
+  },
+  "31": {
+   "S4a": {
+    "pay": -2.0,
+    "feeling": -1.0,
+    "quote": "It's unpleasant to watch colleagues go, and I'll have to help sort out the workload, but my own position feels reasonably safe.",
+    "what_changes": "Small layoffs announced; I keep my job and pay, some extra work"
+   },
+   "S4b": {
+    "pay": -6.0,
+    "feeling": -2,
+    "quote": "With that many people gone, I'll be managing a shaken team and extra work, and with a toddler at home and few openings elsewhere, it worries me.",
+    "what_changes": "Large layoffs announced; I stay, but more workload, anxiety, morale hit"
+   }
+  },
+  "10": {
+   "S4a": {
+    "pay": -2.0,
+    "feeling": -1.0,
+    "quote": "It's sad to see a few colleagues go, and I'll have a bit more to cover, but I'm safe and I know it.",
+    "what_changes": "Small layoffs announced; I keep my job and pay, some colleagues go."
+   },
+   "S4b": {
+    "pay": -6.0,
+    "feeling": -1.0,
+    "quote": "I still have my job, but losing that many people means heavier workload, worse mood, and I can't easily find anything else if this goes wrong.",
+    "what_changes": "Large layoffs announced; I keep my job, but the team is much smaller."
+   }
+  },
+  "9": {
+   "S4a": {
+    "pay": -1.5,
+    "feeling": -0.5,
+    "quote": "It's unsettling to see colleagues go, but my job is safe and I'm hard to replace, so my week mostly stays the same.",
+    "what_changes": "Small layoffs announced; I keep my job and pay, some extra workload and worry."
+   },
+   "S4b": {
+    "pay": -6.0,
+    "feeling": -1.5,
+    "quote": "With that many gone I'll be covering more work in a tense workplace with few other jobs out there, and that wears on me.",
+    "what_changes": "Large layoffs; I stay but face heavier workload, insecurity, worse atmosphere."
+   }
+  },
+  "20": {
+   "S4a": {
+    "pay": -2.0,
+    "feeling": -1.0,
+    "quote": "It's unsettling to see colleagues go, but I'm a top performer and my job seems safe for now.",
+    "what_changes": "Small layoffs announced; I keep my job and pay, with some extra worry."
+   },
+   "S4b": {
+    "pay": -7.0,
+    "feeling": -2,
+    "quote": "If that many people are going, nobody is really safe, and with few openings out there and my parent at home, it weighs on me.",
+    "what_changes": "Large layoffs announced; I stay but face more work, worry and uncertainty."
+   }
+  },
+  "36": {
+   "S4a": {
+    "pay": -2.0,
+    "feeling": -1.0,
+    "quote": "It's unpleasant to watch colleagues go, and I'll probably pick up some of their work, but my own situation is basically unchanged.",
+    "what_changes": "Small layoffs announced; I keep my job and pay, some extra workload."
+   },
+   "S4b": {
+    "pay": -6.0,
+    "feeling": -1.5,
+    "quote": "Losing that many people means a heavier load on me and a rough atmosphere, and I'd be asking whether this place is stable.",
+    "what_changes": "Large layoffs; I stay but face more work, morale hit, and uncertainty."
+   }
+  },
+  "11": {
+   "S4a": {
+    "pay": -1.5,
+    "feeling": -0.5,
+    "quote": "It's unpleasant to watch colleagues go, but I'm hard to replace and my week is basically the same.",
+    "what_changes": "Small layoffs announced; my job and pay stay the same, a bit more workload."
+   },
+   "S4b": {
+    "pay": -5.0,
+    "feeling": -1.5,
+    "quote": "With that many gone, I'll be covering more work, morale will be bad, and with few openings elsewhere I can't help feeling exposed.",
+    "what_changes": "Large layoffs announced; I stay but face heavier workload and uncertainty."
+   }
+  },
+  "13": {
+   "S4a": {
+    "pay": -1.0,
+    "feeling": -1.0,
+    "quote": "It's unpleasant watching a few people go, but I'm safe and could find something else easily.",
+    "what_changes": "Small layoffs announced; I keep my job and pay; some uncertainty and extra work."
+   },
+   "S4b": {
+    "pay": -4.0,
+    "feeling": -1.0,
+    "quote": "With that many gone, the workload and atmosphere will get worse, even if my job is safe for now.",
+    "what_changes": "Large layoffs announced; I stay, but workload, mood and stability worsen."
+   }
+  },
+  "27": {
+   "S4a": {
+    "pay": -1.0,
+    "feeling": -1.0,
+    "quote": "It's unsettling to see colleagues go, but my skills are hard to replace and I'd be fine.",
+    "what_changes": "Small layoffs announced; I keep my job and pay, slightly more workload and unease."
+   },
+   "S4b": {
+    "pay": -3.5,
+    "feeling": -1.0,
+    "quote": "Losing that many people means more work on my plate and a gloomy place to be, even if I'm safe.",
+    "what_changes": "Large layoffs announced; I stay, but more workload, worse morale, less stability."
+   }
+  },
+  "19": {
+   "S4a": {
+    "pay": -1.5,
+    "feeling": -0.5,
+    "quote": "It's unpleasant to see people go, but I'm a top performer so I figure I'm fairly safe.",
+    "what_changes": "Small layoffs announced; I keep my job and pay, with a bit more uncertainty."
+   },
+   "S4b": {
+    "pay": -5.0,
+    "feeling": -1.5,
+    "quote": "With that many people gone, the workload will land on us and I can't count on being safe next time.",
+    "what_changes": "Large layoffs announced; I stay, but with more workload, worry and a worse atmosphere."
+   }
+  },
+  "24": {
+   "S4a": {
+    "pay": -1.5,
+    "feeling": -1.0,
+    "quote": "It's unpleasant seeing colleagues go, and there's a bit more work and worry, but my job feels safe enough.",
+    "what_changes": "Small layoffs announced; I keep my job and pay."
+   },
+   "S4b": {
+    "pay": -5.0,
+    "feeling": -1.0,
+    "quote": "Losing that many colleagues would mean more work, a worse mood and an uncertain future, even though I'm still here and can find another job.",
+    "what_changes": "Large layoffs announced; I keep my job and pay."
+   }
+  },
+  "25": {
+   "S4a": {
+    "pay": -1.5,
+    "feeling": -0.5,
+    "quote": "It's a bit unsettling watching a few people go, but my job feels safe and I could find another easily.",
+    "what_changes": "Small layoffs announced; I keep my job and pay, some worry."
+   },
+   "S4b": {
+    "pay": -5.0,
+    "feeling": -1.0,
+    "quote": "With that many people gone the work piles up and the mood is bad, even though I kept my job.",
+    "what_changes": "Large layoffs announced; I stay, but heavier workload and gloomy mood."
+   }
+  },
+  "7": {
+   "S4a": {
+    "pay": -2.0,
+    "feeling": -0.5,
+    "quote": "It's unsettling to see colleagues go, but I'm good at what I do and my job feels safe.",
+    "what_changes": "Small layoffs announced; I keep my job and pay."
+   },
+   "S4b": {
+    "pay": -6.0,
+    "feeling": -1.0,
+    "quote": "With that many people gone the workload and mood will get worse, and few other jobs fit me if things go wrong.",
+    "what_changes": "Large layoffs announced; I stay, but workplace feels unstable."
+   }
+  },
+  "43": {
+   "S4a": {
+    "pay": -3.0,
+    "feeling": -1.0,
+    "quote": "I'm still here, but I'm junior and others could cover my job, so I'll be watching my back a bit.",
+    "what_changes": "Small layoffs announced; I keep my job and pay, but feel less secure."
+   },
+   "S4b": {
+    "pay": -8.0,
+    "feeling": -2,
+    "quote": "If that many people are going, I could easily be next, and there's not much else out there for me.",
+    "what_changes": "Big layoffs announced; I survive, but insecurity and workload worries rise sharply."
+   }
+  },
+  "35": {
+   "S4a": {
+    "pay": -2.0,
+    "feeling": -1.0,
+    "quote": "It's unsettling to see colleagues go, but my skills are hard to replace so I feel fairly safe.",
+    "what_changes": "Small layoffs announced; I keep my job and pay, some worry."
+   },
+   "S4b": {
+    "pay": -6.0,
+    "feeling": -1.0,
+    "quote": "With that many people leaving I'll probably carry more work, and nobody's really safe, and there's nowhere else to go.",
+    "what_changes": "Large layoffs announced; I stay but workload and insecurity rise."
+   }
+  },
+  "0": {
+   "S4a": {
+    "pay": -1.5,
+    "feeling": -0.5,
+    "quote": "It's unpleasant to see a few colleagues go, and I'll have some extra work, but my job is safe and I can always find another one.",
+    "what_changes": "Small layoffs announced; my job and pay stay the same."
+   },
+   "S4b": {
+    "pay": -5.0,
+    "feeling": -1.0,
+    "quote": "Losing that many people means more work for me and a grim mood, even though I'm safe and could leave if I had to.",
+    "what_changes": "Large layoffs announced; I stay, but with more workload and tension."
+   }
+  },
+  "23": {
+   "S4a": {
+    "pay": -2.0,
+    "feeling": -1.0,
+    "quote": "It's unsettling, but I'm a top performer so I should be okay, though I'll keep my head down and work well.",
+    "what_changes": "Layoffs announced for few colleagues; I stay, same pay, slightly more insecurity."
+   },
+   "S4b": {
+    "pay": -7.0,
+    "feeling": -1.5,
+    "quote": "So many people going makes me nervous, since there are few other jobs for me and I'll likely be covering more work.",
+    "what_changes": "Large layoffs announced; I stay but more workload and insecurity."
+   }
+  },
+  "45": {
+   "S4a": {
+    "pay": -3.0,
+    "feeling": -1.0,
+    "quote": "I'm still here, but I'm new and replaceable, so I'll keep my head down and hope it stops there.",
+    "what_changes": "Small layoffs announced; I keep my job and pay, but feel less secure."
+   },
+   "S4b": {
+    "pay": -9.0,
+    "feeling": -2,
+    "quote": "If that many people go, I could be next round, and there's nothing else around for me.",
+    "what_changes": "Large layoffs announced; I survive but with real insecurity and likely heavier workload."
+   }
+  },
+  "47": {
+   "S4a": {
+    "pay": -3.0,
+    "feeling": -1.0,
+    "quote": "I'm still here, but I'm new and easy to replace, so it makes me a bit uneasy.",
+    "what_changes": "Small layoffs announced; I keep my job, but I feel less secure."
+   },
+   "S4b": {
+    "pay": -9.0,
+    "feeling": -2,
+    "quote": "Losing that many people is scary, and with few jobs out there I'd be stressed about being next.",
+    "what_changes": "Large layoffs announced; I survive, but more work and a real fear of being next."
+   }
+  },
+  "5": {
+   "S4a": {
+    "pay": -1.5,
+    "feeling": -1.0,
+    "quote": "It's unpleasant watching colleagues go, but my job is safe and I can always find another.",
+    "what_changes": "Small layoffs announced; I keep my job and pay, some extra workload."
+   },
+   "S4b": {
+    "pay": -5.0,
+    "feeling": -1.0,
+    "quote": "With that many gone I'll be covering more work and the place won't feel the same, though I'm not worried for myself.",
+    "what_changes": "Large layoffs announced; I stay, but more work, worse mood, less stability."
+   }
+  }
+ },
+ "expected": 48
+}

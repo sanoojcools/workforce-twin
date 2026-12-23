@@ -1,0 +1,2412 @@
+{
+ "twin": "new",
+ "case": "blr_fixes",
+ "seed": 9,
+ "model": "claude-sonnet-5-5",
+ "effort": "low",
+ "via": "batch",
+ "version": "r1",
+ "answers": {
+  "14": {
+   "D3": {
+    "pay": -4.0,
+    "feeling": -1.0,
+    "quote": "One extra day and losing my choice of days is annoying with a toddler, but my commute is only 26 minutes.",
+    "what_changes": "One more office day weekly, and days fixed by team."
+   },
+   "D3S": {
+    "pay": -2.0,
+    "feeling": -1.0,
+    "quote": "The shuttle helps a bit, but my commute is short so I gain little from it.",
+    "what_changes": "One more office day; free shuttle, an hour counts as work."
+   },
+   "D3E": {
+    "pay": -1.0,
+    "feeling": 0.0,
+    "quote": "If my role counts as hard to replace I'm fine, but I'm not sure I'd qualify.",
+    "what_changes": "Three days required, but I likely keep today's arrangement as a top performer."
+   },
+   "D3H": {
+    "pay": -2.0,
+    "feeling": 0.0,
+    "quote": "Core hours of 11 to 4 make three days quite manageable, and I could still see my kid in the morning.",
+    "what_changes": "One more office day; short 11-4 hours avoid rush traffic."
+   },
+   "D5": {
+    "pay": -10.0,
+    "feeling": -2,
+    "quote": "Five days in means I lose hours with my toddler every week, and other centres still offer hybrid.",
+    "what_changes": "Office every day; three more commutes weekly, little flexibility."
+   },
+   "D5S": {
+    "pay": -8.0,
+    "feeling": -2,
+    "quote": "The shuttle is nice, but it doesn't give me back my days at home.",
+    "what_changes": "Office five days; free shuttle with an hour counted as work."
+   },
+   "D5E": {
+    "pay": -2.0,
+    "feeling": -1.0,
+    "quote": "If I'm exempt it's okay, but the team will resent it and I can't count on it.",
+    "what_changes": "Five days required, but I may keep today's hybrid arrangement."
+   },
+   "D5H": {
+    "pay": -6.0,
+    "feeling": -1.0,
+    "quote": "Short office hours soften it, but five days still eats my flexibility and family time.",
+    "what_changes": "Office five days, but 11-4 hours avoid traffic and allow home work."
+   }
+  },
+  "5": {
+   "D3": {
+    "pay": -8.0,
+    "feeling": -1.0,
+    "quote": "One more day on the road is about three more hours gone, and I can't pick my days anymore.",
+    "what_changes": "One more office day weekly, fixed days, 3 hours extra commute that week"
+   },
+   "D3S": {
+    "pay": -3.0,
+    "feeling": 0.0,
+    "quote": "If the shuttle hour counts as work, three days is annoying but I can live with it.",
+    "what_changes": "Three fixed office days, but shuttle ride counts as work for one hour"
+   },
+   "D3E": {
+    "pay": 1.0,
+    "feeling": 0.0,
+    "quote": "Nothing changes for me, though it feels odd watching teammates get squeezed.",
+    "what_changes": "I am hard to replace, so I keep my current arrangement"
+   },
+   "D3H": {
+    "pay": -4.0,
+    "feeling": -1.0,
+    "quote": "Travelling off-peak helps a lot, but I still lose a third day and my choice of days.",
+    "what_changes": "Three fixed office days, but 11-4 hours avoid rush traffic"
+   },
+   "D5": {
+    "pay": -22.0,
+    "feeling": -2,
+    "quote": "Three extra hours a day on the road is a huge cut to my life.",
+    "what_changes": "Office every day, about 15.5 hours weekly commuting versus about 6"
+   },
+   "D5S": {
+    "pay": -12.0,
+    "feeling": -1.0,
+    "quote": "The shuttle helps, but I still lose most of my evenings and my focus time.",
+    "what_changes": "Five office days, free shuttle, one ride hour counted as work"
+   },
+   "D5E": {
+    "pay": 1.0,
+    "feeling": 0.0,
+    "quote": "I'm fine personally, but the team mood will sour and I'll hear about it daily.",
+    "what_changes": "I keep today's hybrid arrangement as a hard-to-replace person"
+   },
+   "D5H": {
+    "pay": -12.0,
+    "feeling": -1.0,
+    "quote": "Shorter peak-free commutes help, but being in five days still eats my week.",
+    "what_changes": "Five office days, 11-4 hours, travel off-peak, finish work at home"
+   }
+  },
+  "32": {
+   "D3": {
+    "pay": -7.0,
+    "feeling": -1.0,
+    "quote": "One more day means another two-plus hours on the road and less time with my toddler, and I lose choosing my days.",
+    "what_changes": "One extra office day weekly, fixed days, 2.2 more commute hours"
+   },
+   "D3S": {
+    "pay": -2.0,
+    "feeling": 0.0,
+    "quote": "If the shuttle hour counts as work, the extra day is tolerable, though fixed days are still annoying.",
+    "what_changes": "Extra office day, but shuttle ride counts as work time"
+   },
+   "D3E": {
+    "pay": 0.0,
+    "feeling": 0.0,
+    "quote": "I'd probably keep my current setup, so little changes for me, though others might resent it.",
+    "what_changes": "I'm hard to replace, so I likely keep my current hybrid"
+   },
+   "D3H": {
+    "pay": -3.0,
+    "feeling": -1.0,
+    "quote": "Avoiding rush hour helps a lot, but I still lose a day at home and the flexibility.",
+    "what_changes": "Extra office day, but travel off-peak and work finished at home"
+   },
+   "D5": {
+    "pay": -18.0,
+    "feeling": -2,
+    "quote": "Five days at 66 minutes each way means I barely see my toddler awake; it's a huge hit.",
+    "what_changes": "Three more office days weekly, about 6.5 more commute hours"
+   },
+   "D5S": {
+    "pay": -9.0,
+    "feeling": -1.0,
+    "quote": "The shuttle softens it, but five days in the office still wipes out my home time.",
+    "what_changes": "Five office days, but shuttle hour counts as working time"
+   },
+   "D5E": {
+    "pay": 0.0,
+    "feeling": 0.0,
+    "quote": "If hard-to-replace roles are exempt, I'm fine, though I'd worry the exemption could be reviewed later.",
+    "what_changes": "I'm hard to replace, so I likely keep my current hybrid"
+   },
+   "D5H": {
+    "pay": -9.0,
+    "feeling": -1.0,
+    "quote": "Off-peak travel makes five days bearable, but I'd still lose lots of mornings and evenings with my kid.",
+    "what_changes": "Five office days, but short 11-4 core hours, commute off-peak"
+   }
+  },
+  "10": {
+   "D3": {
+    "pay": -7.0,
+    "feeling": -1.0,
+    "quote": "One more day in traffic and fixed days, with my parent at home, is a real hit but I can manage it.",
+    "what_changes": "One extra office day weekly, fixed days, 144 minutes more commuting each time"
+   },
+   "D3S": {
+    "pay": -3.0,
+    "feeling": 0.0,
+    "quote": "If I can work on the shuttle, the extra day hurts much less.",
+    "what_changes": "Extra office day, but shuttle ride counts as work for an hour"
+   },
+   "D3E": {
+    "pay": 0.0,
+    "feeling": 0.0,
+    "quote": "I keep my arrangement, so little changes for me, though I'd feel for the team.",
+    "what_changes": "I am hard to replace and have caring needs, so I keep today's setup"
+   },
+   "D3H": {
+    "pay": -3.0,
+    "feeling": 0.0,
+    "quote": "Avoiding the rush makes three days tolerable, and I can finish work from home.",
+    "what_changes": "Extra office day, but travel outside rush hour and shorter office window"
+   },
+   "D5": {
+    "pay": -20.0,
+    "feeling": -2,
+    "quote": "Five days with a 72-minute commute each way and my father or mother at home is brutal.",
+    "what_changes": "Three extra office days weekly, about 7 more hours commuting"
+   },
+   "D5S": {
+    "pay": -10.0,
+    "feeling": -1.0,
+    "quote": "The shuttle helps a lot, but five days still eats my evenings and my parent's care time.",
+    "what_changes": "Five office days, but shuttle ride partly counts as working time"
+   },
+   "D5E": {
+    "pay": 0.0,
+    "feeling": 0.0,
+    "quote": "I'm exempt, so my week stays the same, though others will resent the policy.",
+    "what_changes": "I keep today's hybrid arrangement because of my role and caring needs"
+   },
+   "D5H": {
+    "pay": -9.0,
+    "feeling": -1.0,
+    "quote": "Off-peak travel softens it, but being out five days still costs me time at home.",
+    "what_changes": "Five office days, but short 11-4 hours let me avoid rush traffic"
+   }
+  },
+  "7": {
+   "D3": {
+    "pay": -6.0,
+    "feeling": -1.0,
+    "quote": "One more day in that traffic and losing my choice of days is annoying, but I can live with it.",
+    "what_changes": "One more office day weekly, fixed days, about 2.5 extra commute hours"
+   },
+   "D3S": {
+    "pay": -2.0,
+    "feeling": 0.0,
+    "quote": "The shuttle takes most of the sting out, since I can work or rest on the ride.",
+    "what_changes": "Three fixed office days, but shuttle ride counts one hour as work"
+   },
+   "D3E": {
+    "pay": 0.0,
+    "feeling": 0.0,
+    "quote": "My role probably qualifies, so I'm fine, though it'll look unfair to my team.",
+    "what_changes": "Hard-to-replace roles keep today's setup, so I likely change nothing"
+   },
+   "D3H": {
+    "pay": -3.0,
+    "feeling": 0.0,
+    "quote": "Travelling off-peak makes three days far more bearable, and I still get focused time at home.",
+    "what_changes": "Three fixed office days, but travel outside rush hour and shorter office day"
+   },
+   "D5": {
+    "pay": -17.0,
+    "feeling": -2,
+    "quote": "Five days at 77 minutes each way eats my life, and it's like a serious pay cut.",
+    "what_changes": "Office every day, about 13 commute hours weekly, no home days"
+   },
+   "D5S": {
+    "pay": -9.0,
+    "feeling": -1.0,
+    "quote": "The shuttle helps a lot, but five days in the office is still draining.",
+    "what_changes": "Five office days, shuttle ride counts one hour as work"
+   },
+   "D5E": {
+    "pay": 0.0,
+    "feeling": 0.0,
+    "quote": "I'm covered personally, but I'd worry about morale and attrition in my team.",
+    "what_changes": "Five days for others, but my role can keep today's arrangement"
+   },
+   "D5H": {
+    "pay": -9.0,
+    "feeling": -1.0,
+    "quote": "Off-peak travel saves me, but I'd still miss my home days.",
+    "what_changes": "Five office days, but 11-4 hours let me avoid rush traffic"
+   }
+  },
+  "45": {
+   "D3": {
+    "pay": -6.0,
+    "feeling": -1.0,
+    "quote": "One more day on those roads is annoying and eats into time with my kid, but I can live with it.",
+    "what_changes": "One more office day weekly, fixed days, about 2 extra hours commuting."
+   },
+   "D3S": {
+    "pay": -1.0,
+    "feeling": 0.0,
+    "quote": "If the shuttle hours count as work, I can answer mails on the ride and it's barely a loss.",
+    "what_changes": "Three fixed office days, but shuttle ride counts as work time."
+   },
+   "D3E": {
+    "pay": -6.0,
+    "feeling": -1.0,
+    "quote": "The exemptions won't cover me, so I just get the extra commute day like everyone else.",
+    "what_changes": "Three office days for most; I'm replaceable, so likely no exemption."
+   },
+   "D3H": {
+    "pay": -3.0,
+    "feeling": -1.0,
+    "quote": "Travelling off-peak makes the extra day much easier, though I lose some home flexibility.",
+    "what_changes": "Three fixed office days, but 11-4 hours let me avoid rush."
+   },
+   "D5": {
+    "pay": -16.0,
+    "feeling": -2,
+    "quote": "Five days of two-hour commutes means I'd hardly see my child on weekdays.",
+    "what_changes": "Office every day; three extra commute days, about 6 more hours weekly."
+   },
+   "D5S": {
+    "pay": -8.0,
+    "feeling": -1.0,
+    "quote": "The shuttle softens it, but I still lose my home days and the family evenings.",
+    "what_changes": "Office daily, but free shuttle with one ride hour counted as work."
+   },
+   "D5E": {
+    "pay": -16.0,
+    "feeling": -2,
+    "quote": "Others get to keep hybrid while I'm stuck on the road every day, which feels unfair.",
+    "what_changes": "Office daily for me; exemptions unlikely to apply to me."
+   },
+   "D5H": {
+    "pay": -9.0,
+    "feeling": -1.0,
+    "quote": "Shorter, off-peak commutes help, but five days in and working again at night is tiring.",
+    "what_changes": "Office daily but 11-4 hours avoid rush; work finished at home."
+   }
+  },
+  "11": {
+   "D3": {
+    "pay": -3.0,
+    "feeling": -1.0,
+    "quote": "One extra day and no choice of days is a nuisance, but my commute is only 22 minutes so I can live with it.",
+    "what_changes": "One more office day weekly, and the days are fixed"
+   },
+   "D3S": {
+    "pay": -2.0,
+    "feeling": -1.0,
+    "quote": "The shuttle doesn't help me much since my commute is short, so it's still basically the same extra day.",
+    "what_changes": "Three fixed office days; shuttle with an hour counted as work"
+   },
+   "D3E": {
+    "pay": 0.0,
+    "feeling": 0.0,
+    "quote": "If my role qualifies I carry on as now, though I'd feel for colleagues who don't get that.",
+    "what_changes": "I'd likely keep my current hybrid as a hard-to-replace role"
+   },
+   "D3H": {
+    "pay": -1.5,
+    "feeling": 0.0,
+    "quote": "Short hours help a bit, but I still lose an extra day at home and my choice of days.",
+    "what_changes": "Three fixed days, 11 to 4, travelling off-peak"
+   },
+   "D5": {
+    "pay": -9.0,
+    "feeling": -2,
+    "quote": "Five days in means about 45 minutes of travel daily and no home flexibility, which is a real loss.",
+    "what_changes": "Office every day, three more days than now"
+   },
+   "D5S": {
+    "pay": -6.0,
+    "feeling": -1.0,
+    "quote": "The shuttle softens it, but my commute is short so I gain little and still lose my home days.",
+    "what_changes": "Five office days; free shuttle, an hour of ride counts as work"
+   },
+   "D5E": {
+    "pay": 0.0,
+    "feeling": 0.0,
+    "quote": "If I'm exempt nothing changes for me, though the rest of the team will be unhappy.",
+    "what_changes": "I'd likely keep my current hybrid as a hard-to-replace role"
+   },
+   "D5H": {
+    "pay": -6.0,
+    "feeling": -1.0,
+    "quote": "Short days make the commute easier, but five days in is still far more than I do today.",
+    "what_changes": "Five office days, 11 to 4, travelling off-peak"
+   }
+  },
+  "22": {
+   "D3": {
+    "pay": -6.0,
+    "feeling": -1.0,
+    "quote": "One more day in that traffic is annoying and costs me hours, but I can live with it.",
+    "what_changes": "One more office day weekly, fixed days, 2.5 extra hours commuting"
+   },
+   "D3S": {
+    "pay": -2.0,
+    "feeling": 0.0,
+    "quote": "If the shuttle hour counts as work, three days is honestly fine.",
+    "what_changes": "One extra office day, but shuttle ride mostly counts as work"
+   },
+   "D3E": {
+    "pay": -6.0,
+    "feeling": -1.0,
+    "quote": "The exemptions won't cover me, so it's just the extra day and the fixed schedule.",
+    "what_changes": "I'm replaceable, so I likely go to three fixed days"
+   },
+   "D3H": {
+    "pay": -3.0,
+    "feeling": 0.0,
+    "quote": "Travelling after the rush makes three days quite bearable.",
+    "what_changes": "One extra office day, but I travel off-peak and work from home"
+   },
+   "D5": {
+    "pay": -16.0,
+    "feeling": -2,
+    "quote": "Five days with a 75-minute commute each way eats my whole life.",
+    "what_changes": "Three more office days weekly, about 7.5 extra commute hours"
+   },
+   "D5S": {
+    "pay": -8.0,
+    "feeling": -1.0,
+    "quote": "The shuttle helps a lot, but five days is still a big loss of time.",
+    "what_changes": "Five office days, but shuttle hour counts as work"
+   },
+   "D5E": {
+    "pay": -16.0,
+    "feeling": -2,
+    "quote": "The exemptions don't cover me, so I get the full five-day grind.",
+    "what_changes": "I'm replaceable, so I likely go to five office days"
+   },
+   "D5H": {
+    "pay": -9.0,
+    "feeling": -1.0,
+    "quote": "Avoiding rush hour makes it tolerable, but five days still costs me my evenings.",
+    "what_changes": "Five office days, but short core hours and off-peak travel"
+   }
+  },
+  "21": {
+   "D3": {
+    "pay": -8.0,
+    "feeling": -1.0,
+    "quote": "One more day means about three more hours on the road each week, and I don't get to choose which days.",
+    "what_changes": "One more office day weekly, fixed days, 3 hours extra commuting"
+   },
+   "D3S": {
+    "pay": -3.0,
+    "feeling": 0.0,
+    "quote": "If the shuttle is reliable and the ride counts as work, three days is annoying but I can live with it.",
+    "what_changes": "Extra office day, but shuttle ride counts as an hour of work"
+   },
+   "D3E": {
+    "pay": -2.0,
+    "feeling": 0.0,
+    "quote": "Several people could cover my job, so I can't be sure I'd count as hard to replace.",
+    "what_changes": "I'm likely exempt as a top performer, though that isn't guaranteed"
+   },
+   "D3H": {
+    "pay": -5.0,
+    "feeling": -1.0,
+    "quote": "The 11 to 4 window helps with traffic, but the extra day still eats my time.",
+    "what_changes": "Three fixed days, but off-peak travel cuts commute pain"
+   },
+   "D5": {
+    "pay": -22.0,
+    "feeling": -2,
+    "quote": "Five days at 92 minutes each way wrecks my week, and there's almost nowhere else to go.",
+    "what_changes": "Office daily, about 15 hours weekly commuting, losing home days"
+   },
+   "D5S": {
+    "pay": -12.0,
+    "feeling": -1.0,
+    "quote": "The shuttle helps a lot, but five days is still a huge loss of my time.",
+    "what_changes": "Daily office, but free shuttle and one ride hour counted"
+   },
+   "D5E": {
+    "pay": -9.0,
+    "feeling": -1.0,
+    "quote": "If I'm not counted as hard to replace, I'm stuck commuting every day.",
+    "what_changes": "Daily office unless exempt; my exemption is uncertain"
+   },
+   "D5H": {
+    "pay": -13.0,
+    "feeling": -1.0,
+    "quote": "Avoiding rush hour makes it bearable, but I'd still lose my home days and hours on the road.",
+    "what_changes": "Daily office, but 11-4 hours avoid rush and allow home work"
+   }
+  },
+  "33": {
+   "D3": {
+    "pay": -8.0,
+    "feeling": -1.0,
+    "quote": "An extra day in traffic and losing my choice of days, with Abba at home, is a real cost.",
+    "what_changes": "One more office day weekly, fixed days, 160 more commute minutes"
+   },
+   "D3S": {
+    "pay": -4.0,
+    "feeling": -1.0,
+    "quote": "The shuttle lets me work on the ride, so it hurts less, but fixed days still bind me.",
+    "what_changes": "One more fixed office day; shuttle, one ride hour counts as work"
+   },
+   "D3E": {
+    "pay": 0.0,
+    "feeling": 0.0,
+    "quote": "I'd keep my current setup, so this barely touches me, though the team may grumble.",
+    "what_changes": "I likely keep today's hybrid as hard-to-replace and a carer"
+   },
+   "D3H": {
+    "pay": -3.0,
+    "feeling": 0.0,
+    "quote": "Avoiding rush hour makes three days tolerable, though I'm still away from home more.",
+    "what_changes": "Three fixed office days, but travel outside rush hour, 11-4"
+   },
+   "D5": {
+    "pay": -20.0,
+    "feeling": -2,
+    "quote": "Five days at 80 minutes each way would wreck my week and my time with Abba.",
+    "what_changes": "Office every day, about 13 hours weekly more commuting"
+   },
+   "D5S": {
+    "pay": -11.0,
+    "feeling": -1.0,
+    "quote": "The shuttle helps a lot, but five days is still exhausting and rigid.",
+    "what_changes": "Office five days; shuttle, one ride hour counts as work"
+   },
+   "D5E": {
+    "pay": 0.0,
+    "feeling": 0.0,
+    "quote": "I'm fine personally, but my team being forced in five days will be a morale problem.",
+    "what_changes": "I likely keep today's hybrid as hard-to-replace and a carer"
+   },
+   "D5H": {
+    "pay": -9.0,
+    "feeling": -1.0,
+    "quote": "Off-peak travel makes it bearable, but five days still eats my time and caring flexibility.",
+    "what_changes": "Office five days, 11-4, travelling outside rush hour"
+   }
+  },
+  "47": {
+   "D3": {
+    "pay": -6.0,
+    "feeling": -1.0,
+    "quote": "One more day of two hours on the road adds up, but I can live with it.",
+    "what_changes": "One more office day weekly, fixed days; two extra commute hours"
+   },
+   "D3S": {
+    "pay": -2.0,
+    "feeling": 0.0,
+    "quote": "If the shuttle is on my route and the ride counts, it's honestly fine.",
+    "what_changes": "One more office day; shuttle ride counts as work time"
+   },
+   "D3E": {
+    "pay": -6.0,
+    "feeling": -1.0,
+    "quote": "The exemptions won't cover me, so I'm just stuck with the extra day.",
+    "what_changes": "One more office day; I'm replaceable with no exemption, so same as D3"
+   },
+   "D3H": {
+    "pay": -3.0,
+    "feeling": 0.0,
+    "quote": "Avoiding rush hour makes the extra day much easier to take.",
+    "what_changes": "One more office day; travel off-peak, shorter commute, finish work at home"
+   },
+   "D5": {
+    "pay": -17.0,
+    "feeling": -2,
+    "quote": "Ten hours a week in traffic is brutal, I'd lose my evenings and my sleep.",
+    "what_changes": "Office daily; three more days, six more commute hours weekly"
+   },
+   "D5S": {
+    "pay": -8.0,
+    "feeling": -1.0,
+    "quote": "The shuttle helps a lot, but five days still eats my whole week.",
+    "what_changes": "Office daily; shuttle ride counts as an hour of work"
+   },
+   "D5E": {
+    "pay": -17.0,
+    "feeling": -2,
+    "quote": "Others get to stay hybrid while I'm commuting every day, that stings.",
+    "what_changes": "Office daily; I'm replaceable with no exemption, so same as D5"
+   },
+   "D5H": {
+    "pay": -9.0,
+    "feeling": -1.0,
+    "quote": "Skipping the rush makes it bearable, but five days is still a lot.",
+    "what_changes": "Office daily; off-peak travel, 11-4 core hours, finish work at home"
+   }
+  },
+  "8": {
+   "D3": {
+    "pay": -8.0,
+    "feeling": -1.0,
+    "quote": "One extra day is about three hours lost, and I lose my toddler time on days I choose myself.",
+    "what_changes": "One more office day weekly, fixed days, 83-minute commute each way"
+   },
+   "D3S": {
+    "pay": -3.0,
+    "feeling": 0.0,
+    "quote": "If the shuttle hour counts as work, I can live with three days.",
+    "what_changes": "Third office day, but shuttle ride counts as work time"
+   },
+   "D3E": {
+    "pay": 0.0,
+    "feeling": 0.0,
+    "quote": "I'd keep my arrangement, so this barely touches me, though others will grumble.",
+    "what_changes": "I am hard to replace, so I keep my current hybrid"
+   },
+   "D3H": {
+    "pay": -4.0,
+    "feeling": -1.0,
+    "quote": "The shorter core hours help a lot, though I still lose the commute time and fixed days.",
+    "what_changes": "Three fixed office days, but 11-4 hours avoid rush traffic"
+   },
+   "D5": {
+    "pay": -22.0,
+    "feeling": -2,
+    "quote": "Five days means barely seeing my toddler awake; this is a huge hit to my life.",
+    "what_changes": "Five office days weekly, about 14 hours a week commuting"
+   },
+   "D5S": {
+    "pay": -14.0,
+    "feeling": -2,
+    "quote": "The shuttle helps, but five days still swallows my evenings with my child.",
+    "what_changes": "Five office days, shuttle hour counts as work time"
+   },
+   "D5E": {
+    "pay": 0.0,
+    "feeling": 0.0,
+    "quote": "I'd be fine, but I'd feel awkward and wary about how colleagues are treated.",
+    "what_changes": "I keep today's hybrid as hard-to-replace and a parent"
+   },
+   "D5H": {
+    "pay": -12.0,
+    "feeling": -1.0,
+    "quote": "Off-peak helps, but five days still eats my week and mornings with my toddler.",
+    "what_changes": "Five office days, but 11-4 hours avoid rush traffic"
+   }
+  },
+  "34": {
+   "D3": {
+    "pay": -8.0,
+    "feeling": -1.0,
+    "quote": "One more day on those roads is a real loss of time, and I lose choosing my days.",
+    "what_changes": "One more office day weekly, days fixed; about 3.3 extra commute hours"
+   },
+   "D3S": {
+    "pay": -3.0,
+    "feeling": 0.0,
+    "quote": "If the shuttle hour counts and I can work on it, three days is tolerable.",
+    "what_changes": "Third office day, but shuttle ride counts as an hour of work"
+   },
+   "D3E": {
+    "pay": -1.0,
+    "feeling": 0.0,
+    "quote": "My role is hard to replace, so I would probably keep my current setup.",
+    "what_changes": "Hard-to-replace role likely keeps today's two-day hybrid arrangement"
+   },
+   "D3H": {
+    "pay": -4.0,
+    "feeling": -1.0,
+    "quote": "Travelling off-peak helps a lot, though I still lose a day at home and my flexibility.",
+    "what_changes": "Three fixed days, but 11-4 core hours avoid rush traffic"
+   },
+   "D5": {
+    "pay": -22.0,
+    "feeling": -2,
+    "quote": "Nearly seventeen hours a week commuting is brutal and my evenings are gone.",
+    "what_changes": "Office daily; about 10 extra commute hours weekly versus now"
+   },
+   "D5S": {
+    "pay": -11.0,
+    "feeling": -1.0,
+    "quote": "The shuttle makes it bearable, but five days is still a big step back.",
+    "what_changes": "Five office days, shuttle free, one ride hour counted as work"
+   },
+   "D5E": {
+    "pay": -2.0,
+    "feeling": 0.0,
+    "quote": "I would probably be exempt, though I would worry about how that looks to others.",
+    "what_changes": "Hard-to-replace role likely keeps today's arrangement"
+   },
+   "D5H": {
+    "pay": -13.0,
+    "feeling": -1.0,
+    "quote": "Off-peak travel softens it, but five days of travelling is still draining.",
+    "what_changes": "Five office days, but 11-4 hours avoid peak traffic"
+   }
+  },
+  "4": {
+   "D3": {
+    "pay": -8.0,
+    "feeling": -1.0,
+    "quote": "One extra day is about three hours of travel, and I lose choosing my days, which is annoying but I can live with it.",
+    "what_changes": "One more office day weekly, fixed days, 88-minute commute each way"
+   },
+   "D3S": {
+    "pay": -3.0,
+    "feeling": 0.0,
+    "quote": "The shuttle makes the commute bearable and part of it is paid time, so three days is okay.",
+    "what_changes": "Three fixed office days, free shuttle, one ride hour counts as work"
+   },
+   "D3E": {
+    "pay": 0.0,
+    "feeling": 0.0,
+    "quote": "I'd keep my current setup, though I'd feel a bit awkward about colleagues who can't.",
+    "what_changes": "I am hard to replace, so I keep today's hybrid arrangement"
+   },
+   "D3H": {
+    "pay": -4.0,
+    "feeling": 0.0,
+    "quote": "Travelling off-peak saves me a lot of misery, so three days is manageable.",
+    "what_changes": "Three fixed office days, 11-4 core hours, off-peak travel, finish at home"
+   },
+   "D5": {
+    "pay": -22.0,
+    "feeling": -2,
+    "quote": "Three more days of nearly three hours of travel would eat my life, and I'd start taking recruiter calls seriously.",
+    "what_changes": "Five office days weekly, about 3 hours daily commuting, no home days"
+   },
+   "D5S": {
+    "pay": -12.0,
+    "feeling": -1.0,
+    "quote": "The shuttle helps a lot, but five days is still exhausting and leaves no flexibility.",
+    "what_changes": "Five office days, free shuttle, one ride hour counts as work"
+   },
+   "D5E": {
+    "pay": -1.0,
+    "feeling": 0.0,
+    "quote": "I'd be fine personally, but the office would feel different and the unfairness would bother me a little.",
+    "what_changes": "I am hard to replace, so I keep today's hybrid arrangement"
+   },
+   "D5H": {
+    "pay": -13.0,
+    "feeling": -1.0,
+    "quote": "Off-peak helps, but being in the office every day is still tiring and I lose my home days.",
+    "what_changes": "Five office days, 11-4 core hours, off-peak travel, finish at home"
+   }
+  },
+  "28": {
+   "D3": {
+    "pay": -3.0,
+    "feeling": -1.0,
+    "quote": "My commute is only ten minutes, so one more day is fine, I just lose a bit of choice over which days.",
+    "what_changes": "One extra office day, and days are fixed by the team."
+   },
+   "D3S": {
+    "pay": -3.0,
+    "feeling": -1.0,
+    "quote": "The shuttle is nice for others, but I walk in ten minutes, so it's the same as plain three days for me.",
+    "what_changes": "One extra office day; shuttle doesn't matter with my short commute."
+   },
+   "D3E": {
+    "pay": -0.5,
+    "feeling": 0.0,
+    "quote": "Hard-to-replace roles can opt out, so I'd probably just keep my current routine.",
+    "what_changes": "One extra office day, but my role may qualify to stay hybrid."
+   },
+   "D3H": {
+    "pay": -2.0,
+    "feeling": 0.0,
+    "quote": "Three days with flexible start and finish is okay, I don't have a rush-hour problem anyway.",
+    "what_changes": "One extra office day, with shorter core hours of 11 to 4."
+   },
+   "D5": {
+    "pay": -8.0,
+    "feeling": -2,
+    "quote": "Five days in is a real loss of flexibility, though my short commute keeps it from being terrible.",
+    "what_changes": "Three more office days weekly, no remote flexibility at all."
+   },
+   "D5S": {
+    "pay": -8.0,
+    "feeling": -2,
+    "quote": "Free shuttles don't help me, I'm ten minutes away, I just lose my home days.",
+    "what_changes": "Three more office days; shuttle is irrelevant for my short commute."
+   },
+   "D5E": {
+    "pay": -1.0,
+    "feeling": 0.0,
+    "quote": "If hard-to-replace people keep hybrid, I'm fine, though it might feel awkward for colleagues.",
+    "what_changes": "Five days in for most, but I could likely keep hybrid."
+   },
+   "D5H": {
+    "pay": -6.0,
+    "feeling": -1.0,
+    "quote": "Shorter office hours help a bit, but I still lose my home days and quiet focus time.",
+    "what_changes": "Five office days, but only 11 to 4, work finished at home."
+   }
+  },
+  "19": {
+   "D3": {
+    "pay": -3.0,
+    "feeling": -1.0,
+    "quote": "One more day in is manageable with a short commute, but fixed days take away my flexibility for my parent's appointments.",
+    "what_changes": "One extra office day weekly, fixed days, 34 minutes commuting, less time with parent"
+   },
+   "D3S": {
+    "pay": -3.0,
+    "feeling": -1.0,
+    "quote": "The shuttle doesn't help me much with a 17-minute drive, so it's basically the same one extra day.",
+    "what_changes": "One extra office day; shuttle irrelevant since my commute is short"
+   },
+   "D3E": {
+    "pay": 0.0,
+    "feeling": 0.0,
+    "quote": "I'd probably qualify to keep my current setup, so not much changes for me.",
+    "what_changes": "I could likely keep today's hybrid, as caregiver and strong performer"
+   },
+   "D3H": {
+    "pay": -2.0,
+    "feeling": -1.0,
+    "quote": "The shorter hours are fine, though I'd still lose a home day and the flexibility.",
+    "what_changes": "One extra office day, but short core hours; my commute is easy anyway"
+   },
+   "D5": {
+    "pay": -9.0,
+    "feeling": -2,
+    "quote": "Five days in is a real hit with my parent at home, even though my commute is short.",
+    "what_changes": "Office every day; three more days in, about 1 hour daily commuting"
+   },
+   "D5S": {
+    "pay": -9.0,
+    "feeling": -2,
+    "quote": "Free shuttles are nice for others, but I'm still stuck in the office five days with my parent at home.",
+    "what_changes": "Office five days; shuttle gives me little, short commute already"
+   },
+   "D5E": {
+    "pay": -1.0,
+    "feeling": 0.0,
+    "quote": "I should be able to keep my arrangement, though the office will feel different with fewer people on my team.",
+    "what_changes": "I'd probably keep hybrid as caregiver; others go in daily"
+   },
+   "D5H": {
+    "pay": -6.0,
+    "feeling": -1.0,
+    "quote": "The short core hours make five days tolerable, but I'd still lose my home days and be away from my parent.",
+    "what_changes": "Office daily but only 11-4; finish work from home"
+   }
+  },
+  "23": {
+   "D3": {
+    "pay": -2.0,
+    "feeling": -0.5,
+    "quote": "One extra day isn't a big deal with my short commute, but I lose a bit of flexibility.",
+    "what_changes": "One more office day weekly, fixed days; short 18-minute commute"
+   },
+   "D3S": {
+    "pay": -1.5,
+    "feeling": -0.5,
+    "quote": "The shuttle doesn't help me much since I live close, so it's basically the same as D3.",
+    "what_changes": "One more office day; shuttle I barely need"
+   },
+   "D3E": {
+    "pay": -2.0,
+    "feeling": -0.5,
+    "quote": "The exemptions won't apply to me, so I'd just be going in three days.",
+    "what_changes": "One more office day; I'm replaceable so likely no exemption"
+   },
+   "D3H": {
+    "pay": -0.5,
+    "feeling": 0.0,
+    "quote": "Coming in 11 to 4 is easy for me, so three days is fine.",
+    "what_changes": "One more office day, but short 11-4 hours, work rest at home"
+   },
+   "D5": {
+    "pay": -7.0,
+    "feeling": -1.5,
+    "quote": "Five days in is a real hit to my week, even if my commute is short.",
+    "what_changes": "Three more office days weekly; lose home flexibility, 36 min commuting daily"
+   },
+   "D5S": {
+    "pay": -6.0,
+    "feeling": -1.0,
+    "quote": "The shuttle is nice for others but I'm still stuck in the office five days.",
+    "what_changes": "Five office days; shuttle and ride-time credit barely useful to me"
+   },
+   "D5E": {
+    "pay": -7.0,
+    "feeling": -1.5,
+    "quote": "Since I'm replaceable and have no caring needs, the exemption won't help me.",
+    "what_changes": "Five office days; exemptions unlikely to cover me"
+   },
+   "D5H": {
+    "pay": -4.0,
+    "feeling": -1.0,
+    "quote": "Five days is still a lot, but the 11 to 4 window makes it bearable.",
+    "what_changes": "Five office days but only 11-4, rest done at home"
+   }
+  },
+  "42": {
+   "D3": {
+    "pay": -6.0,
+    "feeling": -1.0,
+    "quote": "One more day in that traffic is annoying, but I can live with three days.",
+    "what_changes": "One extra office day weekly, fixed days, 2.5 extra commute hours"
+   },
+   "D3S": {
+    "pay": -1.0,
+    "feeling": 0.0,
+    "quote": "With the shuttle and paid ride time, three days is basically fine.",
+    "what_changes": "Extra office day, but free shuttle and one ride hour counts as work"
+   },
+   "D3E": {
+    "pay": -7.0,
+    "feeling": -1.0,
+    "quote": "Others get to keep hybrid and I don't, which stings a bit.",
+    "what_changes": "Extra office day for me; exemptions don't cover me"
+   },
+   "D3H": {
+    "pay": -3.0,
+    "feeling": -1.0,
+    "quote": "Avoiding rush hour makes three days much easier to take.",
+    "what_changes": "Extra office day, but travel off-peak with 11-4 hours"
+   },
+   "D5": {
+    "pay": -16.0,
+    "feeling": -2,
+    "quote": "Five days with a 74-minute commute each way eats my whole life.",
+    "what_changes": "Three extra office days weekly, about 7.5 more commute hours"
+   },
+   "D5S": {
+    "pay": -8.0,
+    "feeling": -1.0,
+    "quote": "The shuttle helps a lot, but five days is still heavy.",
+    "what_changes": "Five office days, but free shuttle and one ride hour counted"
+   },
+   "D5E": {
+    "pay": -17.0,
+    "feeling": -2,
+    "quote": "Five days for me while others stay hybrid feels unfair and exhausting.",
+    "what_changes": "Five office days for me; exemptions don't cover me"
+   },
+   "D5H": {
+    "pay": -9.0,
+    "feeling": -1.0,
+    "quote": "Shorter off-peak days make five days bearable, though I'd still miss home.",
+    "what_changes": "Five office days, but short 11-4 hours avoid rush traffic"
+   }
+  },
+  "36": {
+   "D3": {
+    "pay": -8.0,
+    "feeling": -1.0,
+    "quote": "One more day at 3 hours of travel hurts, and I lose the choice of days.",
+    "what_changes": "One extra office day weekly, fixed days, about 3 hours more commuting"
+   },
+   "D3S": {
+    "pay": -3.0,
+    "feeling": 0.0,
+    "quote": "The shuttle makes it tolerable since I can work or rest on the ride, though fixed days still annoy me.",
+    "what_changes": "One extra office day; shuttle ride counts one hour as work"
+   },
+   "D3E": {
+    "pay": -8.0,
+    "feeling": -1.0,
+    "quote": "The exemptions are not for me, so it's just the same extra commute day.",
+    "what_changes": "I'm replaceable and have no caring needs, so I get no exemption"
+   },
+   "D3H": {
+    "pay": -4.0,
+    "feeling": 0.0,
+    "quote": "Core hours let me skip the worst traffic, so it's fine, though I still lose a day at home.",
+    "what_changes": "One extra office day, but travel off-peak and shorter office hours"
+   },
+   "D5": {
+    "pay": -20.0,
+    "feeling": -2,
+    "quote": "Five days at 3 hours a day eats my life, and I'd simply start looking at other offers.",
+    "what_changes": "Three extra office days weekly, about 9 more hours of commuting"
+   },
+   "D5S": {
+    "pay": -11.0,
+    "feeling": -1.0,
+    "quote": "The shuttle helps a lot, but five days is still exhausting.",
+    "what_changes": "Five office days, but shuttle ride partly counts as work"
+   },
+   "D5E": {
+    "pay": -20.0,
+    "feeling": -2,
+    "quote": "Others get to stay flexible while I'm stuck commuting daily, which feels unfair.",
+    "what_changes": "Five office days for me; exemptions don't cover me"
+   },
+   "D5H": {
+    "pay": -12.0,
+    "feeling": -1.0,
+    "quote": "Avoiding rush hour makes it bearable, but five days in the office is still a big loss.",
+    "what_changes": "Five office days, but off-peak travel and 11-4 core hours"
+   }
+  },
+  "30": {
+   "D3": {
+    "pay": -4.0,
+    "feeling": -1.0,
+    "quote": "One more day in the office is manageable, but the fixed days make it harder to plan around my parent.",
+    "what_changes": "One more office day weekly, fixed days, about an hour extra commuting"
+   },
+   "D3S": {
+    "pay": -1.0,
+    "feeling": 0.0,
+    "quote": "If the shuttle time counts as work, the extra day barely costs me anything.",
+    "what_changes": "One more office day; shuttle ride counts as work time"
+   },
+   "D3E": {
+    "pay": 0.0,
+    "feeling": 0.0,
+    "quote": "I'd qualify on both counts, so my week stays about the same.",
+    "what_changes": "I likely keep today's hybrid as caring and hard-to-replace"
+   },
+   "D3H": {
+    "pay": -2.0,
+    "feeling": 0.0,
+    "quote": "Short hours in the office make the extra day quite tolerable.",
+    "what_changes": "One more office day, but travel avoids rush hour"
+   },
+   "D5": {
+    "pay": -12.0,
+    "feeling": -2,
+    "quote": "Five days means I'm out all day and my parent is home alone, that is a real cost.",
+    "what_changes": "Office every day; about three extra hours of commute weekly and less time with parent"
+   },
+   "D5S": {
+    "pay": -6.0,
+    "feeling": -1.0,
+    "quote": "The shuttle helps a lot, but I'd still lose my home days and flexibility for my parent.",
+    "what_changes": "Office five days, but shuttle ride counts as work time"
+   },
+   "D5E": {
+    "pay": -1.0,
+    "feeling": 0.0,
+    "quote": "I should be exempt, though I'd worry a bit about how exceptions are viewed.",
+    "what_changes": "I likely keep today's hybrid as caring and hard-to-replace"
+   },
+   "D5H": {
+    "pay": -7.0,
+    "feeling": -1.0,
+    "quote": "The shorter hours help, but I'm still out five days and my evenings get stretched.",
+    "what_changes": "Office every day, 11 to 4, off-peak travel, finish work at home"
+   }
+  },
+  "31": {
+   "D3": {
+    "pay": -7.0,
+    "feeling": -1.0,
+    "quote": "One extra day is about 2.5 more hours on the road, and I can't even pick the day now.",
+    "what_changes": "One more office day weekly, fixed days, 78 minutes each way"
+   },
+   "D3S": {
+    "pay": -2.0,
+    "feeling": 0.0,
+    "quote": "If the shuttle ride counts as work time, three days is fine, I can answer mail on the way.",
+    "what_changes": "Extra office day, but free shuttle and an hour counts as work"
+   },
+   "D3E": {
+    "pay": 0.0,
+    "feeling": 0.0,
+    "quote": "My role is hard to replace, so I'd probably be exempt, though I'd want that in writing.",
+    "what_changes": "Hard-to-replace role, so I likely keep today's hybrid"
+   },
+   "D3H": {
+    "pay": -3.0,
+    "feeling": 0.0,
+    "quote": "Travelling off-peak makes three days bearable, though the commute is still long and the days are fixed.",
+    "what_changes": "Three fixed days, but 11-4 hours avoid rush traffic"
+   },
+   "D5": {
+    "pay": -18.0,
+    "feeling": -2,
+    "quote": "Five days means over 13 hours a week in traffic, and I'd barely see my partner.",
+    "what_changes": "Office every day, about 2.6 hours commuting daily"
+   },
+   "D5S": {
+    "pay": -8.0,
+    "feeling": -1.0,
+    "quote": "The shuttle helps a lot, but five days still eats my evenings and flexibility.",
+    "what_changes": "Five office days, free shuttle, one ride hour counts as work"
+   },
+   "D5E": {
+    "pay": -1.0,
+    "feeling": 0.0,
+    "quote": "I'd probably keep my hybrid, but I'd feel awkward if others got stuck with five days.",
+    "what_changes": "Hard-to-replace role, so I likely keep today's hybrid"
+   },
+   "D5H": {
+    "pay": -9.0,
+    "feeling": -1.0,
+    "quote": "Off-peak travel cuts the pain, but five days a week is still a heavy change from now.",
+    "what_changes": "Five days, but 11-4 hours avoid rush traffic"
+   }
+  },
+  "9": {
+   "D3": {
+    "pay": -6.0,
+    "feeling": -1.0,
+    "quote": "One more day in traffic and losing my choice of days is annoying, but I can live with it.",
+    "what_changes": "One more office day weekly, fixed days, about 2 extra commute hours"
+   },
+   "D3S": {
+    "pay": -1.0,
+    "feeling": 0.0,
+    "quote": "If the shuttle hour counts as work, the extra day barely costs me anything.",
+    "what_changes": "One more office day, but shuttle ride counts as work time"
+   },
+   "D3E": {
+    "pay": 0.0,
+    "feeling": 0.0,
+    "quote": "I'd keep my arrangement, though it feels a bit awkward when the rest of the team has to come in.",
+    "what_changes": "I am hard to replace, so I likely keep today's hybrid"
+   },
+   "D3H": {
+    "pay": -3.0,
+    "feeling": -1.0,
+    "quote": "Off-peak travel makes the extra day far less painful, though fixed days are still a nuisance.",
+    "what_changes": "One more office day, but travel off-peak and finish work at home"
+   },
+   "D5": {
+    "pay": -16.0,
+    "feeling": -2,
+    "quote": "Five days with nearly two hours of traffic each day is a real hit to my life.",
+    "what_changes": "Three more office days weekly, about 5.5 extra commute hours"
+   },
+   "D5S": {
+    "pay": -8.0,
+    "feeling": -1.0,
+    "quote": "The shuttle helps a lot, but five days in the office still eats my week.",
+    "what_changes": "Five office days, but shuttle makes an hour of travel count as work"
+   },
+   "D5E": {
+    "pay": 0.0,
+    "feeling": 0.0,
+    "quote": "I'd be fine personally, but I'd be the one HR person defending an exemption others resent.",
+    "what_changes": "I am hard to replace, so I likely keep today's hybrid"
+   },
+   "D5H": {
+    "pay": -9.0,
+    "feeling": -1.0,
+    "quote": "The 11-to-4 window takes out the worst of the traffic, but five days is still heavy.",
+    "what_changes": "Five office days, but off-peak travel and finishing work at home"
+   }
+  },
+  "25": {
+   "D3": {
+    "pay": -4.0,
+    "feeling": -1.0,
+    "quote": "One more day of commuting and no choice of days is annoying, but I can live with it.",
+    "what_changes": "One extra office day weekly, and the days are fixed"
+   },
+   "D3S": {
+    "pay": -1.0,
+    "feeling": 0.0,
+    "quote": "If the shuttle time counts as work, the extra day barely hurts.",
+    "what_changes": "Extra office day, but shuttle ride counts as work time"
+   },
+   "D3E": {
+    "pay": 0.0,
+    "feeling": 0.0,
+    "quote": "My role is hard to replace, so I would probably keep what I have, though others may resent it.",
+    "what_changes": "I likely keep today's hybrid as a hard-to-replace role"
+   },
+   "D3H": {
+    "pay": -2.0,
+    "feeling": 0.0,
+    "quote": "Travelling outside rush hour makes three days quite tolerable.",
+    "what_changes": "Extra office day, but shorter hours and off-peak travel"
+   },
+   "D5": {
+    "pay": -12.0,
+    "feeling": -2,
+    "quote": "Five days in, with school pickups and an hour lost daily, is a real hit on family time.",
+    "what_changes": "Office every day; lose home flexibility for my child"
+   },
+   "D5S": {
+    "pay": -7.0,
+    "feeling": -1.0,
+    "quote": "The shuttle helps, but five days still wipes out my flexibility at home.",
+    "what_changes": "Office daily, but shuttle ride counts as work time"
+   },
+   "D5E": {
+    "pay": 0.0,
+    "feeling": 0.0,
+    "quote": "I would probably be exempted, but it feels unfair to the rest of the team.",
+    "what_changes": "I likely keep today's hybrid as a hard-to-replace role"
+   },
+   "D5H": {
+    "pay": -6.0,
+    "feeling": -1.0,
+    "quote": "Five days is a lot, but the 11 to 4 window keeps mornings and evenings workable.",
+    "what_changes": "Office daily, but 11-4 hours and off-peak travel"
+   }
+  },
+  "15": {
+   "D3": {
+    "pay": -7.0,
+    "feeling": -1.0,
+    "quote": "One extra day is about three hours on the road, and now I can't even pick which day.",
+    "what_changes": "One more office day weekly, fixed days, 84 min each way"
+   },
+   "D3S": {
+    "pay": -2.0,
+    "feeling": 0.0,
+    "quote": "If the shuttle hour counts as work, I can live with three days.",
+    "what_changes": "Extra office day, but shuttle ride counts as work time"
+   },
+   "D3E": {
+    "pay": -7.0,
+    "feeling": -1.0,
+    "quote": "The exemptions are for others, and I get the extra commute anyway.",
+    "what_changes": "Extra office day applies to me; exemptions are for others"
+   },
+   "D3H": {
+    "pay": -3.0,
+    "feeling": 0.0,
+    "quote": "Avoiding rush hour makes three days much less painful.",
+    "what_changes": "Extra office day, but travel off-peak with 11-4 hours"
+   },
+   "D5": {
+    "pay": -18.0,
+    "feeling": -2,
+    "quote": "Five days at 84 minutes each way kills my evenings, and recruiters call every week.",
+    "what_changes": "Office every day, about 14 hours weekly commuting"
+   },
+   "D5S": {
+    "pay": -8.0,
+    "feeling": -1.0,
+    "quote": "The shuttle helps a lot, but five days is still exhausting.",
+    "what_changes": "Office daily, but shuttle with one paid hour each way"
+   },
+   "D5E": {
+    "pay": -18.0,
+    "feeling": -2,
+    "quote": "I'm replaceable on paper, so I get the full five-day grind.",
+    "what_changes": "Office daily for me; exemptions don't cover me"
+   },
+   "D5H": {
+    "pay": -9.0,
+    "feeling": -1.0,
+    "quote": "Skipping peak traffic helps, but I'm still out of the house every day.",
+    "what_changes": "Office daily, but off-peak travel with 11-4 core hours"
+   }
+  },
+  "43": {
+   "D3": {
+    "pay": -6.0,
+    "feeling": -1.0,
+    "quote": "One extra day isn't a disaster, but losing my choice of days and another 2.5 hours on the road stings.",
+    "what_changes": "One more office day weekly, fixed days, about 2.5 extra commute hours."
+   },
+   "D3S": {
+    "pay": -2.0,
+    "feeling": 0.0,
+    "quote": "With the shuttle and an hour counted as work, three days is honestly manageable.",
+    "what_changes": "One more office day; shuttle ride counts as an hour of work."
+   },
+   "D3E": {
+    "pay": -7.0,
+    "feeling": -1.0,
+    "quote": "Others get to keep flexibility and I don't, which feels unfair on top of the extra commute.",
+    "what_changes": "Three fixed days; I'm replaceable and have no caring needs, so no exemption."
+   },
+   "D3H": {
+    "pay": -3.0,
+    "feeling": 0.0,
+    "quote": "Travelling off-peak makes the commute far less painful, so three days is tolerable.",
+    "what_changes": "Three fixed days, but 11-4 hours avoid rush-hour traffic."
+   },
+   "D5": {
+    "pay": -16.0,
+    "feeling": -2,
+    "quote": "Three more days of 77-minute commutes eats my evenings and energy; it's basically a big pay cut.",
+    "what_changes": "Office every day; about 12.8 commute hours weekly, up from about 5."
+   },
+   "D5S": {
+    "pay": -8.0,
+    "feeling": -1.0,
+    "quote": "The shuttle helps a lot, but five days in the office is still a big loss of my own time.",
+    "what_changes": "Five office days; shuttle ride counts one hour as work each way."
+   },
+   "D5E": {
+    "pay": -17.0,
+    "feeling": -2,
+    "quote": "I'd be commuting daily while exempt colleagues don't, and that would really rankle.",
+    "what_changes": "Five office days for me; exemptions only for others, not me."
+   },
+   "D5H": {
+    "pay": -9.0,
+    "feeling": -1.0,
+    "quote": "Off-peak travel softens it, but daily commuting and evening catch-up work still wear me down.",
+    "what_changes": "Five office days, 11-4 hours, travel off-peak, finish work at home."
+   }
+  },
+  "40": {
+   "D3": {
+    "pay": -7.0,
+    "feeling": -1.0,
+    "quote": "One more day in that traffic is annoying, and I lose choosing my own days, but I can live with it.",
+    "what_changes": "One extra office day weekly, fixed days, about 2.5 more commute hours"
+   },
+   "D3S": {
+    "pay": -2.0,
+    "feeling": 0.0,
+    "quote": "If I can work or rest on the shuttle and it counts as paid time, three days is fine.",
+    "what_changes": "Extra office day, but shuttle ride counts as work time"
+   },
+   "D3E": {
+    "pay": -6.0,
+    "feeling": -1.0,
+    "quote": "The exemptions don't cover me, so it's the same extra day of traffic for me.",
+    "what_changes": "Extra office day for most; exemption unlikely to cover me"
+   },
+   "D3H": {
+    "pay": -3.0,
+    "feeling": -1.0,
+    "quote": "Travelling off-peak makes the third day much less painful, though the days are still fixed.",
+    "what_changes": "Extra office day, but 11-4 hours avoid the rush"
+   },
+   "D5": {
+    "pay": -18.0,
+    "feeling": -2,
+    "quote": "Five days at 77 minutes each way is my whole life gone, and other firms still offer hybrid.",
+    "what_changes": "Office every day; about 7.5 more commute hours weekly"
+   },
+   "D5S": {
+    "pay": -8.0,
+    "feeling": -1.0,
+    "quote": "Shuttles with paid time help a lot, but five days is still heavy.",
+    "what_changes": "Office daily, but shuttle hour counts as working time"
+   },
+   "D5E": {
+    "pay": -17.0,
+    "feeling": -2,
+    "quote": "Exemptions are for others, so I'm stuck with the full five days of commuting.",
+    "what_changes": "Office daily for me; exemptions are for others"
+   },
+   "D5H": {
+    "pay": -10.0,
+    "feeling": -1.0,
+    "quote": "Skipping the rush hours makes it bearable, but five days in office is still a big loss.",
+    "what_changes": "Office daily, but 11-4 hours avoid the rush"
+   }
+  },
+  "37": {
+   "D3": {
+    "pay": -8.0,
+    "feeling": -1.0,
+    "quote": "One extra day is another 3+ hours on the road, and now I can't even pick my days.",
+    "what_changes": "One more office day weekly, fixed days, 200 more commute minutes"
+   },
+   "D3S": {
+    "pay": -3.0,
+    "feeling": 0.0,
+    "quote": "The shuttle makes it tolerable, I can work or rest on the ride, though fixed days still annoy me.",
+    "what_changes": "Extra office day, but shuttle ride mostly counts as work time"
+   },
+   "D3E": {
+    "pay": -9.0,
+    "feeling": -1.0,
+    "quote": "Exemptions go to others, I'm replaceable, so I just get the extra commute and less say.",
+    "what_changes": "Rule applies, I'm replaceable and have no caring needs, so I lose"
+   },
+   "D3H": {
+    "pay": -4.0,
+    "feeling": 0.0,
+    "quote": "Avoiding rush hour helps a lot, but I'd still be losing a day at home.",
+    "what_changes": "Extra office day, but travel off-peak with shorter, easier commute"
+   },
+   "D5": {
+    "pay": -18.0,
+    "feeling": -2,
+    "quote": "Nearly seven hours a week more on the road, my life shrinks to work and traffic.",
+    "what_changes": "Office every day, three more days of 200 minutes commuting"
+   },
+   "D5S": {
+    "pay": -8.0,
+    "feeling": -1.0,
+    "quote": "The shuttle helps, but five days is still exhausting and I lose my home days.",
+    "what_changes": "Office daily, but shuttle makes an hour of each ride work time"
+   },
+   "D5E": {
+    "pay": -19.0,
+    "feeling": -2,
+    "quote": "Others keep flexibility while I do the full commute daily, that stings.",
+    "what_changes": "Five days required, exemptions skip me since I'm replaceable"
+   },
+   "D5H": {
+    "pay": -10.0,
+    "feeling": -1.0,
+    "quote": "Off-peak helps the commute, but I still lose all my home days and spend long hours traveling.",
+    "what_changes": "Office daily but 11-4 hours let me avoid the rush"
+   }
+  },
+  "20": {
+   "D3": {
+    "pay": -6.0,
+    "feeling": -1.0,
+    "quote": "One more day of nearly three hours on the road is time I lose with my kids, and I can't pick my days anymore.",
+    "what_changes": "One extra office day weekly, fixed days, about 2.6 more commute hours"
+   },
+   "D3S": {
+    "pay": -2.0,
+    "feeling": 0.0,
+    "quote": "If the shuttle hour counts as work I can answer mail on the ride, so it's tolerable.",
+    "what_changes": "Three fixed office days, but shuttle ride counts as work time"
+   },
+   "D3E": {
+    "pay": -1.0,
+    "feeling": 0.0,
+    "quote": "I'd probably keep my setup, though I'd feel awkward when my team has to come in.",
+    "what_changes": "Three days required, but I'm likely exempt as hard-to-replace"
+   },
+   "D3H": {
+    "pay": -3.0,
+    "feeling": -1.0,
+    "quote": "Avoiding the rush helps a lot, but I still lose an extra day and evening work creeps in.",
+    "what_changes": "Three fixed days, 11-4 core hours, travel off-peak, finish at home"
+   },
+   "D5": {
+    "pay": -15.0,
+    "feeling": -2,
+    "quote": "Five days at 79 minutes each way wrecks my evenings with the kids; this is a huge hit.",
+    "what_changes": "Office every day; about 13 commute hours weekly, little time with kids"
+   },
+   "D5S": {
+    "pay": -8.0,
+    "feeling": -1.0,
+    "quote": "The shuttle helps, but I'm still gone from home all week and the kids barely see me.",
+    "what_changes": "Five office days, shuttle hour counts as work time"
+   },
+   "D5E": {
+    "pay": -2.0,
+    "feeling": 0.0,
+    "quote": "I'd probably keep hybrid, but managing a team forced in daily while I'm exempt is awkward.",
+    "what_changes": "Five days required, but I'd likely keep hybrid as hard-to-replace"
+   },
+   "D5H": {
+    "pay": -9.0,
+    "feeling": -1.0,
+    "quote": "Off-peak travel is better, but five days plus late work at home still eats my family time.",
+    "what_changes": "Five office days, 11-4 hours, off-peak travel, finish work at home"
+   }
+  },
+  "39": {
+   "D3": {
+    "pay": -3.0,
+    "feeling": -1.0,
+    "quote": "One more day in is annoying but my commute is only 30 minutes, so I can live with it.",
+    "what_changes": "One extra office day weekly, fixed days, 1 hour extra commuting"
+   },
+   "D3S": {
+    "pay": -1.0,
+    "feeling": 0.0,
+    "quote": "Fine, the shuttle makes the extra day pretty painless.",
+    "what_changes": "One extra office day; free shuttle, an hour of ride counts as work"
+   },
+   "D3E": {
+    "pay": -3.0,
+    "feeling": -1.0,
+    "quote": "Others get to skip it and I don't, but it's only one more day.",
+    "what_changes": "One extra office day for me; exemptions don't apply to me"
+   },
+   "D3H": {
+    "pay": -1.5,
+    "feeling": 0.0,
+    "quote": "Coming in at 11 dodges traffic, so three days is no big deal.",
+    "what_changes": "One extra office day, shorter core hours, avoid rush traffic"
+   },
+   "D5": {
+    "pay": -9.0,
+    "feeling": -2,
+    "quote": "Five days in is a real step back, and other places still offer hybrid.",
+    "what_changes": "Office every day, three extra days, 3 hours more commuting weekly"
+   },
+   "D5S": {
+    "pay": -5.0,
+    "feeling": -1.0,
+    "quote": "Shuttle helps, but I still lose my home days and my flexibility.",
+    "what_changes": "Office daily; free shuttle, an hour of ride counts as work"
+   },
+   "D5E": {
+    "pay": -10.0,
+    "feeling": -2,
+    "quote": "Everyone else with an exemption gets hybrid and I'm stuck in daily.",
+    "what_changes": "Office daily for me; exemptions don't cover my role"
+   },
+   "D5H": {
+    "pay": -5.0,
+    "feeling": -1.0,
+    "quote": "Short office hours make five days tolerable, but I'd still rather have hybrid.",
+    "what_changes": "Office daily but 11-4 hours, travel outside rush, work from home"
+   }
+  },
+  "13": {
+   "D3": {
+    "pay": -7.0,
+    "feeling": -1.0,
+    "quote": "One more day isn't terrible, but losing my choice of days and the extra three hours on the road hurts.",
+    "what_changes": "One more office day weekly, fixed days, about 3.3 extra commute hours"
+   },
+   "D3S": {
+    "pay": -3.0,
+    "feeling": 0.0,
+    "quote": "If the shuttle works and an hour counts as work, three days is manageable.",
+    "what_changes": "Third office day, but free shuttle with one ride hour counted as work"
+   },
+   "D3E": {
+    "pay": -7.0,
+    "feeling": -1.0,
+    "quote": "The exemptions don't cover me, so it's the same extra day and the same commute.",
+    "what_changes": "Third office day applies to me; I'm replaceable, so no exemption"
+   },
+   "D3H": {
+    "pay": -4.0,
+    "feeling": 0.0,
+    "quote": "Travelling off-peak makes three days bearable, though I still lose a lot of time.",
+    "what_changes": "Third office day, but 11-4 hours avoid rush-hour traffic"
+   },
+   "D5": {
+    "pay": -17.0,
+    "feeling": -2,
+    "quote": "Five days at 99 minutes each way is basically a second job, and recruiters are already calling.",
+    "what_changes": "Office every day; about 16.5 hours weekly commuting, little flexibility"
+   },
+   "D5S": {
+    "pay": -8.0,
+    "feeling": -1.0,
+    "quote": "The shuttle helps a lot, but five days in the office is still draining.",
+    "what_changes": "Five office days, but free shuttle and one ride hour counted"
+   },
+   "D5E": {
+    "pay": -17.0,
+    "feeling": -2,
+    "quote": "Exemptions are for others, so I take the full hit of five days commuting.",
+    "what_changes": "Five office days for me; exemptions don't cover a replaceable person"
+   },
+   "D5H": {
+    "pay": -10.0,
+    "feeling": -1.0,
+    "quote": "Avoiding rush hour saves my sanity, but five days still eats my week.",
+    "what_changes": "Five office days, but 11-4 hours avoid peak traffic"
+   }
+  },
+  "27": {
+   "D3": {
+    "pay": -3.0,
+    "feeling": -1.0,
+    "quote": "My commute is short, so one more day is fine, but I'd rather pick my own days.",
+    "what_changes": "One extra office day weekly, and days fixed by the company."
+   },
+   "D3S": {
+    "pay": -2.5,
+    "feeling": -1.0,
+    "quote": "The shuttle doesn't do much for me with a 22-minute commute, so it's basically the same as plain three days.",
+    "what_changes": "One extra office day; shuttle I don't really need."
+   },
+   "D3E": {
+    "pay": -0.5,
+    "feeling": 0.0,
+    "quote": "If my role counts as hard to replace, nothing changes for me, though I'd wonder how they decide.",
+    "what_changes": "Hard-to-replace roles keep hybrid; I'm likely exempt."
+   },
+   "D3H": {
+    "pay": -1.5,
+    "feeling": 0.0,
+    "quote": "The short hours make three days easy enough, and I'd skip the worst traffic anyway.",
+    "what_changes": "Three fixed days, but short 11-4 office hours."
+   },
+   "D5": {
+    "pay": -9.0,
+    "feeling": -2,
+    "quote": "Five days is a real step back, and with recruiters calling every week I'd definitely be looking at other offers.",
+    "what_changes": "Three more office days weekly; lose most home working time."
+   },
+   "D5S": {
+    "pay": -8.0,
+    "feeling": -2,
+    "quote": "The shuttle is nice for others, but I still lose all my home days.",
+    "what_changes": "Five office days; shuttle credit barely helps my short commute."
+   },
+   "D5E": {
+    "pay": -1.0,
+    "feeling": 0.0,
+    "quote": "I'm probably fine if I'm covered, but I'd feel odd watching colleagues lose flexibility.",
+    "what_changes": "Five days for most; my role likely keeps hybrid."
+   },
+   "D5H": {
+    "pay": -5.0,
+    "feeling": -1.0,
+    "quote": "Five days still eats my week, but 11 to 4 makes it much more bearable.",
+    "what_changes": "Five office days, but only 11-4 and finish at home."
+   }
+  },
+  "16": {
+   "D3": {
+    "pay": -2.0,
+    "feeling": -0.5,
+    "quote": "One extra day with a short commute is fine, I just lose some choice over which days.",
+    "what_changes": "One more office day weekly, fixed days; short 11-minute commute"
+   },
+   "D3S": {
+    "pay": -2.0,
+    "feeling": -0.5,
+    "quote": "The shuttle doesn't help me much, so it's still just one more fixed day.",
+    "what_changes": "One more office day; shuttle irrelevant since I live close"
+   },
+   "D3E": {
+    "pay": -1.5,
+    "feeling": -0.5,
+    "quote": "I'm not sure I'd count as hard to replace, so this probably still applies to me.",
+    "what_changes": "One more office day, but exemption likely covers hard-to-replace staff, maybe not me"
+   },
+   "D3H": {
+    "pay": -1.0,
+    "feeling": 0.0,
+    "quote": "Short core hours make the extra day easy, and my commute is short anyway.",
+    "what_changes": "One more fixed office day, with shorter 11-4 core hours"
+   },
+   "D5": {
+    "pay": -7.0,
+    "feeling": -1.5,
+    "quote": "Five days is a real step back when other centres still offer hybrid and recruiters keep calling.",
+    "what_changes": "Three more office days weekly, losing home focus time and flexibility"
+   },
+   "D5S": {
+    "pay": -6.5,
+    "feeling": -1.5,
+    "quote": "The shuttle is nice for others, but I live close so I just lose my home days.",
+    "what_changes": "Five office days; shuttle and ride-time credit barely help me"
+   },
+   "D5E": {
+    "pay": -6.0,
+    "feeling": -1.0,
+    "quote": "The exemption is for others; I'd likely be stuck coming in every day.",
+    "what_changes": "Five office days unless exempt; I'm probably not exempt"
+   },
+   "D5H": {
+    "pay": -3.5,
+    "feeling": -1.0,
+    "quote": "The 11-4 window softens it, but I still lose my home days.",
+    "what_changes": "Five office days but only 11-4, rest of work from home"
+   }
+  },
+  "46": {
+   "D3": {
+    "pay": -7.0,
+    "feeling": -1.0,
+    "quote": "One more day of three hours on the road adds up, and I can't pick my days now.",
+    "what_changes": "One more office day weekly, fixed days, 3 hours extra commuting"
+   },
+   "D3S": {
+    "pay": -3.0,
+    "feeling": 0.0,
+    "quote": "The shuttle helps a lot, and I can work or rest on the ride, so I can live with it.",
+    "what_changes": "Same as D3, but shuttle is free and one ride hour counts"
+   },
+   "D3E": {
+    "pay": -8.0,
+    "feeling": -1.0,
+    "quote": "Others keep flexibility while I take the full commute, which feels a bit unfair.",
+    "what_changes": "Not hard-to-replace and no caring need, so I get D3"
+   },
+   "D3H": {
+    "pay": -3.0,
+    "feeling": 0.0,
+    "quote": "Travelling off-peak makes it far less painful, even with a fixed schedule.",
+    "what_changes": "Three fixed days, but travel off-peak with 11-4 core hours"
+   },
+   "D5": {
+    "pay": -16.0,
+    "feeling": -2,
+    "quote": "Fifteen hours a week on the road is brutal, and I live alone with no time left.",
+    "what_changes": "Three extra office days weekly, about 9 more commute hours"
+   },
+   "D5S": {
+    "pay": -9.0,
+    "feeling": -1.0,
+    "quote": "The shuttle softens it, but five days still eats my evenings and energy.",
+    "what_changes": "Five days in office, shuttle free, one ride hour counted"
+   },
+   "D5E": {
+    "pay": -17.0,
+    "feeling": -2,
+    "quote": "I'm replaceable and healthy on paper, so I get the full hit while others are spared.",
+    "what_changes": "Not exempt, so I do full five days in office"
+   },
+   "D5H": {
+    "pay": -8.0,
+    "feeling": -1.0,
+    "quote": "Avoiding rush hour helps, but five days out of the house is still heavy.",
+    "what_changes": "Five office days, but off-peak travel with 11-4 core hours"
+   }
+  },
+  "24": {
+   "D3": {
+    "pay": -6.0,
+    "feeling": -1.0,
+    "quote": "One more day in that traffic is annoying, and fixed days remove my flexibility, but I can live with it.",
+    "what_changes": "One extra office day weekly, fixed days, 154 extra commute minutes"
+   },
+   "D3S": {
+    "pay": -1.0,
+    "feeling": 0.0,
+    "quote": "If the shuttle ride counts as work, I can answer emails on the way and it's basically fine.",
+    "what_changes": "Three fixed office days, but shuttle ride counts as work time"
+   },
+   "D3E": {
+    "pay": 0.0,
+    "feeling": 0.0,
+    "quote": "I'd be fine personally, though colleagues might resent the exceptions and I'd feel awkward.",
+    "what_changes": "My role is hard to replace, so I'd likely keep today's setup"
+   },
+   "D3H": {
+    "pay": -2.0,
+    "feeling": 0.0,
+    "quote": "Avoiding rush hour makes three days quite manageable, I'd barely complain.",
+    "what_changes": "Three fixed office days, but travel off-peak with 11-4 core hours"
+   },
+   "D5": {
+    "pay": -17.0,
+    "feeling": -2,
+    "quote": "Five days of that commute would eat my life, and I'd start seriously looking at other offers.",
+    "what_changes": "Office every day, about 13 hours weekly commuting, no home days"
+   },
+   "D5S": {
+    "pay": -8.0,
+    "feeling": -1.0,
+    "quote": "The shuttle helps a lot, but five days in the office still takes away my flexibility.",
+    "what_changes": "Office five days, but free shuttle and an hour counted as work"
+   },
+   "D5E": {
+    "pay": -1.0,
+    "feeling": 0.0,
+    "quote": "I'm fine personally, but a mandate this harsh would hurt morale on my team and make my job harder.",
+    "what_changes": "My role is hard to replace, so I'd likely keep today's setup"
+   },
+   "D5H": {
+    "pay": -9.0,
+    "feeling": -1.0,
+    "quote": "Skipping the rush makes it bearable, but five days is still a lot of lost home time.",
+    "what_changes": "Office five days, but off-peak travel and 11-4 core hours"
+   }
+  },
+  "0": {
+   "D3": {
+    "pay": -7.0,
+    "feeling": -1.0,
+    "quote": "One more day in that traffic is three more lost hours a week, and I don't even get to pick the day.",
+    "what_changes": "One extra office day weekly, fixed days, about 3 extra hours commuting"
+   },
+   "D3S": {
+    "pay": -3.0,
+    "feeling": -1.0,
+    "quote": "The shuttle takes the sting out; I can work or rest on the ride, so it's tolerable.",
+    "what_changes": "Extra office day, but shuttle ride counts as an hour of work"
+   },
+   "D3E": {
+    "pay": 0.0,
+    "feeling": 0.0,
+    "quote": "I'd be fine personally, though the team mood would sour around me.",
+    "what_changes": "I'm hard to replace, so I'd likely keep today's setup"
+   },
+   "D3H": {
+    "pay": -3.0,
+    "feeling": 0.0,
+    "quote": "Skipping the rush makes the commute shorter and calmer, so three days is livable.",
+    "what_changes": "Extra office day, but travel off-peak with 11-4 core hours"
+   },
+   "D5": {
+    "pay": -20.0,
+    "feeling": -2,
+    "quote": "Five days at 88 minutes each way eats my life; I'd want a big raise or a better offer.",
+    "what_changes": "Office every day, about 14.5 hours weekly commuting, no home days"
+   },
+   "D5S": {
+    "pay": -10.0,
+    "feeling": -1.0,
+    "quote": "The shuttle helps a lot, but five days is still a big loss of flexibility and evenings.",
+    "what_changes": "Daily office, shuttle ride counts one hour as work"
+   },
+   "D5E": {
+    "pay": -1.0,
+    "feeling": 0.0,
+    "quote": "I'd keep my arrangement, but I'd feel awkward and wonder how long that exemption lasts.",
+    "what_changes": "I'm hard to replace, so I'd likely keep today's setup"
+   },
+   "D5H": {
+    "pay": -10.0,
+    "feeling": -1.0,
+    "quote": "Off-peak travel makes it less brutal, but I still lose all my home days.",
+    "what_changes": "Daily office, but off-peak travel and 11-4 core hours"
+   }
+  },
+  "6": {
+   "D3": {
+    "pay": -2.0,
+    "feeling": -0.5,
+    "quote": "One extra day is manageable with my short commute, but losing the choice of days is a bit irritating.",
+    "what_changes": "One more office day weekly, fixed days; short 13-minute commute"
+   },
+   "D3S": {
+    "pay": -2.0,
+    "feeling": -0.5,
+    "quote": "The shuttle doesn't help me, so it's the same as the plain three-day rule.",
+    "what_changes": "One more office day; shuttle irrelevant since I live close"
+   },
+   "D3E": {
+    "pay": 0.0,
+    "feeling": 0.0,
+    "quote": "I'd probably be exempt, though it'd feel a bit awkward with colleagues who aren't.",
+    "what_changes": "I likely qualify as hard-to-replace, keep today's arrangement"
+   },
+   "D3H": {
+    "pay": -1.0,
+    "feeling": -0.3,
+    "quote": "The 11-to-4 hours make it a bit easier, but I never had a rush-hour problem.",
+    "what_changes": "One more office day, shorter core hours; commute already easy"
+   },
+   "D5": {
+    "pay": -7.0,
+    "feeling": -1.5,
+    "quote": "Five days in is a real loss of flexibility, even with a short commute, and I'd be advising upset people.",
+    "what_changes": "Three more office days weekly; lose home flexibility"
+   },
+   "D5S": {
+    "pay": -7.0,
+    "feeling": -1.5,
+    "quote": "Nice for others, but I'm still in the office five days a week.",
+    "what_changes": "Five office days; shuttle barely useful with my short commute"
+   },
+   "D5E": {
+    "pay": 0.0,
+    "feeling": -0.2,
+    "quote": "I'd be fine personally, but handling the fallout as HR would be uncomfortable.",
+    "what_changes": "Likely exempt as hard-to-replace; keep today's arrangement"
+   },
+   "D5H": {
+    "pay": -4.0,
+    "feeling": -1.0,
+    "quote": "Shorter office hours soften it, but five days is still much less flexible than now.",
+    "what_changes": "Five office days but only 11 to 4; work from home after"
+   }
+  },
+  "12": {
+   "D3": {
+    "pay": -8.0,
+    "feeling": -1.0,
+    "quote": "One more day is about 3+ hours lost on the road, and I can't pick my days anymore.",
+    "what_changes": "One extra office day weekly, fixed days, 200 more commute minutes"
+   },
+   "D3S": {
+    "pay": -4.0,
+    "feeling": -1.0,
+    "quote": "The shuttle helps a lot, but fixed days and the extra day still cost me.",
+    "what_changes": "One extra office day; shuttle makes an hour of the ride paid"
+   },
+   "D3E": {
+    "pay": -1.0,
+    "feeling": 0.0,
+    "quote": "If I can keep my setup it's fine, though I'd resent the uncertainty over who qualifies.",
+    "what_changes": "Likely I'd be exempt as a top performer; little changes"
+   },
+   "D3H": {
+    "pay": -4.0,
+    "feeling": -1.0,
+    "quote": "Travelling outside rush hour makes it bearable, but I still lose a day at home.",
+    "what_changes": "One extra office day, but off-peak travel, 11-4 hours"
+   },
+   "D5": {
+    "pay": -22.0,
+    "feeling": -2,
+    "quote": "Nearly seven hours a day on the road is brutal; it would eat my life.",
+    "what_changes": "Office daily; roughly 3.5 extra hours of commuting per day at home"
+   },
+   "D5S": {
+    "pay": -13.0,
+    "feeling": -2,
+    "quote": "The shuttle softens it, but five days is still most of my waking life gone.",
+    "what_changes": "Office daily; shuttle with one paid ride hour each way"
+   },
+   "D5E": {
+    "pay": -2.0,
+    "feeling": 0.0,
+    "quote": "I'd probably keep my arrangement, but I'd worry about how fair it feels to others.",
+    "what_changes": "Likely exempt as a strong performer; today's setup mostly stays"
+   },
+   "D5H": {
+    "pay": -12.0,
+    "feeling": -2,
+    "quote": "Avoiding rush hour helps, but being in every day still wrecks my routine.",
+    "what_changes": "Office daily, 11-4, off-peak travel; shorter, easier commute"
+   }
+  },
+  "38": {
+   "D3": {
+    "pay": -3.0,
+    "feeling": -1.0,
+    "quote": "One extra day is manageable with a 32-minute commute, but losing my choice of days is irritating.",
+    "what_changes": "One more office day weekly, and days fixed by the team"
+   },
+   "D3S": {
+    "pay": -1.0,
+    "feeling": 0.0,
+    "quote": "The shuttle softens it, though I'd still prefer picking my own days.",
+    "what_changes": "One more office day; free shuttle, an hour of the ride counts as work"
+   },
+   "D3E": {
+    "pay": -3.0,
+    "feeling": -1.0,
+    "quote": "I'm a manager and replaceable, so I'd probably be in the office anyway, and the exemptions would feel unfair.",
+    "what_changes": "One more office day for most; I'm not clearly exempt"
+   },
+   "D3H": {
+    "pay": -1.5,
+    "feeling": 0.0,
+    "quote": "Core hours of 11 to 4 make three days quite tolerable.",
+    "what_changes": "One more office day, shorter core hours, travel outside rush"
+   },
+   "D5": {
+    "pay": -9.0,
+    "feeling": -2,
+    "quote": "Five days means roughly three more hours on the road each week, and I can get other offers easily.",
+    "what_changes": "Three more office days weekly, about 3 more hours commuting"
+   },
+   "D5S": {
+    "pay": -5.0,
+    "feeling": -1.0,
+    "quote": "The shuttle helps, but five days still eats my week.",
+    "what_changes": "Five office days; shuttle and an hour of the ride counts"
+   },
+   "D5E": {
+    "pay": -9.0,
+    "feeling": -2,
+    "quote": "The exemptions won't cover me, so I get the full hit and watch others skip it.",
+    "what_changes": "Five office days for most; I likely don't qualify for exemption"
+   },
+   "D5H": {
+    "pay": -5.0,
+    "feeling": -1.0,
+    "quote": "Avoiding the rush helps, but being in the office every day still wears me down.",
+    "what_changes": "Five office days, but 11 to 4 core hours avoid rush"
+   }
+  },
+  "1": {
+   "D3": {
+    "pay": -7.0,
+    "feeling": -1.0,
+    "quote": "One more day in that traffic every week adds up, and I lose the choice of which days.",
+    "what_changes": "One extra office day weekly, fixed days, about 3 more commute hours"
+   },
+   "D3S": {
+    "pay": -2.0,
+    "feeling": 0.0,
+    "quote": "If I can work on the shuttle and it's free, three days is annoying but fine.",
+    "what_changes": "One extra office day, but shuttle ride counts as work time"
+   },
+   "D3E": {
+    "pay": 0.0,
+    "feeling": 0.0,
+    "quote": "I'm covered, so nothing changes for me, though it feels unfair to my teammates.",
+    "what_changes": "Hard-to-replace roles keep today's arrangement, so I stay as is"
+   },
+   "D3H": {
+    "pay": -3.0,
+    "feeling": 0.0,
+    "quote": "Avoiding peak traffic makes three days bearable, though the fixed days are still a nuisance.",
+    "what_changes": "Three fixed office days, 11-4, travel outside rush hour"
+   },
+   "D5": {
+    "pay": -18.0,
+    "feeling": -2,
+    "quote": "Over fifteen hours a week on the road is crazy when other centres offer hybrid.",
+    "what_changes": "Three extra office days weekly, about 9 more commute hours"
+   },
+   "D5S": {
+    "pay": -9.0,
+    "feeling": -1.0,
+    "quote": "The shuttle helps, but five days still eats my evenings and energy.",
+    "what_changes": "Five office days, shuttle free, one ride hour counts as work"
+   },
+   "D5E": {
+    "pay": 0.0,
+    "feeling": 0.0,
+    "quote": "I keep my hybrid, so fine for me, but the team will be upset.",
+    "what_changes": "Hard-to-replace roles keep today's arrangement, so I stay as is"
+   },
+   "D5H": {
+    "pay": -9.0,
+    "feeling": -1.0,
+    "quote": "Off-peak travel makes it less brutal, but I'm still in the office every day.",
+    "what_changes": "Five office days, 11-4, travel off-peak, finish work at home"
+   }
+  },
+  "18": {
+   "D3": {
+    "pay": -4.0,
+    "feeling": -1.0,
+    "quote": "One more day isn't terrible with a short commute, but fixed days make toddler logistics harder.",
+    "what_changes": "One extra office day weekly, fixed days, 44 extra commute minutes."
+   },
+   "D3S": {
+    "pay": -3.0,
+    "feeling": -1.0,
+    "quote": "My commute is short, so the shuttle barely helps me, but it's a nice gesture.",
+    "what_changes": "One extra office day; shuttle is not very useful on my short commute."
+   },
+   "D3E": {
+    "pay": -1.0,
+    "feeling": 0.0,
+    "quote": "If I can keep my arrangement because of my toddler, I'm basically fine, though asking is awkward.",
+    "what_changes": "Caring needs allow keeping my current hybrid; I likely qualify with a toddler."
+   },
+   "D3H": {
+    "pay": -2.0,
+    "feeling": 0.0,
+    "quote": "Core hours of 11 to 4 make daycare drop-off easier, so three days is manageable.",
+    "what_changes": "Extra office day, but short core hours ease mornings and evenings."
+   },
+   "D5": {
+    "pay": -12.0,
+    "feeling": -2,
+    "quote": "Five days means I barely see my toddler awake, and I can't easily go elsewhere.",
+    "what_changes": "Office every day; three extra days, over two hours more commuting weekly."
+   },
+   "D5S": {
+    "pay": -10.0,
+    "feeling": -2,
+    "quote": "The shuttle doesn't fix my real problem, which is being away from my toddler all week.",
+    "what_changes": "Five office days; shuttle adds little for my short commute."
+   },
+   "D5E": {
+    "pay": -2.0,
+    "feeling": 0.0,
+    "quote": "I'd apply for the caring exemption and carry on as now, hoping nobody judges it.",
+    "what_changes": "Caring exemption lets me keep hybrid; small stigma risk."
+   },
+   "D5H": {
+    "pay": -7.0,
+    "feeling": -1.0,
+    "quote": "Five days is still heavy, but 11 to 4 at least leaves me mornings and evenings with my child.",
+    "what_changes": "Five office days, but 11-4 hours soften mornings and evenings."
+   }
+  },
+  "17": {
+   "D3": {
+    "pay": -7.0,
+    "feeling": -1.0,
+    "quote": "One more day in that traffic and losing my choice of days is annoying, but I can live with it.",
+    "what_changes": "One extra office day weekly, fixed days, about 2.7 more commute hours"
+   },
+   "D3S": {
+    "pay": -3.0,
+    "feeling": 0.0,
+    "quote": "The shuttle with paid ride time takes most of the sting out of the extra day.",
+    "what_changes": "Extra office day, but shuttle ride counts as an hour of work"
+   },
+   "D3E": {
+    "pay": -1.0,
+    "feeling": 0.0,
+    "quote": "I'd probably keep my arrangement, though I'm not sure I'd count as hard to replace.",
+    "what_changes": "I'm likely hard to replace, so I could keep today's setup"
+   },
+   "D3H": {
+    "pay": -3.0,
+    "feeling": 0.0,
+    "quote": "Travelling off-peak makes three days far more bearable, I'd barely mind.",
+    "what_changes": "Extra office day, but 11-4 hours avoid rush traffic"
+   },
+   "D5": {
+    "pay": -18.0,
+    "feeling": -2,
+    "quote": "Five days at 82 minutes each way eats my life; I'd feel it every single day.",
+    "what_changes": "Three extra office days weekly, about 8 more commute hours"
+   },
+   "D5S": {
+    "pay": -10.0,
+    "feeling": -1.0,
+    "quote": "The shuttle helps, but five days still means no flexibility and long days.",
+    "what_changes": "Five office days, shuttle ride counted as an hour of work"
+   },
+   "D5E": {
+    "pay": -3.0,
+    "feeling": -1.0,
+    "quote": "If I'm exempt it's fine for me, but the team will feel miserable and morale will drop.",
+    "what_changes": "Five days for most, but I might keep today's arrangement"
+   },
+   "D5H": {
+    "pay": -9.0,
+    "feeling": -1.0,
+    "quote": "Off-peak helps a lot, but I'm still commuting five days and losing home time.",
+    "what_changes": "Five office days, but 11-4 hours avoid rush traffic"
+   }
+  },
+  "41": {
+   "D3": {
+    "pay": -3.0,
+    "feeling": -1.0,
+    "quote": "One more day in is fine with my short commute, but I'd like to pick my own days.",
+    "what_changes": "One extra office day weekly, and the days are fixed for me."
+   },
+   "D3S": {
+    "pay": -1.0,
+    "feeling": 0.0,
+    "quote": "Shuttle is a nice bonus, though my commute is short anyway, so it barely matters.",
+    "what_changes": "Extra office day, but free shuttle and ride counts as work."
+   },
+   "D3E": {
+    "pay": -3.0,
+    "feeling": -1.0,
+    "quote": "Exemptions don't apply to me, so it's the same one extra day.",
+    "what_changes": "One extra office day; exemptions exist but I'm not covered."
+   },
+   "D3H": {
+    "pay": -1.0,
+    "feeling": 0.0,
+    "quote": "The 11 to 4 window makes the extra day easy enough.",
+    "what_changes": "Extra office day, with short 11-4 hours avoiding rush."
+   },
+   "D5": {
+    "pay": -9.0,
+    "feeling": -2,
+    "quote": "Five days in is a lot of lost time and other centres still offer hybrid.",
+    "what_changes": "Office every day; lose three home days and flexibility."
+   },
+   "D5S": {
+    "pay": -7.0,
+    "feeling": -1.0,
+    "quote": "Shuttle helps a bit, but I'm still losing all my home days.",
+    "what_changes": "Office daily, but free shuttle and ride counts as work."
+   },
+   "D5E": {
+    "pay": -9.0,
+    "feeling": -2,
+    "quote": "The exemptions are for others, so I'm stuck with five days.",
+    "what_changes": "Office daily; exemptions exist but don't cover me."
+   },
+   "D5H": {
+    "pay": -5.0,
+    "feeling": -1.0,
+    "quote": "Five days is heavy, but 11 to 4 makes it much more bearable.",
+    "what_changes": "Office daily, but only 11-4, with rest done at home."
+   }
+  },
+  "2": {
+   "D3": {
+    "pay": -6.0,
+    "feeling": -1.0,
+    "quote": "One more day in traffic and fixed days, it eats into my time with my toddler, but I can live with it.",
+    "what_changes": "One extra office day, fixed days, 2 more hours commuting weekly"
+   },
+   "D3S": {
+    "pay": -2.0,
+    "feeling": 0.0,
+    "quote": "If I can work on the shuttle, the extra day barely hurts.",
+    "what_changes": "Extra office day, but shuttle ride counts as work time"
+   },
+   "D3E": {
+    "pay": 0.0,
+    "feeling": 0.0,
+    "quote": "I'm exempt, so nothing really changes for me, though the team may grumble.",
+    "what_changes": "As a hard-to-replace role I keep today's two-day arrangement"
+   },
+   "D3H": {
+    "pay": -3.0,
+    "feeling": 0.0,
+    "quote": "Travelling off-peak makes the third day quite tolerable, and I still get my mornings with my child.",
+    "what_changes": "Extra office day, but 11-4 hours avoid rush traffic"
+   },
+   "D5": {
+    "pay": -17.0,
+    "feeling": -2,
+    "quote": "Five days with two hours on the road and a toddler at home is a real hit, and recruiters are calling anyway.",
+    "what_changes": "Office every day, about 9 more commute hours weekly"
+   },
+   "D5S": {
+    "pay": -9.0,
+    "feeling": -1.0,
+    "quote": "The shuttle helps, but I'd still lose my days to the office and miss home time.",
+    "what_changes": "Office daily, but shuttle hour counts as work time"
+   },
+   "D5E": {
+    "pay": 0.0,
+    "feeling": 0.0,
+    "quote": "I keep my setup, though it'd feel awkward watching everyone else lose theirs.",
+    "what_changes": "I keep today's hybrid as a hard-to-replace role"
+   },
+   "D5H": {
+    "pay": -8.0,
+    "feeling": -1.0,
+    "quote": "Off-peak commute makes it bearable, but five days is still a lot of lost flexibility.",
+    "what_changes": "Office daily, but 11-4 hours avoid rush traffic"
+   }
+  },
+  "44": {
+   "D3": {
+    "pay": -4.0,
+    "feeling": -1.0,
+    "quote": "One more day of commuting is annoying with two small kids, but I can live with it.",
+    "what_changes": "One extra office day weekly, and the days are fixed by the team"
+   },
+   "D3S": {
+    "pay": -1.0,
+    "feeling": 0.0,
+    "quote": "The shuttle with an hour counted as work makes the extra day pretty painless.",
+    "what_changes": "One extra office day, but shuttle ride counts as work time"
+   },
+   "D3E": {
+    "pay": -4.0,
+    "feeling": -1.0,
+    "quote": "The exemptions don't cover me, so I still lose a day at home.",
+    "what_changes": "I'm replaceable and have no care exemption, so same as D3"
+   },
+   "D3H": {
+    "pay": -2.0,
+    "feeling": 0.0,
+    "quote": "Travelling off-peak makes three days quite manageable, though the fixed days are a bit rigid.",
+    "what_changes": "One extra office day, but 11-4 hours avoid the rush"
+   },
+   "D5": {
+    "pay": -12.0,
+    "feeling": -2,
+    "quote": "Five days of traffic means I barely see my kids on weekdays, that's a real hit.",
+    "what_changes": "Five commuting days, no home days, far less time with kids"
+   },
+   "D5S": {
+    "pay": -6.0,
+    "feeling": -1.0,
+    "quote": "The shuttle helps a lot, but I still lose all my home flexibility.",
+    "what_changes": "Five office days, but shuttle time counts as work"
+   },
+   "D5E": {
+    "pay": -12.0,
+    "feeling": -2,
+    "quote": "Exemptions for others don't help me, and it feels unfair that I'm stuck with five days.",
+    "what_changes": "I'm replaceable with no care exemption, so same as D5"
+   },
+   "D5H": {
+    "pay": -7.0,
+    "feeling": -1.0,
+    "quote": "Avoiding peak traffic makes it bearable, but five days in the office still wears me down.",
+    "what_changes": "Five office days, but 11-4 hours avoid the rush"
+   }
+  },
+  "29": {
+   "D3": {
+    "pay": -3.0,
+    "feeling": -1.0,
+    "quote": "One extra day is fine with my short commute, but losing choice of days is a bit annoying.",
+    "what_changes": "One more office day weekly, fixed days; short 16-minute commute"
+   },
+   "D3S": {
+    "pay": -3.0,
+    "feeling": -1.0,
+    "quote": "The shuttle doesn't help me since I'm only 16 minutes away, so it's basically the same.",
+    "what_changes": "One more office day; shuttle irrelevant since I live close"
+   },
+   "D3E": {
+    "pay": 0.0,
+    "feeling": 0.0,
+    "quote": "Since my role is hard to replace I keep my setup, so nothing really changes.",
+    "what_changes": "I'm hard to replace, so I can likely keep today's hybrid"
+   },
+   "D3H": {
+    "pay": -2.0,
+    "feeling": -1.0,
+    "quote": "The core hours are nice, but I don't have a bad commute anyway.",
+    "what_changes": "One more office day; shorter hours 11-4, little commute gain"
+   },
+   "D5": {
+    "pay": -9.0,
+    "feeling": -1.0,
+    "quote": "Five days in is a real step back, though my commute is short so I'd cope.",
+    "what_changes": "Office every day instead of two; lose home flexibility"
+   },
+   "D5S": {
+    "pay": -9.0,
+    "feeling": -1.0,
+    "quote": "Free shuttles are nice for others, but I'm still losing all my home days.",
+    "what_changes": "Five office days; shuttle hardly useful for my short commute"
+   },
+   "D5E": {
+    "pay": 0.0,
+    "feeling": 0.0,
+    "quote": "If I keep my current setup, I'm fine, though it feels a bit unfair to others.",
+    "what_changes": "Hard-to-replace role keeps today's hybrid arrangement"
+   },
+   "D5H": {
+    "pay": -6.0,
+    "feeling": -1.0,
+    "quote": "Shorter office hours soften it, but five days is still a lot.",
+    "what_changes": "Five office days but only 11-4; finish work at home"
+   }
+  },
+  "35": {
+   "D3": {
+    "pay": -6.0,
+    "feeling": -1.0,
+    "quote": "One extra day is manageable, but losing choice of days and that extra two hours of travel does sting.",
+    "what_changes": "One more office day weekly, fixed days, about 2 extra commute hours"
+   },
+   "D3S": {
+    "pay": -1.0,
+    "feeling": 0.0,
+    "quote": "If the shuttle hour counts as work, three days is honestly fine by me.",
+    "what_changes": "One more office day; shuttle ride counts as work time"
+   },
+   "D3E": {
+    "pay": 0.0,
+    "feeling": 0.0,
+    "quote": "I'd probably keep my current schedule, though I'd feel awkward about the colleagues who can't.",
+    "what_changes": "As a hard-to-replace role, I likely keep today's setup"
+   },
+   "D3H": {
+    "pay": -2.0,
+    "feeling": 0.0,
+    "quote": "Travelling off-peak makes three days quite bearable, I'd barely complain.",
+    "what_changes": "One more office day, but travel avoids rush hour, 11-4"
+   },
+   "D5": {
+    "pay": -17.0,
+    "feeling": -2,
+    "quote": "Five days with a 64-minute commute each way eats my whole life; it's basically a big pay cut.",
+    "what_changes": "Three more office days weekly, about 6 extra commute hours"
+   },
+   "D5S": {
+    "pay": -8.0,
+    "feeling": -1.0,
+    "quote": "Shuttles help a lot, but five days still kills my flexibility and evenings.",
+    "what_changes": "Five office days, shuttle hour counts as work time"
+   },
+   "D5E": {
+    "pay": 0.0,
+    "feeling": 0.0,
+    "quote": "I'd likely be exempt, but it would feel unfair and make team dynamics awkward.",
+    "what_changes": "As a hard-to-replace role, I likely keep today's setup"
+   },
+   "D5H": {
+    "pay": -9.0,
+    "feeling": -1.0,
+    "quote": "Avoiding peak traffic helps, but being in the office daily still drains me.",
+    "what_changes": "Five office days, but short 11-4 hours avoid rush traffic"
+   }
+  },
+  "3": {
+   "D3": {
+    "pay": -5.0,
+    "feeling": -1.0,
+    "quote": "One more day is manageable, but fixed days and less time with my toddler do sting.",
+    "what_changes": "One more office day weekly, fixed days, 70 extra commute minutes"
+   },
+   "D3S": {
+    "pay": -2.0,
+    "feeling": 0.0,
+    "quote": "With the shuttle counting as work time, three days is honestly fine.",
+    "what_changes": "Third office day, but shuttle ride counts as an hour of work"
+   },
+   "D3E": {
+    "pay": 0.0,
+    "feeling": 0.0,
+    "quote": "Nothing changes for me, though I'd feel a bit awkward about colleagues who must come in.",
+    "what_changes": "I'm hard to replace, so I keep my current two-day hybrid"
+   },
+   "D3H": {
+    "pay": -2.0,
+    "feeling": 0.0,
+    "quote": "Core hours of 11 to 4 make three days easy enough to live with.",
+    "what_changes": "Third office day, but 11-4 hours avoid rush traffic"
+   },
+   "D5": {
+    "pay": -15.0,
+    "feeling": -2,
+    "quote": "Five days means I barely see my kid awake on weekdays; I'd be talking to recruiters.",
+    "what_changes": "Three more office days weekly, about 3.5 extra commute hours"
+   },
+   "D5S": {
+    "pay": -8.0,
+    "feeling": -1.0,
+    "quote": "The shuttle helps a lot, but five days still eats my week.",
+    "what_changes": "Five office days, shuttle ride counts one hour as work"
+   },
+   "D5E": {
+    "pay": 0.0,
+    "feeling": 0.0,
+    "quote": "I'm fine personally, but the team will be unhappy and morale will take a hit.",
+    "what_changes": "I keep today's hybrid as a hard-to-replace role"
+   },
+   "D5H": {
+    "pay": -7.0,
+    "feeling": -1.0,
+    "quote": "Short office hours make five days tolerable, but I'd still rather have hybrid.",
+    "what_changes": "Five office days, but 11-4 hours avoid rush and allow home work"
+   }
+  },
+  "26": {
+   "D3": {
+    "pay": -3.0,
+    "feeling": -1.0,
+    "quote": "One extra day and fixed days is a bit annoying, but my commute is short so I'll cope.",
+    "what_changes": "One more office day weekly, and days are fixed by team"
+   },
+   "D3S": {
+    "pay": -1.0,
+    "feeling": 0.0,
+    "quote": "My commute is short anyway, so the shuttle barely matters, but it's a nice touch.",
+    "what_changes": "One extra office day; shuttle available, ride counts as work"
+   },
+   "D3E": {
+    "pay": 0.0,
+    "feeling": 0.0,
+    "quote": "If my role qualifies for the exemption, nothing really changes for me.",
+    "what_changes": "I'm hard to replace, so I likely keep today's hybrid"
+   },
+   "D3H": {
+    "pay": -1.5,
+    "feeling": 0.0,
+    "quote": "Three days with 11 to 4 is fine, I'd dodge traffic and still get focus time at home.",
+    "what_changes": "One extra office day, but shorter hours avoid rush traffic"
+   },
+   "D5": {
+    "pay": -8.0,
+    "feeling": -2,
+    "quote": "Five days in is a real step back, and other centres still offer hybrid.",
+    "what_changes": "Three more office days weekly, no remote flexibility at all"
+   },
+   "D5S": {
+    "pay": -6.0,
+    "feeling": -1.0,
+    "quote": "The shuttle is nice but my commute is short, so I'm still losing my home days.",
+    "what_changes": "Five office days, shuttle ride partly counted as work time"
+   },
+   "D5E": {
+    "pay": 0.0,
+    "feeling": 0.0,
+    "quote": "If I get the exemption I'm fine, though it'd feel odd for others.",
+    "what_changes": "I'm hard to replace, so I likely keep today's hybrid"
+   },
+   "D5H": {
+    "pay": -5.0,
+    "feeling": -1.0,
+    "quote": "Short office hours make five days tolerable, but I'd still miss my home days.",
+    "what_changes": "Five office days but only 11 to 4, rest from home"
+   }
+  }
+ },
+ "expected": 48
+}

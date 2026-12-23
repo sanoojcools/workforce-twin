@@ -25,11 +25,17 @@ SPENT_BEFORE_REBUILD = 2.9894                  # ledger total on 2026-11-11
 def _http(url, body=None):
     req = urllib.request.Request(url, data=json.dumps(body).encode() if body else None, headers={
         "x-api-key": api_key() or "", "anthropic-version": "2023-06-01", "content-type": "application/json"})
-    try:
-        with urllib.request.urlopen(req, timeout=120) as r:
-            return r.read().decode()
-    except urllib.error.HTTPError as e:
-        raise SystemExit(f"API said {e.code}: {e.read().decode()[:300]}")
+    tries = 1 if body and url == API else 4       # never resend a batch: it could be paid for twice
+    for n in range(tries):
+        try:
+            with urllib.request.urlopen(req, timeout=120) as r:
+                return r.read().decode()
+        except urllib.error.HTTPError as e:
+            raise SystemExit(f"API said {e.code}: {e.read().decode()[:300]}")
+        except (urllib.error.URLError, ConnectionError, TimeoutError):
+            if n == tries - 1:
+                raise
+            time.sleep(2 * (n + 1))
 
 
 def unseen_cases():

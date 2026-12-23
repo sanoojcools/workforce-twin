@@ -1,0 +1,396 @@
+{
+ "twin": "new",
+ "case": "S3",
+ "seed": 9,
+ "model": "claude-sonnet-5-5",
+ "effort": "low",
+ "via": "batch",
+ "version": "r1",
+ "answers": {
+  "6": {
+   "S3": {
+    "pay": -9.0,
+    "feeling": -1.5,
+    "quote": "My paycheck is the same, but the retirement I was counting on just got way worse, and I'm stuck being on the wrong side of the 10-year line by four years.",
+    "what_changes": "Future pension and retiree health benefits cut ~43%; salary unchanged today"
+   }
+  },
+  "33": {
+   "S3": {
+    "pay": -7.0,
+    "feeling": -1.0,
+    "quote": "I'm 27 and retirement feels far away, but losing almost half of that pension value is still a real hit to what teaching is worth.",
+    "what_changes": "Same pay and job now, but my future pension is much smaller and later."
+   }
+  },
+  "26": {
+   "S3": {
+    "pay": -4.0,
+    "feeling": -1.0,
+    "quote": "I'm 28 and just started, so retirement feels far away, but cutting it by almost half makes the job a lot less of a long-term deal.",
+    "what_changes": "Future pension builds slower, later retirement, no retiree health subsidy; paycheck unchanged now"
+   }
+  },
+  "46": {
+   "S3": {
+    "pay": -9.0,
+    "feeling": -1.5,
+    "quote": "My paycheck looks the same, but they just took nearly half of what I was counting on for retirement, and with 3 years in I can't easily go elsewhere.",
+    "what_changes": "Day-to-day pay unchanged; future pension and retiree health sharply reduced for me."
+   }
+  },
+  "5": {
+   "S3": {
+    "pay": -5.0,
+    "feeling": -1.0,
+    "quote": "Nothing changes on my paycheck, but the pension I was counting on is getting gutted, and I'm only 23 with plenty of other options.",
+    "what_changes": "Future pension shrinks about 43%; salary and daily work unchanged."
+   }
+  },
+  "45": {
+   "S3": {
+    "pay": -9.0,
+    "feeling": -1.5,
+    "quote": "Nothing changes on payday, but I've put in seven years expecting a pension that's now worth nearly half less, and I'm 3 years short of being protected.",
+    "what_changes": "Same job and salary today, but my future pension is about 43% smaller."
+   }
+  },
+  "19": {
+   "S3": {
+    "pay": -7.0,
+    "feeling": -1.5,
+    "quote": "I've put seven years in thinking the pension was part of the deal, and now I'm just under the line that protects people with ten years, which feels unfair.",
+    "what_changes": "Future pension and retiree health benefits cut about 43%; pay unchanged"
+   }
+  },
+  "10": {
+   "S3": {
+    "pay": -9.0,
+    "feeling": -1.5,
+    "quote": "My day-to-day is the same, but I'm being told the pension I counted on is worth almost half less, and I'm three years short of being protected.",
+    "what_changes": "Future pension shrinks about 43%; later retirement age, capped COLA, no retiree health subsidy."
+   }
+  },
+  "41": {
+   "S3": {
+    "pay": -9.0,
+    "feeling": -1.0,
+    "quote": "My paycheck looks the same, but the retirement I was counting on just got way thinner, and I'm 35 with a parent to look after, so I notice it.",
+    "what_changes": "Same job and salary now, but my future pension is much smaller and later."
+   }
+  },
+  "36": {
+   "S3": {
+    "pay": -6.0,
+    "feeling": -1.0,
+    "quote": "My paycheck looks the same, but the pension I was counting on is worth much less, and it's frustrating that people with 10 years are protected and I'm not.",
+    "what_changes": "Same job and salary today; my future pension and retiree health value drops sharply."
+   }
+  },
+  "0": {
+   "S3": {
+    "pay": -9.0,
+    "feeling": -1.5,
+    "quote": "I've put six years into this pension, and now they're gutting it for people like me while the ten-year folks keep theirs, so why would I stay when recruiters call every week?",
+    "what_changes": "Future pension and retiree health benefits cut about 43%; salary unchanged."
+   }
+  },
+  "28": {
+   "S3": {
+    "pay": -6.0,
+    "feeling": -1.0,
+    "quote": "My paycheck looks the same, but the pension I was counting on is much worse, and at 26 retirement feels far away, so I'm annoyed more than panicked.",
+    "what_changes": "Week unchanged; my future pension is about 43% less valuable."
+   }
+  },
+  "9": {
+   "S3": {
+    "pay": -8.0,
+    "feeling": -1.0,
+    "quote": "My paycheck looks the same, but the pension I was counting on got a lot worse, and I'm stuck on the wrong side of the 10-year line.",
+    "what_changes": "Weekly work and salary unchanged; my future pension shrinks about 43%, retiree health ends."
+   }
+  },
+  "11": {
+   "S3": {
+    "pay": -9.0,
+    "feeling": -1.5,
+    "quote": "Nothing changes in my paycheck, but the pension I've been counting on just lost nearly half its value, and I'm four years short of being protected from it.",
+    "what_changes": "Same job and salary, but my future pension is cut sharply."
+   }
+  },
+  "35": {
+   "S3": {
+    "pay": -9.0,
+    "feeling": -1.0,
+    "quote": "My paycheck looks the same, but the pension I was counting on for my family just got cut nearly in half, and I'm only a year in so I can't dodge it.",
+    "what_changes": "Weekly work is the same, but my future pension is much smaller."
+   }
+  },
+  "43": {
+   "S3": {
+    "pay": -6.0,
+    "feeling": -1.0,
+    "quote": "My paycheck looks the same, but the retirement I was counting on just got a lot worse, and I'm too new to be protected.",
+    "what_changes": "Future pension much smaller, later, weaker COLA, no early retiree health subsidy; paycheck unchanged."
+   }
+  },
+  "17": {
+   "S3": {
+    "pay": -6.0,
+    "feeling": -1.0,
+    "quote": "Eight years in and I'm just short of the cutoff, so my future pension takes a big hit, but I can always take a private-sector job if this gets too bad.",
+    "what_changes": "Future pension shrinks about 43%; salary and daily work unchanged."
+   }
+  },
+  "4": {
+   "S3": {
+    "pay": -6.0,
+    "feeling": -1.0,
+    "quote": "My pay stays the same, but the pension I was counting on gets a lot worse, and since I'm easy to hire elsewhere I'd just weigh it against other offers.",
+    "what_changes": "Future pension value falls about 43%; retiree health subsidy ends; salary unchanged."
+   }
+  },
+  "31": {
+   "S3": {
+    "pay": -7.0,
+    "feeling": -1.5,
+    "quote": "My paycheck looks the same, but the retirement I was counting on just got way smaller, and I can't make that up on a teacher's salary.",
+    "what_changes": "Future pension shrinks sharply; salary and daily work stay the same."
+   }
+  },
+  "24": {
+   "S3": {
+    "pay": -7.0,
+    "feeling": -1.0,
+    "quote": "My paycheck looks the same, but the pension I was counting on is worth far less, and with easy outside offers I'd be rethinking where I build my future.",
+    "what_changes": "Future pension builds slower, later retirement, capped COLA, no retiree health subsidy; salary unchanged"
+   }
+  },
+  "40": {
+   "S3": {
+    "pay": -8.0,
+    "feeling": -1.0,
+    "quote": "My paycheck and classroom are the same, but the retirement I was counting on just got a lot worse, and it's hard to plan around that.",
+    "what_changes": "Future pension and retiree health benefits shrink sharply; salary and daily work unchanged."
+   }
+  },
+  "7": {
+   "S3": {
+    "pay": -8.0,
+    "feeling": -1.5,
+    "quote": "My paycheck looks the same, but the retirement I was counting on just got way smaller, and I'm not even at 10 years to be protected.",
+    "what_changes": "My future pension is worth about 43% less; salary unchanged."
+   }
+  },
+  "12": {
+   "S3": {
+    "pay": -9.0,
+    "feeling": -1.5,
+    "quote": "My paycheck looks the same, but the pension I counted on for eight years just got gutted, and I'm two years short of being protected.",
+    "what_changes": "Weekly work unchanged; my future pension is worth about 43% less."
+   }
+  },
+  "37": {
+   "S3": {
+    "pay": -6.0,
+    "feeling": -1.0,
+    "quote": "My paycheck looks the same, but the retirement I was counting on just got a lot worse, and I'm only two years in so I'll probably just plan around it myself.",
+    "what_changes": "Future pension much smaller; later retirement age; no retiree health subsidy; pay unchanged."
+   }
+  },
+  "29": {
+   "S3": {
+    "pay": -9.0,
+    "feeling": -1.5,
+    "quote": "My paycheck looks the same, but I'm quietly losing nearly half of what I was counting on for retirement, and I'm in the group that gets hit while the 10-year people are safe.",
+    "what_changes": "Day-to-day pay unchanged; my future pension and retiree health coverage shrink sharply."
+   }
+  },
+  "38": {
+   "S3": {
+    "pay": -6.0,
+    "feeling": -1.0,
+    "quote": "My paycheck and my week look the same, but the pension I was counting on got a lot worse, and at 33 with two years in it's hard to feel locked in anyway.",
+    "what_changes": "Weekly work unchanged; my future pension is much smaller, retirement later, no retiree health subsidy."
+   }
+  },
+  "39": {
+   "S3": {
+    "pay": -7.0,
+    "feeling": -1.0,
+    "quote": "My paycheck looks the same, but the retirement I was counting on just got way worse, and I'm only five years in so I get no protection.",
+    "what_changes": "Future pension much smaller, later retirement, no retiree health subsidy; salary unchanged"
+   }
+  },
+  "1": {
+   "S3": {
+    "pay": -5.0,
+    "feeling": -1.0,
+    "quote": "Nothing changes day to day, but I'm 24 and was counting on a decent pension, so it feels like a real cut to what I'm building, even if I'd rather not think about retirement yet.",
+    "what_changes": "Same pay and week now, but my future pension is cut sharply."
+   }
+  },
+  "13": {
+   "S3": {
+    "pay": -5.0,
+    "feeling": -1.0,
+    "quote": "My paycheck and my week look the same, but the pension I was counting on just got a lot worse, and I can get similar jobs easily anyway.",
+    "what_changes": "Future pension and retiree health worth far less; salary and daily work unchanged."
+   }
+  },
+  "27": {
+   "S3": {
+    "pay": -7.0,
+    "feeling": -1.0,
+    "quote": "Nothing changes on Monday, but I'm 4 years in, they're gutting what I'd earn later, and I can get a similar job elsewhere anyway, so I'd rather keep my options open than count on this pension.",
+    "what_changes": "My future pension is cut sharply; salary and daily work unchanged."
+   }
+  },
+  "23": {
+   "S3": {
+    "pay": -8.0,
+    "feeling": -1.5,
+    "quote": "I'm seven years in, three short of being protected, and they're cutting nearly half of what I was counting on for retirement, though my paycheck stays the same.",
+    "what_changes": "Future pension shrinks about 43%, later retirement, no retiree health subsidy; salary unchanged"
+   }
+  },
+  "15": {
+   "S3": {
+    "pay": -8.0,
+    "feeling": -1.5,
+    "quote": "My day-to-day pay stays the same, but nearly half of my future retirement package is gone and I'm only four years in, so I'm punished for not being here longer.",
+    "what_changes": "Future pension builds slower, later retirement age, COLA capped, retiree health subsidy ends."
+   }
+  },
+  "47": {
+   "S3": {
+    "pay": -9.0,
+    "feeling": -1.5,
+    "quote": "I'm two years short of being safe, so I get the cut and the people just ahead of me don't, and I can't easily go anywhere else.",
+    "what_changes": "Future pension much smaller, later retirement, no retiree health subsidy; salary unchanged"
+   }
+  },
+  "25": {
+   "S3": {
+    "pay": -6.0,
+    "feeling": -1.0,
+    "quote": "I'm 23 and retirement feels far off, but losing nearly half the pension value is still a real hit, and the older teachers get to keep theirs, which stings.",
+    "what_changes": "Daily work unchanged; my future pension and retiree health benefits shrink sharply."
+   }
+  },
+  "30": {
+   "S3": {
+    "pay": -9.0,
+    "feeling": -1.5,
+    "quote": "My paycheck looks the same, but I'd be working longer for a much smaller pension and no health cover before 65, and I'm caught just under the ten-year cutoff.",
+    "what_changes": "Same daily work; my future pension shrinks sharply and retiree health subsidy disappears."
+   }
+  },
+  "3": {
+   "S3": {
+    "pay": -8.0,
+    "feeling": -1.5,
+    "quote": "I'm 30 and eight years in, just short of the cutoff, so my future pension takes the hit while the people two years ahead of me keep theirs, and that stings even though I can always take one of those recruiter offers.",
+    "what_changes": "Future pension shrinks about 43%, later retirement age, no retiree health subsidy; salary unchanged"
+   }
+  },
+  "2": {
+   "S3": {
+    "pay": -9.0,
+    "feeling": -1.5,
+    "quote": "My paycheck is the same, but the retirement I was counting on just got a lot worse, and I'm six years in and not protected like the veterans.",
+    "what_changes": "My future pension shrinks about 43%, later retirement, no retiree health subsidy; salary unchanged."
+   }
+  },
+  "20": {
+   "S3": {
+    "pay": -9.0,
+    "feeling": -1.5,
+    "quote": "My paycheck looks the same, but I'm being told the retirement I was counting on is nearly half gone, and I'm stuck in the group that gets hit while the 10-year folks are safe.",
+    "what_changes": "Pension worth about 43% less; later retirement, capped COLA, no early retiree health subsidy"
+   }
+  },
+  "21": {
+   "S3": {
+    "pay": -6.0,
+    "feeling": -1.0,
+    "quote": "My paycheck looks the same, but the pension I was counting on is suddenly worth way less, and at 29 with two years in, I'll feel that down the road even if I don't feel it this week.",
+    "what_changes": "Week unchanged; my future pension and retiree health get much worse."
+   }
+  },
+  "42": {
+   "S3": {
+    "pay": -7.0,
+    "feeling": -1.5,
+    "quote": "My paycheck is the same, but the pension I was counting on just got a lot worse, and I'm three years short of being protected.",
+    "what_changes": "Future pension shrinks about 43%; later retirement, capped COLAs, no early retiree health subsidy."
+   }
+  },
+  "16": {
+   "S3": {
+    "pay": -6.0,
+    "feeling": -1.0,
+    "quote": "My day-to-day doesn't change, but the pension I was counting on just got a lot worse, and with recruiters calling every week I'm not tied to it anyway.",
+    "what_changes": "Same job and salary, but my future pension is far smaller and later."
+   }
+  },
+  "32": {
+   "S3": {
+    "pay": -7.0,
+    "feeling": -1.5,
+    "quote": "My paycheck looks the same, but the retirement I was counting on just got way worse and I'm stuck in the group that takes the hit.",
+    "what_changes": "Future pension much smaller, later, weaker COLA, no retiree health subsidy; salary unchanged."
+   }
+  },
+  "18": {
+   "S3": {
+    "pay": -8.0,
+    "feeling": -1.0,
+    "quote": "My paycheck looks the same, but the pension I was counting on is worth far less, and at 28 that still stings.",
+    "what_changes": "Future pension and retiree health benefits cut about 43%; salary and daily work unchanged"
+   }
+  },
+  "44": {
+   "S3": {
+    "pay": -7.0,
+    "feeling": -1.0,
+    "quote": "My paycheck looks the same, but the retirement I was counting on just got a lot worse, and at 27 it feels far away but it still stings.",
+    "what_changes": "Future pension much smaller; later retirement, capped COLA, no retiree health subsidy; salary unchanged"
+   }
+  },
+  "8": {
+   "S3": {
+    "pay": -9.0,
+    "feeling": -1.5,
+    "quote": "My paycheck looks the same, but the retirement I'm counting on just got a lot worse, and I'm only two years in so I get no protection.",
+    "what_changes": "Same pay and week now, but my future pension is much smaller."
+   }
+  },
+  "22": {
+   "S3": {
+    "pay": -8.0,
+    "feeling": -1.0,
+    "quote": "My paycheck is the same and retirement is decades away, but I'm 28 with two kids and now I'm told the pension I counted on is worth far less, while people with ten years keep theirs.",
+    "what_changes": "Weekly life same; future pension value falls about 43%, retiree health subsidy ends"
+   }
+  },
+  "14": {
+   "S3": {
+    "pay": -4.0,
+    "feeling": -1.0,
+    "quote": "My paycheck is the same, but the pension I was counting on is worth a lot less, and I'm not sure I'd even stay long enough to collect it.",
+    "what_changes": "Future pension and retiree health benefits cut sharply; salary and daily work unchanged."
+   }
+  },
+  "34": {
+   "S3": {
+    "pay": -9.0,
+    "feeling": -1.5,
+    "quote": "I'm 7 years in, three short of being protected, and they're cutting my retirement by almost half while my paycheck stays the same, so it feels like a real pay cut that I can't easily escape.",
+    "what_changes": "My future pension is much smaller, later, and loses retiree health subsidy."
+   }
+  }
+ },
+ "expected": 48
+}

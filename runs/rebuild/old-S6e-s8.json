@@ -1,0 +1,348 @@
+{
+ "twin": "old",
+ "case": "S6e",
+ "seed": 8,
+ "model": "claude-sonnet-5-5",
+ "effort": "low",
+ "via": "batch",
+ "version": "v2",
+ "answers": {
+  "32": {
+   "base": 22.0,
+   "policy": 9.0,
+   "feeling": 2,
+   "quote": "Honestly, this is a huge relief. Almost three hours a day on the road, gone four days out of five, and I can actually be around for my dad. I'm not going anywhere now.",
+   "top_factor": "Cutting 97-minute commute"
+  },
+  "18": {
+   "base": 12.0,
+   "policy": 6.0,
+   "feeling": 2,
+   "quote": "Honestly, this is great news. I lose almost three hours a day on the commute, so getting four of those days back is a real quality-of-life change. I'm not going anywhere soon, and I'll just make sure the one office day is worth it for the team.",
+   "top_factor": "Saved commute time"
+  },
+  "10": {
+   "base": 30.0,
+   "policy": 22.0,
+   "feeling": 2,
+   "quote": "Honestly, cutting my commute from five days to one is huge, that's like getting hours of my week back. I'll miss a bit of the office buzz living alone, but I'm not complaining.",
+   "top_factor": "Commute cut from five days"
+  },
+  "33": {
+   "base": 22.0,
+   "policy": 15.0,
+   "feeling": 2,
+   "quote": "Four days at home is great. I save almost two hours a day on the commute and can actually pick up my kid from school. Honestly, it makes me less likely to look around, though in this industry nothing is ever really stable.",
+   "top_factor": "Saved commute, time with child"
+  },
+  "42": {
+   "base": 18.0,
+   "policy": 10.0,
+   "feeling": 2,
+   "quote": "Four days at home is great, I lose almost three hours a day on the commute now. I'll still have to watch the team's performance, but I'm not complaining. Honestly, it makes me less likely to look elsewhere.",
+   "top_factor": "Saving 76-minute commute"
+  },
+  "6": {
+   "base": 30.0,
+   "policy": 24.0,
+   "feeling": 1.0,
+   "quote": "Honestly, four days at home is nice, my commute is short anyway so it's not a huge deal, but I'll take it. For sales, though, I do wonder if I'll miss out on the team energy and the quick tips from seniors.",
+   "top_factor": "More flexibility, minor change"
+  },
+  "20": {
+   "base": 12.0,
+   "policy": 8.0,
+   "feeling": 1.0,
+   "quote": "Honestly it's good for me. I can look after my parent more easily and skip the commute four days a week. I just need to make sure the team still stays on track when we're mostly remote.",
+   "top_factor": "Caring for elderly parent"
+  },
+  "44": {
+   "base": 15.0,
+   "policy": 9.0,
+   "feeling": 1.0,
+   "quote": "Four days at home is great with two little kids, and I lose the commute. I just need to keep the team on track without seeing them every day, but that's manageable.",
+   "top_factor": "Saves commute, more family time"
+  },
+  "1": {
+   "base": 30.0,
+   "policy": 18.0,
+   "feeling": 2,
+   "quote": "Honestly this is great news. I'm saving almost two and a half hours a day on the commute and I can actually be there for my kid after school. I'm not going anywhere if they keep this.",
+   "top_factor": "Saved commute, time with child"
+  },
+  "35": {
+   "base": 25.0,
+   "policy": 15.0,
+   "feeling": 2,
+   "quote": "Four days at home is great, it saves me about 2.5 hours a day on the commute. Honestly I'm happy, and it makes me less likely to look around, though in this industry nothing is ever really secure.",
+   "top_factor": "Cutting 77-minute commute"
+  },
+  "38": {
+   "base": 22.0,
+   "policy": 15.0,
+   "feeling": 1.0,
+   "quote": "Four days at home is a nice perk, saves me over an hour a day on the commute. It won't change my career plans, but it makes staying a bit easier, especially with how unsettled the industry is right now.",
+   "top_factor": "Saved commute time"
+  },
+  "29": {
+   "base": 30.0,
+   "policy": 18.0,
+   "feeling": 2,
+   "quote": "Four days at home is great. I save two hours a day on the commute and I can look after my parent. I'll also have more time to prep lessons. Honestly, it makes me want to stay a bit longer, especially with how shaky the tutoring industry feels right now.",
+   "top_factor": "Saves commute, home with parent"
+  },
+  "39": {
+   "base": 25.0,
+   "policy": 20.0,
+   "feeling": 1.0,
+   "quote": "Four days at home is fine by me, saves me the commute and I can prep lessons in peace. Living alone, I'll miss a bit of the office buzz, but I won't complain.",
+   "top_factor": "Saved commute time"
+  },
+  "24": {
+   "base": 30.0,
+   "policy": 20.0,
+   "feeling": 1.0,
+   "quote": "Four days at home is great, I save almost two hours a day on the commute and can be around for my kid. Only worry is whether sales numbers and visibility to the boss suffer when I'm not in the office.",
+   "top_factor": "Saved commute, family time"
+  },
+  "16": {
+   "base": 22.0,
+   "policy": 9.0,
+   "feeling": 2,
+   "quote": "Four days at home means I save almost three hours a day on the commute and I'm home for the kids. Honestly it's a huge relief, and I'm not going anywhere soon if they keep it. I only worry whether it will actually last, given how things are in our industry right now.",
+   "top_factor": "Saving 3 hours daily commuting"
+  },
+  "34": {
+   "base": 25.0,
+   "policy": 12.0,
+   "feeling": 2,
+   "quote": "Honestly this is great. I get back almost three hours a day on the four days I'm home, and I'm not going to risk my position here for it. Just hope nobody changes their mind later.",
+   "top_factor": "Saved 3 hours commuting daily"
+  },
+  "19": {
+   "base": 14.0,
+   "policy": 8.0,
+   "feeling": 2,
+   "quote": "Honestly, this is great. I get back about two and a half hours a day and I don't have to change anything else. I just hope it sticks and doesn't get reversed once the regulatory heat on the industry changes.",
+   "top_factor": "Saved 75-minute commute"
+  },
+  "9": {
+   "base": 30.0,
+   "policy": 15.0,
+   "feeling": 2,
+   "quote": "Honestly this is a huge relief. I get almost three hours of my day back and I can be around for my mom. I'm not going anywhere if they keep this, but let's see if it actually sticks.",
+   "top_factor": "Saving 160 minutes commuting daily"
+  },
+  "25": {
+   "base": 25.0,
+   "policy": 15.0,
+   "feeling": 2,
+   "quote": "Four days at home is huge for me. No more two hours of commuting every day, and I can actually see my kid in the evenings. Honestly, I'd be relieved, and it makes me less likely to look around, though with everything going on in ed-tech right now I'm not getting too comfortable.",
+   "top_factor": "Saves commute, more family time"
+  },
+  "36": {
+   "base": 22.0,
+   "policy": 14.0,
+   "feeling": 1.0,
+   "quote": "Honestly it's a nice surprise. My commute is short anyway, but being home more with the two kids is a real plus. I'll still keep an eye on the industry, since the regulation stuff in tutoring worries me more than where I sit.",
+   "top_factor": "More time with kids"
+  },
+  "3": {
+   "base": 30.0,
+   "policy": 20.0,
+   "feeling": 2,
+   "quote": "Honestly, great news. Four days at home saves me almost two hours of commuting each day, and I'd still go in once a week to see the team. I'm not sure how it'll affect sales numbers or being seen by managers, though.",
+   "top_factor": "Saved commute time"
+  },
+  "7": {
+   "base": 30.0,
+   "policy": 24.0,
+   "feeling": 1.0,
+   "quote": "Honestly, four days at home is nice, I save the commute and can get more calls done. But I'm still new and in sales, so I'll make sure I'm visible and keep my numbers up either way.",
+   "top_factor": "Saved commute, flexibility"
+  },
+  "5": {
+   "base": 22.0,
+   "policy": 17.0,
+   "feeling": 1.0,
+   "quote": "Honestly it's fine by me, four days at home means I can be around for my kid more, though my commute was short anyway. I just hope sales numbers and bonuses don't get harder to hit when we're not all together.",
+   "top_factor": "More time with child"
+  },
+  "47": {
+   "base": 14.0,
+   "policy": 10.0,
+   "feeling": 1.0,
+   "quote": "Four days at home is fine by me, I save the commute and can still run my team with one day in the office. Honestly in this industry right now I'm more worried about regulation and layoffs than where I sit.",
+   "top_factor": "Less commuting, minor change"
+  },
+  "17": {
+   "base": 22.0,
+   "policy": 12.0,
+   "feeling": 2,
+   "quote": "Honestly this is a huge relief. I get almost 2.5 hours a day back for the kids, and I can still manage my team fine with one day in the office. I'm not going anywhere soon.",
+   "top_factor": "Saved commute, time with kids"
+  },
+  "37": {
+   "base": 22.0,
+   "policy": 15.0,
+   "feeling": 1.0,
+   "quote": "Honestly it's a nice bonus, I can look after my parent more easily and skip some days of the office. My commute was short anyway, so it's not life-changing, but I'm not going to complain.",
+   "top_factor": "Flexibility for elderly parent"
+  },
+  "31": {
+   "base": 25.0,
+   "policy": 22.0,
+   "feeling": 1.0,
+   "quote": "Four days at home is fine by me, saves the commute and I can sleep a bit more. But in sales I'm not sure how it works for leads and team energy, so I'll see how it goes.",
+   "top_factor": "Less commuting, flexibility"
+  },
+  "27": {
+   "base": 30.0,
+   "policy": 22.0,
+   "feeling": 2,
+   "quote": "Four days at home is huge for me, I get over two hours of my day back and I don't have to sit on the subway. Honestly, I'm just hoping they don't quietly change it back once things get busy.",
+   "top_factor": "Saving 2+ hours commuting"
+  },
+  "4": {
+   "base": 25.0,
+   "policy": 12.0,
+   "feeling": 2,
+   "quote": "Honestly this is great news. Four days at home with a toddler means I save the commute and see my kid more, and I'm not going anywhere over it. The edtech sector is shaky right now, so I'm happy to have a more flexible job.",
+   "top_factor": "Flexibility with toddler at home"
+  },
+  "23": {
+   "base": 12.0,
+   "policy": 9.0,
+   "feeling": 1.0,
+   "quote": "Honestly my commute is only ten minutes so it doesn't change much for me, but it's fine, some flexibility is nice. I just need to make sure the team still gets managed properly when everyone's scattered.",
+   "top_factor": "Short commute, little change"
+  },
+  "0": {
+   "base": 25.0,
+   "policy": 12.0,
+   "feeling": 2,
+   "quote": "Four days at home is a huge relief. I lose almost 2.5 hours a day on the commute, and now I can be around my parent more. I'm not going anywhere for now.",
+   "top_factor": "Saved commute, time with parent"
+  },
+  "22": {
+   "base": 12.0,
+   "policy": 11.0,
+   "feeling": 0.0,
+   "quote": "Honestly my commute is ten minutes, so it doesn't change much for me. It's fine, I'll use the flexibility when it helps, but I still need to keep my team running tightly, so I'm not celebrating.",
+   "top_factor": "Short commute, little change"
+  },
+  "45": {
+   "base": 22.0,
+   "policy": 15.0,
+   "feeling": 1.0,
+   "quote": "Four days at home with a toddler and my wife working too is a real help, and I save the commute. I just hope managing the team remotely doesn't turn into more pressure to show results, given how things are in the industry right now.",
+   "top_factor": "Less commute, more family time"
+  },
+  "21": {
+   "base": 12.0,
+   "policy": 7.0,
+   "feeling": 2,
+   "quote": "Four days at home with a toddler and a partner who also works full time? That's a huge relief, no more rushing for pickup and the commute. I'm not going anywhere, but I'll make sure my team still gets the support it needs on the office day.",
+   "top_factor": "Less commute, family flexibility"
+  },
+  "15": {
+   "base": 25.0,
+   "policy": 18.0,
+   "feeling": 1.0,
+   "quote": "Honestly, four days at home is great, no more 32-minute commutes every day, and I can prep and record lessons in peace. I just hope it doesn't turn into an excuse to pile on more work or hurt our performance numbers.",
+   "top_factor": "Saves commute time"
+  },
+  "43": {
+   "base": 12.0,
+   "policy": 6.0,
+   "feeling": 2,
+   "quote": "Four days at home is great, I'll get back almost three hours a day from the commute. Honestly I didn't expect it, and it makes me want to stay put even more.",
+   "top_factor": "Saving 79-minute commute"
+  },
+  "28": {
+   "base": 30.0,
+   "policy": 20.0,
+   "feeling": 2,
+   "quote": "Honestly this is great, four days at home saves me the commute and I can actually see my kid more. Not going to complain about it, and it makes me less likely to look around.",
+   "top_factor": "Less commute, more family time"
+  },
+  "46": {
+   "base": 15.0,
+   "policy": 11.0,
+   "feeling": 1.0,
+   "quote": "Four days at home is fine by me, I save the commute and it's easier to focus. As long as the targets and evaluation don't get tougher because we're remote, I don't have a problem with it.",
+   "top_factor": "Less commuting, more flexibility"
+  },
+  "8": {
+   "base": 25.0,
+   "policy": 12.0,
+   "feeling": 2,
+   "quote": "Four days at home means I save nearly three hours a day and actually see my kids. Honestly I can't believe it, I'm not going anywhere if this sticks.",
+   "top_factor": "Cutting 86-minute commute"
+  },
+  "30": {
+   "base": 30.0,
+   "policy": 24.0,
+   "feeling": 1.0,
+   "quote": "Four days at home is fine by me, I save the commute and still get my calls done. But I'm in sales, so I want to be sure team energy and leads don't dry up when we're all remote.",
+   "top_factor": "Less commute, flexibility"
+  },
+  "41": {
+   "base": 22.0,
+   "policy": 10.0,
+   "feeling": 2,
+   "quote": "Four days at home saves me about three hours a day on the road, and I actually get to see my kids. I'm not going to go looking for trouble now, I just hope it sticks and doesn't get reversed once things settle down.",
+   "top_factor": "Cutting 90-minute commute"
+  },
+  "12": {
+   "base": 22.0,
+   "policy": 15.0,
+   "feeling": 2,
+   "quote": "Honestly this is great. I can be home with my parent most days and skip the commute, and I still get to keep my job and my team. It makes me more likely to stay, not less.",
+   "top_factor": "Working from home flexibility"
+  },
+  "40": {
+   "base": 22.0,
+   "policy": 10.0,
+   "feeling": 2,
+   "quote": "Honestly, this is a huge relief. I get almost three hours a day back and can actually see my kid in the evenings. I'm not going anywhere if this sticks, though in this industry right now who knows what comes next.",
+   "top_factor": "Saved commute time, family"
+  },
+  "11": {
+   "base": 25.0,
+   "policy": 15.0,
+   "feeling": 2,
+   "quote": "Cutting the two-hour daily commute down to one day a week is a real relief. I live alone, so I'll miss some of the office chatter, but I'm not complaining. It actually makes me more likely to stay.",
+   "top_factor": "Much less commuting time"
+  },
+  "26": {
+   "base": 30.0,
+   "policy": 18.0,
+   "feeling": 2,
+   "quote": "Four days at home is great, I lose almost four hours of commuting a day on those days. Honestly it makes me want to stick around, at least for now while I'm still learning the job.",
+   "top_factor": "Saves long commute"
+  },
+  "14": {
+   "base": 25.0,
+   "policy": 18.0,
+   "feeling": 1.0,
+   "quote": "Honestly it's a nice perk, I save the commute and can prep lessons at home in peace. I'm not going to turn it down, though it won't change my whole picture of the job.",
+   "top_factor": "Less commuting, more flexibility"
+  },
+  "2": {
+   "base": 30.0,
+   "policy": 18.0,
+   "feeling": 2,
+   "quote": "Honestly, this is great. I'm getting almost three hours of my day back four days a week, and I can finally rest properly. I'd be a lot more willing to stay on if this sticks.",
+   "top_factor": "Saving 88-minute commute"
+  },
+  "13": {
+   "base": 22.0,
+   "policy": 14.0,
+   "feeling": 2,
+   "quote": "Honestly, this is great news. I'll save two hours a day on the commute and can be home with my parent. I'm not going anywhere over this, if anything I'm more settled now.",
+   "top_factor": "Less commuting, more home time"
+  }
+ },
+ "expected": 48
+}

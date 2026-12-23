@@ -1,0 +1,396 @@
+{
+ "twin": "new",
+ "case": "S5",
+ "seed": 7,
+ "model": "claude-sonnet-5-5",
+ "effort": "low",
+ "via": "batch",
+ "version": "r1",
+ "answers": {
+  "47": {
+   "S5": {
+    "pay": -6.0,
+    "feeling": -1.0,
+    "quote": "It's not a disaster with a 21-minute commute, but I liked having those hours and the flexibility back, and I'm not thrilled about losing them.",
+    "what_changes": "Must commute to office several days weekly instead of working from home."
+   }
+  },
+  "5": {
+   "S5": {
+    "pay": -12.0,
+    "feeling": -1.5,
+    "quote": "Losing hours every office day to the commute while my parent is at home is a real hit, and nobody else is doing this yet, so it feels like we're out in front on a bad idea.",
+    "what_changes": "Regular office days with 140-minute daily commute; less time home with elderly parent"
+   }
+  },
+  "31": {
+   "S5": {
+    "pay": -9.0,
+    "feeling": -1.0,
+    "quote": "I've run my team fine from home for two years, so losing that flexibility with a toddler at home stings, even though I can live with a hybrid week.",
+    "what_changes": "Regular office days return: 70 minutes commuting daily, toddler daycare logistics, less flexibility."
+   }
+  },
+  "4": {
+   "S5": {
+    "pay": -3.0,
+    "feeling": -1.0,
+    "quote": "The commute is only ten minutes so it's not a disaster, but I liked running my day from home and it's a bit annoying to lose that choice.",
+    "what_changes": "Must be in office some days weekly; 10-minute commute; less home flexibility."
+   }
+  },
+  "24": {
+   "S5": {
+    "pay": -8.0,
+    "feeling": -1.0,
+    "quote": "I've done this job fine from my living room for two years, so losing that flexibility feels like a real step backward, though the commute isn't awful and I live alone so seeing people has some upside.",
+    "what_changes": "Must commute to the office several days weekly instead of working from home."
+   }
+  },
+  "25": {
+   "S5": {
+    "pay": -6.0,
+    "feeling": -1.0,
+    "quote": "The commute is short so it's not awful, but I liked being home for school pickup and focused coding, and I'd be annoyed that nobody else is forcing this yet.",
+    "what_changes": "Back in the office several days weekly; lose home flexibility, gain short commute time cost."
+   }
+  },
+  "32": {
+   "S5": {
+    "pay": -4.0,
+    "feeling": -1.0,
+    "quote": "It's not a disaster with a short commute, but I liked having my days back and I'm not thrilled about losing that flexibility.",
+    "what_changes": "Must be in office several days weekly; 17-minute commute each way returns."
+   }
+  },
+  "17": {
+   "S5": {
+    "pay": -4.0,
+    "feeling": -1.0,
+    "quote": "The commute is short so it's not awful, but I liked my home setup and losing that flexibility feels like a step backwards.",
+    "what_changes": "Must be in office some days weekly; short 12-minute commute, otherwise same work."
+   }
+  },
+  "27": {
+   "S5": {
+    "pay": -7.0,
+    "feeling": -1.0,
+    "quote": "I've done this job well from home for two years, so losing that flexibility with two small kids feels like a real step backward, though a hybrid week is something I can manage.",
+    "what_changes": "Regular office days return, adding about 64 minutes of commuting each of those days."
+   }
+  },
+  "2": {
+   "S5": {
+    "pay": -14.0,
+    "feeling": -1.5,
+    "quote": "Three hours a day in transit on top of toddler daycare logistics is real lost time, and I know recruiters would hire me into a remote role tomorrow.",
+    "what_changes": "Regular office days with 3 hours daily commuting; less time with my toddler"
+   }
+  },
+  "38": {
+   "S5": {
+    "pay": -6.0,
+    "feeling": -1.0,
+    "quote": "It's not awful with a 25-minute commute, but I lose my flexibility and the other big tech companies aren't making people come in yet, so it feels like a step backward.",
+    "what_changes": "Must commute to the office a few days weekly instead of working from home."
+   }
+  },
+  "46": {
+   "S5": {
+    "pay": -12.0,
+    "feeling": -1.5,
+    "quote": "Losing hours every office day to the commute and being away from my parent is a real hit, and I can't easily go elsewhere right now.",
+    "what_changes": "Regular office days with 138-minute daily commute; less time home with my parent."
+   }
+  },
+  "26": {
+   "S5": {
+    "pay": -9.0,
+    "feeling": -1.0,
+    "quote": "I've worked fine from home for two years, so being told to commute again just because everyone else used to is a real hit to my days, especially with school pickups.",
+    "what_changes": "Regular office days return, with 62 minutes of commuting each of those days."
+   }
+  },
+  "42": {
+   "S5": {
+    "pay": -14.0,
+    "feeling": -1.5,
+    "quote": "Three hours a day on the road for work I do fine from my living room is basically a pay cut, and I can't just walk into another job right now.",
+    "what_changes": "Regular office days with a 3-hour round-trip commute instead of working from home"
+   }
+  },
+  "45": {
+   "S5": {
+    "pay": -3.0,
+    "feeling": -1.0,
+    "quote": "It's not a disaster with a short commute, but I liked having my days under my own control and I'd rather not give that up.",
+    "what_changes": "Must be in office some days weekly; 14-minute commute each way"
+   }
+  },
+  "3": {
+   "S5": {
+    "pay": -9.0,
+    "feeling": -1.5,
+    "quote": "That's about two and a half hours of commuting on every office day, which cuts into my time with my kid, and my team is already working fine remotely.",
+    "what_changes": "Regular office days with 73-minute commutes each way, losing home flexibility and school-run time."
+   }
+  },
+  "0": {
+   "S5": {
+    "pay": -9.0,
+    "feeling": -1.0,
+    "quote": "Losing a couple of hours every office day to the commute is a real cost, and nobody else is making their people do it yet.",
+    "what_changes": "Regular office days with 65-minute commute each way, losing home-based routine"
+   }
+  },
+  "1": {
+   "S5": {
+    "pay": -9.0,
+    "feeling": -1.0,
+    "quote": "Two hours a day in the car for meetings I can take on Zoom at home is a real loss, and competitors aren't asking for it yet.",
+    "what_changes": "Must commute 57 minutes each way on set office days weekly."
+   }
+  },
+  "11": {
+   "S5": {
+    "pay": -4.0,
+    "feeling": -1.0,
+    "quote": "It's not awful since I live alone and the commute is short, but I'll lose my quiet focus days and some flexibility I've gotten used to.",
+    "what_changes": "Regular office days with 22-minute commutes each way instead of fully home"
+   }
+  },
+  "33": {
+   "S5": {
+    "pay": -7.0,
+    "feeling": -1.0,
+    "quote": "I've been doing fine from home for two years, so losing that flexibility and an hour-plus of my day on office days feels like a real step backward, even if hybrid is livable.",
+    "what_changes": "Must commute 35 min each way on set office days weekly"
+   }
+  },
+  "44": {
+   "S5": {
+    "pay": -4.0,
+    "feeling": -1.0,
+    "quote": "The twelve-minute commute makes it bearable, but I'd have to rearrange care for my parent and I'd lose the focus time I have at home.",
+    "what_changes": "Must be in office some days weekly; short commute, but elder care complicates."
+   }
+  },
+  "20": {
+   "S5": {
+    "pay": -5.0,
+    "feeling": -1.0,
+    "quote": "The commute is short so it's not awful, but I've built my routine around home and losing that flexibility feels like a small pay cut.",
+    "what_changes": "Back in the office several days a week, 38 minutes commuting daily"
+   }
+  },
+  "15": {
+   "S5": {
+    "pay": -4.0,
+    "feeling": -1.0,
+    "quote": "My commute is only ten minutes so it's not terrible, but I liked being home for my toddler and I don't love being told where to work.",
+    "what_changes": "Must be in office on set days; short commute, toddler logistics change."
+   }
+  },
+  "36": {
+   "S5": {
+    "pay": -12.0,
+    "feeling": -1.5,
+    "quote": "Three hours a day in transit for work I do just as well at home is basically a big pay cut, and I know I could get hired elsewhere without it.",
+    "what_changes": "Must commute 92 minutes each way on office days instead of working from home"
+   }
+  },
+  "37": {
+   "S5": {
+    "pay": -9.0,
+    "feeling": -1.0,
+    "quote": "Losing hours every office day to the commute for work I do fine from home is a real cost, and I'm annoyed we're first to require it.",
+    "what_changes": "Regular office days with 110-minute daily commute instead of working from home"
+   }
+  },
+  "19": {
+   "S5": {
+    "pay": -6.0,
+    "feeling": -1.0,
+    "quote": "I can live with a few days in, but losing the daily flexibility around my kid and adding an hour of commuting stings, and with few openings out there I'm not going to make a fuss.",
+    "what_changes": "Regular office days with 30-minute commutes each way; less home flexibility with toddler."
+   }
+  },
+  "29": {
+   "S5": {
+    "pay": -6.0,
+    "feeling": -1.0,
+    "quote": "It's not a disaster since I'm young and the commute's short, but I liked working from home and other big tech companies aren't making people come in yet.",
+    "what_changes": "Regular office days return, with a 46-minute daily commute and less home flexibility."
+   }
+  },
+  "10": {
+   "S5": {
+    "pay": -4.0,
+    "feeling": -1.0,
+    "quote": "A short commute makes it fine, but I liked choosing where I do my focused work, and I'd miss that flexibility.",
+    "what_changes": "Must be in office on set days; commute is only 14 minutes."
+   }
+  },
+  "30": {
+   "S5": {
+    "pay": -9.0,
+    "feeling": -1.0,
+    "quote": "Losing nearly two and a half hours on every office day is a real cost, though being around my team a few days might help me learn faster as a junior.",
+    "what_changes": "Must commute 73 minutes each way on set office days instead of working from home"
+   }
+  },
+  "40": {
+   "S5": {
+    "pay": -9.0,
+    "feeling": -1.5,
+    "quote": "Nearly three hours of commuting on office days for work I already do fine at home is a real hit, especially when other big tech companies aren't requiring it.",
+    "what_changes": "Commute 86 minutes each way on required office days, losing remote flexibility."
+   }
+  },
+  "22": {
+   "S5": {
+    "pay": -7.0,
+    "feeling": -1.0,
+    "quote": "I can make hybrid work, but losing the time with my kids and the commute hours is a real cost, and I don't have many other places to go.",
+    "what_changes": "Regular office days with 64-minute daily commute; less home flexibility with young kids"
+   }
+  },
+  "14": {
+   "S5": {
+    "pay": -9.0,
+    "feeling": -1.0,
+    "quote": "Losing a couple of hours a day to the commute for work I already do fine at home is a real cost, though living alone, I'd probably enjoy seeing people a bit more.",
+    "what_changes": "Regular office days with a 68-minute commute each way, instead of working from home."
+   }
+  },
+  "35": {
+   "S5": {
+    "pay": -9.0,
+    "feeling": -1.0,
+    "quote": "I've been fine working from home for two years, so being pulled back in with a toddler's daycare schedule to juggle is a real hit, even if hybrid is bearable.",
+    "what_changes": "Regular office days return: 31-minute commutes each way, less flexibility with my toddler."
+   }
+  },
+  "43": {
+   "S5": {
+    "pay": -9.0,
+    "feeling": -1.0,
+    "quote": "Two hours on the road on office days is a real chunk of my life, but I'm new, replaceable, and the job market is thin, so I'd just do it.",
+    "what_changes": "Regular office days with 2 hours of commuting each, instead of staying home."
+   }
+  },
+  "34": {
+   "S5": {
+    "pay": -5.0,
+    "feeling": -1.0,
+    "quote": "It's not a disaster since the commute is short, but I liked running my own day at home and I'm not thrilled about losing that.",
+    "what_changes": "Regular office days with a 22-minute commute each way, instead of fully home."
+   }
+  },
+  "16": {
+   "S5": {
+    "pay": -9.0,
+    "feeling": -1.0,
+    "quote": "Losing hours every office day to the commute for work I do fine from home is a real cost, and other big tech firms aren't asking for it.",
+    "what_changes": "Regular office days with 140-minute daily commute instead of working from home."
+   }
+  },
+  "18": {
+   "S5": {
+    "pay": -6.0,
+    "feeling": -1.0,
+    "quote": "It's not the end of the world, but I'll lose over an hour on every office day, and as a new hire I'm not really in a position to push back.",
+    "what_changes": "Regular office days with 70-minute daily commute instead of working from home"
+   }
+  },
+  "13": {
+   "S5": {
+    "pay": -7.0,
+    "feeling": -1.0,
+    "quote": "I've done great work from home for two years, so going back in feels like losing time with my kid for no reason, though a hybrid week is manageable.",
+    "what_changes": "Regular office days with 54-minute daily commute; less home flexibility around my child's school routine."
+   }
+  },
+  "8": {
+   "S5": {
+    "pay": -9.0,
+    "feeling": -1.0,
+    "quote": "Two or three days a week means almost two extra hours in the car each of those days, and school logistics get harder, though I can manage it and might get an exception.",
+    "what_changes": "Regular office days with 57-minute commutes each way, less home flexibility for school pickups"
+   }
+  },
+  "9": {
+   "S5": {
+    "pay": -4.0,
+    "feeling": -1.0,
+    "quote": "It's a bit annoying to lose my home routine, but the commute is short and I'm young and single, so I can live with it.",
+    "what_changes": "Regular office days each week instead of fully remote; short 16-minute commute."
+   }
+  },
+  "6": {
+   "S5": {
+    "pay": -6.0,
+    "feeling": -1.0,
+    "quote": "I'm not thrilled about losing my home days and the commute time, but I live alone so some office time with people might actually be okay.",
+    "what_changes": "Must commute to office several days weekly instead of working from home."
+   }
+  },
+  "41": {
+   "S5": {
+    "pay": -14.0,
+    "feeling": -1.5,
+    "quote": "Three hours a day in the car on office days, plus less time around for my parent, is a real cost, and I'd want an exception or a big reason for it.",
+    "what_changes": "Regular office days with a 99-minute each-way commute; less time for my elderly parent."
+   }
+  },
+  "28": {
+   "S5": {
+    "pay": -9.0,
+    "feeling": -1.5,
+    "quote": "I've done this job well from home for two years, and now I'm losing over an hour a day and toddler flexibility for no reason I can see, especially when nobody else is making people come back.",
+    "what_changes": "Regular office days with 62-minute daily commute; less flexibility around toddler care."
+   }
+  },
+  "21": {
+   "S5": {
+    "pay": -5.0,
+    "feeling": -1.0,
+    "quote": "It's not a disaster with a 24-minute commute, but I liked having those hours back and I'd rather have had the choice.",
+    "what_changes": "Must commute in regularly, hybrid default, losing fully remote flexibility"
+   }
+  },
+  "23": {
+   "S5": {
+    "pay": -14.0,
+    "feeling": -1.5,
+    "quote": "Three hours a day in the car on office days is time I'd otherwise spend with my kids, and I can't easily go elsewhere right now.",
+    "what_changes": "Regular office days with 89-minute commute each way, less time with kids"
+   }
+  },
+  "12": {
+   "S5": {
+    "pay": -12.0,
+    "feeling": -1.5,
+    "quote": "Two and a half hours a day in transit for work I do fine at home is a real hit, and nobody else is forcing it yet.",
+    "what_changes": "Regular office days with 75-minute commute each way, losing home-based weeks"
+   }
+  },
+  "7": {
+   "S5": {
+    "pay": -12.0,
+    "feeling": -1.0,
+    "quote": "Almost two and a half hours a week-day in transit just to sit on calls I'd take from my desk at home anyway, and nobody else in big tech is doing this yet.",
+    "what_changes": "Must commute 76 minutes each way on set office days, losing home days"
+   }
+  },
+  "39": {
+   "S5": {
+    "pay": -6.0,
+    "feeling": -1.0,
+    "quote": "It's not a disaster with a 22-minute commute, but I lose my flexibility and some focus time, and I'd rather not have it forced on me when competitors aren't doing it.",
+    "what_changes": "Must commute to the office a few days weekly instead of working from home."
+   }
+  }
+ },
+ "expected": 48
+}

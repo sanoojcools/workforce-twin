@@ -1,0 +1,348 @@
+{
+ "twin": "old",
+ "case": "S3",
+ "seed": 7,
+ "model": "claude-sonnet-5-5",
+ "effort": "low",
+ "via": "batch",
+ "version": "v2",
+ "answers": {
+  "21": {
+   "base": 6.0,
+   "policy": 11.0,
+   "feeling": -1.5,
+   "quote": "I'm two years short of the cutoff and they're taking almost half the value of what I've been counting on. It's infuriating, but with two little kids and a stable job I'm not walking out; I'll just stop thinking of the state as my forever employer.",
+   "top_factor": "Pension cut, stuck anyway"
+  },
+  "11": {
+   "base": 12.0,
+   "policy": 20.0,
+   "feeling": -1.0,
+   "quote": "It's a lousy deal, and it stings that the people with ten years in get to keep theirs while we take the hit. But I'm 28, retirement is a long way off, and my pay hasn't changed. With an 81-minute commute I was already half-looking at districts closer to home, so this just nudges me a bit further that way.",
+   "top_factor": "Pension cut, unfair to newer staff"
+  },
+  "2": {
+   "base": 12.0,
+   "policy": 18.0,
+   "feeling": -1.0,
+   "quote": "It's a lousy deal, and it stings that people with ten years in keep theirs while we take the hit. But I'm 27, retirement is a long way off, and I'm not walking away from a teaching job over it. Maybe I'll look at districts closer to home, though.",
+   "top_factor": "Pension cut, but far off"
+  },
+  "5": {
+   "base": 8.0,
+   "policy": 14.0,
+   "feeling": -1.0,
+   "quote": "It's a lousy deal, and it hits the people with under ten years while everyone past that line keeps theirs. But I've got two little kids, I need the paycheck and the health coverage, and finding a better job isn't easy, so I'm grumbling and staying put for now.",
+   "top_factor": "Pension cut, but need stability"
+  },
+  "12": {
+   "base": 6.0,
+   "policy": 13.0,
+   "feeling": -1.5,
+   "quote": "I'm furious they're changing the deal on those of us under ten years, but I've got my mom at home, a short commute and a steady job, so I'm not walking out tomorrow. I'll just keep my eyes open now and take a private-sector offer seriously if one comes along.",
+   "top_factor": "Pension cut for under-10-years"
+  },
+  "4": {
+   "base": 8.0,
+   "policy": 13.0,
+   "feeling": -1.0,
+   "quote": "It's a lousy deal, and it's frustrating that people with ten years in get off clean while we take the hit. But I've got a kid, I just started, and teaching jobs with a pension aren't easy to replace, so I'm probably staying and grumbling.",
+   "top_factor": "Unfair pension cut, but limited options"
+  },
+  "45": {
+   "base": 6.0,
+   "policy": 11.0,
+   "feeling": -1.0,
+   "quote": "Honestly it stinks, I'm six years in and the people four years ahead of me get grandfathered while I take a 43% hit. But I've got a toddler, a stable job, and at 45 starting over somewhere else isn't easy, so I'm grumbling and staying put for now.",
+   "top_factor": "Pension cut, but stuck"
+  },
+  "47": {
+   "base": 5.0,
+   "policy": 5.0,
+   "feeling": -1.0,
+   "quote": "I'm past the 10-year line so it doesn't hit me directly, but it's lousy for the newer people on my team, and I'm going to have a harder time keeping and hiring good staff. And if they did it once, who says they won't come back for the rest of us?",
+   "top_factor": "Unaffected, but worried about precedent"
+  },
+  "14": {
+   "base": 8.0,
+   "policy": 14.0,
+   "feeling": -1.5,
+   "quote": "It's frustrating that people with ten years in keep the old deal and those of us at six get hit with a 43% cut. But I'm 31, I like my school and my kids, and I'd have to start over somewhere else, so I'm mostly staying and grumbling.",
+   "top_factor": "Unfair pension cut, but few options"
+  },
+  "17": {
+   "base": 5.0,
+   "policy": 4.0,
+   "feeling": -1.0,
+   "quote": "I'm grandfathered, so it doesn't hit me directly, but it's lousy for the newer people on my team and it makes me wonder what they'll come after next. I'm not going anywhere, though, not with 14 years in.",
+   "top_factor": "Grandfathered, but distrust grows"
+  },
+  "36": {
+   "base": 5.0,
+   "policy": 9.0,
+   "feeling": -2,
+   "quote": "I'm six years in, four short of the cutoff, and they changed the deal on me and left the older guys alone. It's infuriating, but I've got two kids and a mortgage and nobody's hiring teachers at a better package, so I'm probably grinding it out and thinking harder about when I can get out.",
+   "top_factor": "Broken pension promise, few alternatives"
+  },
+  "7": {
+   "base": 15.0,
+   "policy": 20.0,
+   "feeling": -1.0,
+   "quote": "It's annoying, they're changing the deal on people like me while the 10-year folks keep theirs. But I'm 24, retirement is forever away, and I'm not walking away from a stable job over it right now.",
+   "top_factor": "Retirement far off, job stable"
+  },
+  "24": {
+   "base": 15.0,
+   "policy": 24.0,
+   "feeling": -1.0,
+   "quote": "It stinks that they're changing the deal on those of us who haven't hit ten years, but I've got two kids and I can't just walk away from a steady job. If something closer to home comes up, though, I'm not going to feel guilty about taking it.",
+   "top_factor": "Pension cut, long commute"
+  },
+  "40": {
+   "base": 5.0,
+   "policy": 6.0,
+   "feeling": -1.0,
+   "quote": "I'm past the 10-year line so it doesn't hit me, but it's lousy for the newer people and it makes me wonder what they'll come after next. I'm not going anywhere, I've got too much invested.",
+   "top_factor": "Exempt; pension locked in"
+  },
+  "9": {
+   "base": 12.0,
+   "policy": 20.0,
+   "feeling": -1.5,
+   "quote": "Seven years in, and they change the deal on those of us who aren't at ten yet. It's infuriating, but I've got a kid in school and my certification and seniority are here, so I'm not walking out tomorrow. If something closer to home opens up, though, I'll look harder.",
+   "top_factor": "Pension cut, unfair timing"
+  },
+  "35": {
+   "base": 12.0,
+   "policy": 18.0,
+   "feeling": -1.0,
+   "quote": "It's a lousy deal, moving the goalposts on those of us who aren't at ten years yet. But I'm two years in, a 76-minute commute is already a drag, and finding something better isn't easy, so I'll grumble and probably stay for now.",
+   "top_factor": "Pension cut for newer staff"
+  },
+  "30": {
+   "base": 12.0,
+   "policy": 18.0,
+   "feeling": -1.0,
+   "quote": "It stinks that they're changing the deal on those of us who just started, but I'm 26 and retirement feels a long way off. I'm not walking out of a job I'm good at over it, though I'll probably look around more than I would have.",
+   "top_factor": "Pension cut, but far off"
+  },
+  "23": {
+   "base": 6.0,
+   "policy": 14.0,
+   "feeling": -2,
+   "quote": "I'm one year short of the cutoff and they're cutting my future benefits by almost half while people a year ahead of me keep everything. It's infuriating, but I've got nine years in and a private-sector search is a big leap, so I'll be updating my resume while still showing up Monday.",
+   "top_factor": "Unfair 10-year cutoff, pension loss"
+  },
+  "33": {
+   "base": 8.0,
+   "policy": 16.0,
+   "feeling": -1.5,
+   "quote": "Honestly it stings, they changed the deal on those of us who haven't hit ten years, and my salary didn't move to make up for it. I'm not walking out tomorrow with my dad at home, but I'll be quietly looking at private jobs closer to home.",
+   "top_factor": "Pension cut, unfair to under-10s"
+  },
+  "26": {
+   "base": 15.0,
+   "policy": 27.0,
+   "feeling": -1.0,
+   "quote": "Honestly it's a slap in the face, they changed the deal on those of us who haven't hit ten years yet. I'm not walking out tomorrow, but with an 83-minute commute each way I'll be looking around a lot harder now.",
+   "top_factor": "Pension cut, long commute"
+  },
+  "44": {
+   "base": 4.0,
+   "policy": 4.0,
+   "feeling": -0.5,
+   "quote": "I'm past the ten-year line so I'm fine, but it's lousy for the newer people on my team, and I'll be the one dealing with the morale and the turnover. I'm not going anywhere, I'm not giving up fourteen years of pension.",
+   "top_factor": "Grandfathered, but team morale"
+  },
+  "0": {
+   "base": 25.0,
+   "policy": 31.0,
+   "feeling": -1.0,
+   "quote": "Honestly, retirement is so far away for me that it's not what I think about day to day, but it stinks that they changed the deal on people who just started. I'm already driving almost three hours a day with a toddler at home, so if something closer comes up I'll take it.",
+   "top_factor": "Long commute, distant pension"
+  },
+  "28": {
+   "base": 8.0,
+   "policy": 13.0,
+   "feeling": -1.0,
+   "quote": "It stinks that they changed the deal on those of us who haven't hit ten years, but I've got two little kids, a short commute and a steady job. Where else am I going to go that's better right now? I'll grumble and stay put for now.",
+   "top_factor": "Pension cut, but stable job"
+  },
+  "41": {
+   "base": 8.0,
+   "policy": 14.0,
+   "feeling": -1.0,
+   "quote": "It's a real kick in the teeth. I'm four years in, so I'm stuck on the wrong side of the line, but with a kid in school and a 47-year-old's job market I'm not walking away tomorrow. I'll grumble, keep my head down, and maybe look around a bit harder.",
+   "top_factor": "Pension cut, limited alternatives"
+  },
+  "16": {
+   "base": 12.0,
+   "policy": 20.0,
+   "feeling": -1.0,
+   "quote": "It's a real slap, they're changing the deal on those of us who aren't at ten years yet, and I'm six years in. But I've got my mom at home, a state job that's stable, and a 92-minute commute I'd love to ditch anyway, so I'm not walking out tomorrow, I'll just keep an eye out for something closer.",
+   "top_factor": "Pension cut, but need stability"
+  },
+  "43": {
+   "base": 7.0,
+   "policy": 13.0,
+   "feeling": -1.0,
+   "quote": "It's a lousy deal, changing the rules on those of us with under 10 years while the veterans stay protected. But I'm 48 with four years in, nobody's hiring a supervisor my age at the same level, so I'll grumble and keep my head down.",
+   "top_factor": "Pension cut, limited alternatives"
+  },
+  "1": {
+   "base": 12.0,
+   "policy": 17.0,
+   "feeling": -1.0,
+   "quote": "It's lousy that they changed the deal on those of us who aren't at ten years yet, but I've got two little kids and a 93-minute commute, so I'm not going to blow up my life over it. If a closer teaching job opens up, I'd take it a lot faster now.",
+   "top_factor": "Pension cut, but few options"
+  },
+  "38": {
+   "base": 8.0,
+   "policy": 15.0,
+   "feeling": -1.0,
+   "quote": "It's a real kick in the teeth that people with ten years are untouched and we get hit with a 43% cut. But my commute is easy, the job's solid, and private sector jobs for what I do aren't clearly better, so I'll gripe and keep an eye on openings.",
+   "top_factor": "Pension cut, unfair tiering"
+  },
+  "25": {
+   "base": 12.0,
+   "policy": 20.0,
+   "feeling": -1.0,
+   "quote": "It stinks that they're changing the deal on those of us who aren't at ten years yet, but I'm 25 and retirement is a long way off. The 95-minute commute is the bigger problem, and if a closer district opens up I'd look at it.",
+   "top_factor": "Commute outweighs pension cut"
+  },
+  "10": {
+   "base": 12.0,
+   "policy": 20.0,
+   "feeling": -1.0,
+   "quote": "It's a real kick in the teeth, since they're changing the deal on those of us who haven't hit ten years yet. But I can't just walk out, and the 79-minute commute was already wearing on me, so I'll start looking around more seriously and see what turns up.",
+   "top_factor": "Pension cut, commute already bad"
+  },
+  "19": {
+   "base": 8.0,
+   "policy": 7.0,
+   "feeling": -1.0,
+   "quote": "I'm past the 10-year line so it doesn't touch me, but it's rotten for the newer people on my team. It also shows that nothing about the pension is really guaranteed.",
+   "top_factor": "Protected by 12 years' tenure"
+  },
+  "13": {
+   "base": 6.0,
+   "policy": 11.0,
+   "feeling": -1.5,
+   "quote": "It's a real slap that people with 10+ years keep everything and those of us at six get cut by almost half. But I've got a toddler, a steady job and a decent commute, so I'm not walking out. I'll grumble and start saving more on my own, and maybe look around a bit more seriously.",
+   "top_factor": "Unfair pension cut, but stable job"
+  },
+  "32": {
+   "base": 8.0,
+   "policy": 14.0,
+   "feeling": -1.0,
+   "quote": "It's a real kick in the teeth. They changed the deal on those of us under ten years and left the people above us alone, and I'm not happy about it. But I've got my dad at home, a state job with a stable paycheck, and not many places that'd match it, so I'm grumbling and staying put for now. I might start looking around more seriously, though.",
+   "top_factor": "Broken pension promise, but few alternatives"
+  },
+  "34": {
+   "base": 6.0,
+   "policy": 11.0,
+   "feeling": -1.0,
+   "quote": "It's a lousy deal that the people with ten-plus years just get to keep theirs while the rest of us eat the cut. But I'm 38, six years in, and teaching jobs with a pension aren't easy to replace, so I'm griping, not packing.",
+   "top_factor": "Pension cut for newer staff"
+  },
+  "42": {
+   "base": 12.0,
+   "policy": 20.0,
+   "feeling": -1.0,
+   "quote": "It's a lousy deal and the people with ten-plus years get off scot-free, but I've got four years in and a 77-minute commute I'd be glad to shed anyway. I'll grumble and keep my eyes open, but I'm not walking out the door over it without a real offer.",
+   "top_factor": "Pension cut, no vesting yet"
+  },
+  "46": {
+   "base": 5.0,
+   "policy": 6.0,
+   "feeling": 0.0,
+   "quote": "I've got 12 years in, so this doesn't touch me, and I'm not going anywhere at 50 with a short commute and a solid job. I feel bad for the newer people, though. It's going to make hiring and keeping good younger staff harder for my team.",
+   "top_factor": "Grandfathered, unaffected by cuts"
+  },
+  "6": {
+   "base": 8.0,
+   "policy": 13.0,
+   "feeling": -1.0,
+   "quote": "It's frustrating that they changed the deal on those of us under ten years while the older teachers keep theirs. But I'm 24, retirement is a long way off, and I'm not going to quit over it right now. I'll keep teaching and keep an eye on other options.",
+   "top_factor": "Pension cut, but far off"
+  },
+  "29": {
+   "base": 8.0,
+   "policy": 14.0,
+   "feeling": -1.0,
+   "quote": "It's a slap in the face. They're cutting the pension for those of us with under 10 years while the veterans keep theirs, and the pension was part of why I took this job. Still, I've got a kid in school and a steady job, so I'm not walking out tomorrow, but I'll start looking around.",
+   "top_factor": "Pension cut for newer staff"
+  },
+  "8": {
+   "base": 12.0,
+   "policy": 20.0,
+   "feeling": -1.0,
+   "quote": "It's frustrating that people with 10+ years keep theirs while we get cut, but I'm not going to throw away a teaching job over a pension I won't see for 25 years. The 89-minute commute with a toddler is the bigger headache, and this just makes me more open if something closer comes up.",
+   "top_factor": "Pension cut, but commute dominates"
+  },
+  "31": {
+   "base": 25.0,
+   "policy": 32.0,
+   "feeling": -1.0,
+   "quote": "Honestly it stinks, but I'm 23 and retirement feels a million years away. I'm not walking away from a job I just started over it, though it does make me less sure I'll make a whole career here.",
+   "top_factor": "Retirement feels distant, still annoying"
+  },
+  "22": {
+   "base": 6.0,
+   "policy": 14.0,
+   "feeling": -1.5,
+   "quote": "I'm two years short of the cutoff and they're gutting what I've been counting on. I'm angry, but at 44 and living alone I can't just walk away from eight years in, and private-sector jobs for my level aren't guaranteed to be better. I'll keep my eyes open, though.",
+   "top_factor": "Pension cut, just short of 10 years"
+  },
+  "27": {
+   "base": 25.0,
+   "policy": 33.0,
+   "feeling": -1.0,
+   "quote": "It stinks that they're changing the deal on people who haven't hit ten years yet, but I'm 29 and retirement feels far off. My commute is what really wears on me, and this just makes the job a little less worth it.",
+   "top_factor": "Long commute, weaker pension"
+  },
+  "37": {
+   "base": 8.0,
+   "policy": 14.0,
+   "feeling": -1.0,
+   "quote": "It's a lousy deal, they changed the rules on those of us with under ten years and left the older folks alone. But I've got two kids, a steady job and health coverage, and I'm not walking away over it. I'll keep an eye on what's out there, though.",
+   "top_factor": "Pension cut, but stable job"
+  },
+  "3": {
+   "base": 15.0,
+   "policy": 20.0,
+   "feeling": -1.0,
+   "quote": "It's annoying that they're cutting the pension for those of us who haven't hit ten years, but I'm 27 and retirement feels a long way off. My 95-minute commute bothers me a lot more day to day, so if I leave it'll be because of that.",
+   "top_factor": "Pension cut, but distant"
+  },
+  "20": {
+   "base": 5.0,
+   "policy": 5.0,
+   "feeling": -1.0,
+   "quote": "I'm okay since I'm past ten years, but it's lousy for the newer people on my team, and I'm worried about who we can keep and hire. And if they did this once, who says they won't come back for the rest of us?",
+   "top_factor": "Exempt, but team morale"
+  },
+  "18": {
+   "base": 8.0,
+   "policy": 7.0,
+   "feeling": -1.0,
+   "quote": "I'm past the 10-year line so I'm fine, but it's lousy for the newer people, and it makes me wonder how long they'll leave our deal alone. I'm not going anywhere, I'm too far in to give up that pension.",
+   "top_factor": "Exempt; pension protected"
+  },
+  "39": {
+   "base": 5.0,
+   "policy": 9.0,
+   "feeling": -1.5,
+   "quote": "Eight years in, and they change the deal for those of us just short of ten while the senior folks keep theirs? That's a hit, but I've got a classroom, a short commute and a certification that doesn't travel easily, so I'm not walking out over it. I'll grumble and stay put.",
+   "top_factor": "Pension cut, but locked in"
+  },
+  "15": {
+   "base": 6.0,
+   "policy": 10.0,
+   "feeling": -1.5,
+   "quote": "It's a slap in the face that they'd change the deal on those of us under ten years, and I'm furious about it. But I'm eight years in, I like my school, and starting over somewhere else isn't simple, so I'll complain loudly and keep showing up.",
+   "top_factor": "Broken pension promise, but locked in"
+  }
+ },
+ "expected": 48
+}
