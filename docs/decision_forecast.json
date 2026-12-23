@@ -18,6 +18,8 @@
   "kind": "published",
   "how": "Central: median for global technology centres in Bengaluru, 2026 (AIM Research). Low: the same report's all-India median. High: median total pay reported by Bengaluru software engineers (Levels.fyi, December 2026), which leans to well-paid firms.",
   "url": "https://analyticsindiamag.com/ai-highlights/global-capability-centers-gccs-salary-trends-in-india-2026",
+  "hire_fee": "Agency fee in India: 8.33% to 15% of yearly pay plus 18% tax, so about 10% to 18%",
+  "hire_fee_url": "https://www.thehirehub.ai/blog/recruitment-agency-fees-india",
   "url2": "https://www.levels.fyi/t/software-engineer/locations/greater-bengaluru"
  },
  "replacement": {
@@ -198,6 +200,7 @@
     "trust": false,
     "label": "Don't trust the number here",
     "why": [
+     "the twin missed its targets on cases it had never seen, so the size and the range are not reliable",
      "the range includes no change at all, so even the direction is unsure"
     ]
    },
@@ -205,7 +208,22 @@
    "cost_range": [
     -0.6929652216521284,
     9.77815690966523
-   ]
+   ],
+   "planning": {
+    "change": [
+     -0.2497091849760954,
+     0.3905942499144802
+    ],
+    "extra_leavers": [
+     -107.12524035474492,
+     167.564933213312
+    ],
+    "cost_crore": [
+     -10.069772593346022,
+     15.751103722051328
+    ]
+   },
+   "regretted_extra": 10.199536942706434
   },
   "D4": {
    "change": 0.16264653446702915,
@@ -359,17 +377,32 @@
     }
    },
    "trust": {
-    "trust": true,
-    "label": "Trust the direction and rough size",
+    "trust": false,
+    "label": "Don't trust the number here",
     "why": [
-     "similar policies were checked against one randomised trial and one US study of office mandates, and the range is narrow enough to act on"
+     "the twin missed its targets on cases it had never seen, so the size and the range are not reliable"
     ]
    },
    "cost_crore": 6.558884148917418,
    "cost_range": [
     2.0932190783539264,
     19.645189156962825
-   ]
+   ],
+   "planning": {
+    "change": [
+     -0.15750518297825866,
+     0.48279825191231696
+    ],
+    "extra_leavers": [
+     -67.56972349767295,
+     207.12045007038395
+    ],
+    "cost_crore": [
+     -6.351554008781258,
+     19.469322306616093
+    ]
+   },
+   "regretted_extra": 23.90150313174794
   },
   "D5": {
    "change": 0.26854572551752565,
@@ -523,17 +556,32 @@
     }
    },
    "trust": {
-    "trust": true,
-    "label": "Trust the direction and rough size",
+    "trust": false,
+    "label": "Don't trust the number here",
     "why": [
-     "similar policies were checked against one randomised trial and one US study of office mandates, and the range is narrow enough to act on"
+     "the twin missed its targets on cases it had never seen, so the size and the range are not reliable"
     ]
    },
    "cost_crore": 10.829374927219739,
    "cost_range": [
     4.701751881645182,
     31.947169864154795
-   ]
+   ],
+   "planning": {
+    "change": [
+     -0.05160599192776216,
+     0.5886974429628135
+    ],
+    "extra_leavers": [
+     -22.138970537009964,
+     252.55120303104695
+    ],
+    "cost_crore": [
+     -2.0810632304789367,
+     23.739813084918413
+    ]
+   },
+   "regretted_extra": 40.29377830012313
   }
  },
  "blr_fixes": {
@@ -689,17 +737,32 @@
     }
    },
    "trust": {
-    "trust": true,
-    "label": "Trust the direction and rough size",
+    "trust": false,
+    "label": "Don't trust the number here",
     "why": [
-     "similar policies were checked against one randomised trial and one US study of office mandates, and the range is narrow enough to act on"
+     "the twin missed its targets on cases it had never seen, so the size and the range are not reliable"
     ]
    },
    "cost_crore": 3.475269837247831,
    "cost_range": [
     0.026381595294612977,
     10.60135348586308
-   ]
+   ],
+   "planning": {
+    "change": [
+     -0.2339723334933007,
+     0.4063311013972749
+    ],
+    "extra_leavers": [
+     -100.37413106862599,
+     174.31604249943092
+    ],
+    "cost_crore": [
+     -9.435168320450842,
+     16.385707994946507
+    ]
+   },
+   "regretted_extra": 12.578870975617836
   },
   "D3S": {
    "change": 0.030357586933619007,
@@ -856,6 +919,7 @@
     "trust": false,
     "label": "Don't trust the number here",
     "why": [
+     "the twin missed its targets on cases it had never seen, so the size and the range are not reliable",
      "the range includes no change at all, so even the direction is unsure"
     ]
    },
@@ -863,7 +927,22 @@
    "cost_range": [
     -2.1821532053238553,
     5.977098653510097
-   ]
+   ],
+   "planning": {
+    "change": [
+     -0.2897941305116688,
+     0.3505093043789068
+    ],
+    "extra_leavers": [
+     -124.3216819895059,
+     150.36849157855102
+    ],
+    "cost_crore": [
+     -11.686238107013555,
+     14.134638208383796
+    ]
+   },
+   "regretted_extra": 4.584131780665398
   },
   "D3E": {
    "change": 0.062128135603732204,
@@ -1020,6 +1099,7 @@
     "trust": false,
     "label": "Don't trust the number here",
     "why": [
+     "the twin missed its targets on cases it had never seen, so the size and the range are not reliable",
      "the range includes no change at all, so even the direction is unsure"
     ]
    },
@@ -1027,7 +1107,22 @@
    "cost_range": [
     -0.7647585592597119,
     8.78460517283797
-   ]
+   ],
+   "planning": {
+    "change": [
+     -0.2580235818415556,
+     0.38227985304902
+    ],
+    "extra_leavers": [
+     -110.69211661002734,
+     163.99805695802957
+    ],
+    "cost_crore": [
+     -10.40505896134257,
+     15.415817354054779
+    ]
+   },
+   "regretted_extra": 3.3863577795130726
   },
   "D3H": {
    "change": 0.038049910345913984,
@@ -1184,6 +1279,7 @@
     "trust": false,
     "label": "Don't trust the number here",
     "why": [
+     "the twin missed its targets on cases it had never seen, so the size and the range are not reliable",
      "the range includes no change at all, so even the direction is unsure"
     ]
    },
@@ -1191,7 +1287,22 @@
    "cost_range": [
     -1.782140109658471,
     6.608116159953792
-   ]
+   ],
+   "planning": {
+    "change": [
+     -0.2821018070993738,
+     0.3582016277912018
+    ],
+    "extra_leavers": [
+     -121.02167524563136,
+     153.66849832242553
+    ],
+    "cost_crore": [
+     -11.376037473089347,
+     14.444838842308
+    ]
+   },
+   "regretted_extra": 5.318700285590583
   },
   "D5": {
    "change": 0.27026713079661047,
@@ -1345,17 +1456,32 @@
     }
    },
    "trust": {
-    "trust": true,
-    "label": "Trust the direction and rough size",
+    "trust": false,
+    "label": "Don't trust the number here",
     "why": [
-     "similar policies were checked against one randomised trial and one US study of office mandates, and the range is narrow enough to act on"
+     "the twin missed its targets on cases it had never seen, so the size and the range are not reliable"
     ]
    },
    "cost_crore": 10.898792316504112,
    "cost_range": [
     4.642523969276981,
     29.857923865384006
-   ]
+   ],
+   "planning": {
+    "change": [
+     -0.04988458664867734,
+     0.5904188482418983
+    ],
+    "extra_leavers": [
+     -21.400487672282576,
+     253.28968589577434
+    ],
+    "cost_crore": [
+     -2.011645841194562,
+     23.80923047420279
+    ]
+   },
+   "regretted_extra": 39.2473081824661
   },
   "D5S": {
    "change": 0.13325117837940503,
@@ -1509,17 +1635,32 @@
     }
    },
    "trust": {
-    "trust": true,
-    "label": "Trust the direction and rough size",
+    "trust": false,
+    "label": "Don't trust the number here",
     "why": [
-     "similar policies were checked against one randomised trial and one US study of office mandates, and the range is narrow enough to act on"
+     "the twin missed its targets on cases it had never seen, so the size and the range are not reliable"
     ]
    },
    "cost_crore": 5.373487019327887,
    "cost_range": [
     1.4086133579639135,
     15.079973135366924
-   ]
+   ],
+   "planning": {
+    "change": [
+     -0.18690053906588278,
+     0.45340289582469284
+    ],
+    "extra_leavers": [
+     -80.1803312592637,
+     194.5098423087932
+    ],
+    "cost_crore": [
+     -7.536951138370787,
+     18.28392517702656
+    ]
+   },
+   "regretted_extra": 19.44527098635733
   },
   "D5E": {
    "change": 0.18985624675558044,
@@ -1673,17 +1814,32 @@
     }
    },
    "trust": {
-    "trust": true,
-    "label": "Trust the direction and rough size",
+    "trust": false,
+    "label": "Don't trust the number here",
     "why": [
-     "similar policies were checked against one randomised trial and one US study of office mandates, and the range is narrow enough to act on"
+     "the twin missed its targets on cases it had never seen, so the size and the range are not reliable"
     ]
    },
    "cost_crore": 7.656143006665536,
    "cost_range": [
     2.8031264766576105,
     21.984999864181322
-   ]
+   ],
+   "planning": {
+    "change": [
+     -0.13029547068970737,
+     0.5100079642008682
+    ],
+    "extra_leavers": [
+     -55.89675692588445,
+     218.79341664217245
+    ],
+    "cost_crore": [
+     -5.254295151033139,
+     20.56658116436421
+    ]
+   },
+   "regretted_extra": 10.622324342131757
   },
   "D5H": {
    "change": 0.1333598923676529,
@@ -1837,17 +1993,32 @@
     }
    },
    "trust": {
-    "trust": true,
-    "label": "Trust the direction and rough size",
+    "trust": false,
+    "label": "Don't trust the number here",
     "why": [
-     "similar policies were checked against one randomised trial and one US study of office mandates, and the range is narrow enough to act on"
+     "the twin missed its targets on cases it had never seen, so the size and the range are not reliable"
     ]
    },
    "cost_crore": 5.377871019617969,
    "cost_range": [
     1.3888748698977214,
     15.319616233623064
-   ]
+   ],
+   "planning": {
+    "change": [
+     -0.18679182507763492,
+     0.4535116098129407
+    ],
+    "extra_leavers": [
+     -80.13369295830537,
+     194.55648060975153
+    ],
+    "cost_crore": [
+     -7.532567138080705,
+     18.288309177316645
+    ]
+   },
+   "regretted_extra": 18.50583633256935
   }
  }
 }

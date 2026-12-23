@@ -116,6 +116,12 @@ class Drafts(unittest.TestCase):
         t = rebuilt.forecast(c, fake_runs(c, -6), LEARNED)["A"]["trust"]
         self.assertFalse(t["trust"]); self.assertTrue(t["why"])
 
+    def test_nothing_is_trusted_after_a_failed_test(self):
+        c = OLD["rto_sp500"]
+        self.assertFalse(rebuilt.forecast(c, fake_runs(c, -6), LEARNED)["A"]["trust"]["trust"])
+        with mock.patch.object(rebuilt, "PASSED_UNSEEN_TEST", True):
+            self.assertNotIn("missed its targets", " ".join(rebuilt.forecast(c, fake_runs(c, -6), LEARNED)["A"]["trust"]["why"]))
+
 
 class Money(unittest.TestCase):
     def test_batch_is_refused_before_it_is_sent(self):

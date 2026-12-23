@@ -1,0 +1,57 @@
+{
+ "S1": {
+  "change": 0.9667,
+  "recognised": false,
+  "note": "+2.9 points on 3.0% every two weeks"
+ },
+ "S2": {
+  "change": -0.1667,
+  "recognised": false,
+  "note": "-0.6 points on 3.6% a week; not statistically different from zero. High performers left more: +1.4 points a week per step up in past performance"
+ },
+ "S3": {
+  "change": 0.1185,
+  "recognised": false,
+  "note": "+2.37 points on 20% over four years"
+ },
+ "S4a": {
+  "change": 0.3287,
+  "recognised": false,
+  "note": "+7.89 points on 24% over three years; +4.24 points in the first year"
+ },
+ "S4b": {
+  "change": 0.4417,
+  "recognised": false,
+  "note": "+10.6 points on 24% over three years; +5.36 points in the first year"
+ },
+ "S5": {
+  "change": -0.7742,
+  "recognised": true,
+  "note": "-1.2 points on 1.55% a month, as sealed; not statistically different from zero. The raw rates in the same table move by about -0.02 points"
+ },
+ "S6b": {
+  "change": -0.4333,
+  "recognised": false,
+  "note": "8.5% a month against 15.0% fully onsite; comparison between groups, not an experiment"
+ },
+ "S6c": {
+  "change": -0.48,
+  "recognised": false,
+  "note": "7.8% a month against 15.0% fully onsite; comparison between groups, not an experiment"
+ },
+ "S6d": {
+  "change": -0.14,
+  "recognised": false,
+  "note": "12.9% a month against 15.0% fully onsite; comparison between groups, not an experiment"
+ },
+ "S6e": {
+  "change": 0.58,
+  "recognised": false,
+  "note": "23.7% a month against 15.0% fully onsite; comparison between groups, not an experiment"
+ },
+ "S6f": {
+  "change": 1.68,
+  "recognised": false,
+  "note": "40.2% a month against 15.0% fully onsite; comparison between groups, not an experiment"
+ }
+}

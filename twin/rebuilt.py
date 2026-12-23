@@ -311,9 +311,16 @@ def forecast(case, runs, learned, recognised=None, draws=DRAWS):
 TESTED = {"office_days": "one randomised trial and one US study of office mandates", "hours": "one UK pilot with no control group"}
 
 
+# Added after the unseen test (docs/RESULTS.md). It can only make the flag more cautious; no forecast changed.
+# Six unseen forecasts passed the rules below and were marked "trust". Three of the six had the wrong direction.
+PASSED_UNSEEN_TEST = False
+
+
 def trust(case, res, recognised=None):
     """A plain flag, set by fixed rules rather than by the model."""
     why, (lo, hi) = [], res["range"]
+    if not PASSED_UNSEEN_TEST:
+        why.append("the twin missed its targets on cases it had never seen, so the size and the range are not reliable")
     fam = case.get("family")
     if fam not in TESTED:
         why.append("this kind of policy was never checked against a real outcome while the twin was built")

@@ -5,8 +5,9 @@
 Cost = extra leavers x average yearly pay x replacement cost as a share of pay. All three are uncertain, so the range
 is simulated: leavers from the twin's own range, the other two drawn between their cited low and high.
 """
-import json, random
+import json, math, random
 from pathlib import Path
+from statistics import median
 from . import rebuilt, sources
 from .batch import load_new
 from .holdout import learned_all
@@ -19,6 +20,8 @@ PAY = {"low": 18.4, "central": 23.5, "high": 36.8, "kind": "published",
                "all-India median. High: median total pay reported by Bengaluru software engineers (Levels.fyi, December 2026), "
                "which leans to well-paid firms."),
        "url": "https://analyticsindiamag.com/ai-highlights/global-capability-centers-gccs-salary-trends-in-india-2026",
+       "hire_fee": "Agency fee in India: 8.33% to 15% of yearly pay plus 18% tax, so about 10% to 18%",
+       "hire_fee_url": "https://www.thehirehub.ai/blog/recruitment-agency-fees-india",
        "url2": "https://www.levels.fyi/t/software-engineer/locations/greater-bengaluru"}
 
 
@@ -36,14 +39,43 @@ def cost_crore(leavers, leaver_range, draws=20000):
     return [out[int(q * draws)] for q in (0.1, 0.9)], leavers * PAY["central"] * r["central"] / 100
 
 
+def regretted(case, runs, learned):
+    """Extra leavers among high performers and people in critical roles together."""
+    e = tuple(math.exp(learned[k]["mu"]) for k in ("gain", "loss"))
+    base, keep, out = sources.BASE_RATES[case["base"]]["rate"][1], (lambda p: p["high"] or p["critical"]), {}
+    ready = [(r["people"], rebuilt.make_monotonic(case, r["answers"])[0]) for r in runs]
+    for o in rebuilt.options_of(case):
+        each = []
+        for ps, ans in ready:
+            st = rebuilt.start_rates(case, ps, base)
+            before = case["employees"] * sum(p["weight"] * s for p, s in zip(ps, st) if keep(p))
+            each.append(before * rebuilt.change(ps, st, [a[o["id"]]["pay"] for a in ans], e, keep=keep))
+        out[o["id"]] = median(each)
+    return out
+
+
+def planning(o, miss):
+    """The forecast give or take the typical miss on the unseen cases. Wider than the twin's own range, which failed."""
+    r, per = sources.REPLACEMENT, PAY["central"] * sources.REPLACEMENT["central"] / 100
+    lo, hi = o["change"] - miss, o["change"] + miss
+    n = o["leavers_before"]
+    return {"change": [lo, hi], "extra_leavers": [n * lo, n * hi], "cost_crore": [n * lo * per, n * hi * per]}
+
+
 def main():
     learned, res = learned_all(), {"learned": None, "pay": PAY, "replacement": sources.REPLACEMENT, "base": sources.BASE_RATES["blr_tech_centre"]}
     res["learned"] = learned
+    score = OUT.parent / "score_unseen.json"
+    miss = json.loads(score.read_text())["all"]["new"]["median_error"] / 100 if score.exists() else None
     for cid, case in DECISION.items():
         f = rebuilt.forecast(case, load_new(cid), learned)
         for o in f.values():
             rng, mid = cost_crore(o["extra_leavers"], o["extra_range"])
             o["cost_crore"], o["cost_range"] = mid, rng
+            if miss is not None:
+                o["planning"] = planning(o, miss)
+        for k, x in regretted(case, load_new(cid), learned).items():
+            f[k]["regretted_extra"] = x
         res[cid] = f
     OUT.write_text(json.dumps(res, indent=1), encoding="utf-8")
     for cid in DECISION:
