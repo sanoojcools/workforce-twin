@@ -48,14 +48,16 @@ class Ledger:
             raise BudgetExceeded(f"Budget of ${self.budget:.2f} reached (spent ${self.total():.4f}). "
                                  "Raise WT_BUDGET_USD to continue.")
 
-    def record(self, *, session, role, model, effort, usage, latency_s):
+    def record(self, *, session, role, model, effort, usage, latency_s, discount=1.0):
         u = {"input": getattr(usage, "input_tokens", 0) or 0,
              "output": getattr(usage, "output_tokens", 0) or 0,
              "cache_read": getattr(usage, "cache_read_input_tokens", 0) or 0,
              "cache_write": getattr(usage, "cache_creation_input_tokens", 0) or 0}
         row = {"ts": time.strftime("%Y-%m-%dT%H:%M:%S"), "session": session, "role": role, "model": model,
                "effort": effort, **u, "latency_s": round(latency_s, 2),
-               "usd": round(cost(model, u["input"], u["output"], u["cache_read"], u["cache_write"]), 6)}
+               "usd": round(cost(model, u["input"], u["output"], u["cache_read"], u["cache_write"]) * discount, 6)}
+        if discount != 1.0:
+            row["discount"] = discount  # batch calls are half price
         with self.lock:
             self.rows.append(row)
             self.path.parent.mkdir(exist_ok=True)
