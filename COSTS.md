@@ -39,3 +39,15 @@ First live runs, 2026-11-11 (33 runs, $2.99 in total including the Haiku experim
 
 Sonnet costs about 4x more per run and cut the average backtest miss from 72 to 29 points, so it is the
 default. At $0.17 a run, the $5 cap covers about 30 runs.
+
+## The rebuild, 23 December 2026
+
+New spend was $6.16 (total $9.15 of the $15 cap). All voices ran on Sonnet 5.5 at batch price, with no Opus briefing.
+
+| What | Cost |
+| --- | --- |
+| Old twin: baseline rerun and unseen cases | $2.77 |
+| New twin: old studies, unseen cases, Bengaluru | $3.28 |
+| Does the model recognise the studies? | $0.11 |
+
+One ledger line was damaged when two processes wrote at once. It was replaced by a flagged average, about a tenth of a cent.

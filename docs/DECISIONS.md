@@ -75,3 +75,15 @@ picked after seeing which design failed. For the office mandate the held-out for
 no other old study is a takeaway. The unseen cases are the real test.
 
 **Frozen here.** Nothing in `rebuilt.py` or `sources.py` that affects a forecast changes after this commit.
+
+## After the freeze
+
+| # | Chosen | Rejected | Why |
+| --- | --- | --- | --- |
+| 21 | Both twins get job titles that fit each unseen case | Leaving the old twin's fixed office titles | A teacher introduced as a software engineer would have handicapped the old twin |
+| 22 | S5 is scored on the sealed figure | Switching to the raw figures after seeing them | The rule was committed. The other reading is shown beside it and changes no verdict |
+| 23 | After the test, the trust flag says "don't trust" for everything | Leaving it as it was | It marked six forecasts "trust" and three had the wrong direction. This only adds caution; no forecast changed |
+| 24 | The memo plans with the forecast plus or minus the typical unseen miss | The twin's own range | Its own range held the truth 1 time in 11 |
+| 25 | Median pay Rs 23.5 lakh, from 18.4 to 36.8 | The Rs 14 lakh vendor figure | A 2026 report gives a Bengaluru figure for technology centres |
+| 26 | The page leaves S5 out of the visitor's own score | Scoring it | Its true value is too uncertain to judge a guess. The committed test still includes it |
+| 27 | The page asks for one guess per study, six in all | Eleven guesses | Two minutes. All eleven are listed on the page |

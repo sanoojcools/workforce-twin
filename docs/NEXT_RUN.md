@@ -1,3 +1,5 @@
+> **Done on 23 December 2026.** Every step below was finished the same day. Kept as a record. The outcome is in `RESULTS.md`.
+
 # Picking this up: the live half
 
 **Status, 23 December 2026.** Done: target, audit, scoring rules, sources, rebuilt code, tests. Not done: anything that

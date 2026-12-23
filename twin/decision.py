@@ -59,7 +59,8 @@ def planning(o, miss):
     r, per = sources.REPLACEMENT, PAY["central"] * sources.REPLACEMENT["central"] / 100
     lo, hi = o["change"] - miss, o["change"] + miss
     n = o["leavers_before"]
-    return {"change": [lo, hi], "extra_leavers": [n * lo, n * hi], "cost_crore": [n * lo * per, n * hi * per]}
+    top = PAY["high"] * r["high"] / 100               # if pay and replacement cost both come in high as well
+    return {"cost_if_all_high": n * hi * top, "change": [lo, hi], "extra_leavers": [n * lo, n * hi], "cost_crore": [n * lo * per, n * hi * per]}
 
 
 def main():

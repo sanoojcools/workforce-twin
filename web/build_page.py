@@ -16,7 +16,7 @@ CASES = [  # study, scored variant the visitor guesses, title, story, lesson
     ("S4", "S4b", "Your colleagues are laid off", "A Swedish workplace of about 275 people lays off a large share of its staff, more than one in ten. You keep your job on the same pay. We follow those who stayed for three years.",
      "Many survivors left too, mostly for new jobs. After small layoffs the figure was 133."),
     ("S5", "S5", "Back to the office", "In spring 2022, a very large US technology company ends two years of remote work. Coming in regularly becomes the default. Its rivals have not done this yet.",
-     "Be careful with this one. The study's estimate is a big drop, but it is so uncertain that the authors call it \"no large change\". The raw numbers barely moved, so a guess near 100 was a fair one. What did change was who left: more senior people."),
+     "The authors themselves read this as \"no large change\", so a guess near 100 was a fair one. This case is left out of your score. What did change was who left: more senior people."),
     ("S6", "S6f", "Never in the office", "A very large Chinese education company has staff on every pattern, from no home days to five. Compare people who work from home all five days with people who are always in the office.",
      "Fully remote staff left most. Staff with one or two home days left least, at 57 and 52. These groups may differ in other ways, so this is a comparison, not proof."),
 ]
@@ -46,17 +46,17 @@ def main():
     days, fixes, s, v = dec["blr_days"], dec["blr_fixes"], score["all"], score["verdicts"]
     share = lambda d, n: f"{100 * days[d]['segments'][n]['extra_leavers'] / days[d]['segments'][n]['people']:.1f}"
     segs = [("Top performers", "High performers"), ("Everyone else", "Everyone else (performance)"), ("Hard-to-replace roles", "Critical roles"),
-            ("Other roles", "Other roles"), ("People with strong outside options", "Strong outside options"),
-            ("People with few outside options", "Weak outside options"), ("Product engineers", "Product engineers"),
+            ("Other roles", "Other roles"), ("People who could easily get another job", "Strong outside options"),
+            ("People with few openings elsewhere", "Weak outside options"), ("Product engineers", "Product engineers"),
             ("Data and AI", "Data and AI"), ("Support functions", "Support functions")]
     data = {
         "cases": [{"id": i, "title": t, "story": st, "lesson": le, **view(rows[vid])} for i, vid, t, st, le in CASES],
         "all": [{"label": LABELS[k], **view(r)} for k, r in rows.items()], "score": s, "cites": CITES,
         "days": {n: {"extra": round(o["extra_leavers"]), "cost": o["cost_crore"], "range": [round(x) for x in o["extra_range"]],
-                     "plan": [round(x) for x in o["planning"]["extra_leavers"]], "plancost": o["planning"]["cost_crore"]}
+                     "plan": [round(x) for x in o["planning"]["extra_leavers"]], "plancost": o["planning"]["cost_crore"], "worst": o["planning"]["cost_if_all_high"]}
                  for n, o in ((3, days["D3"]), (4, days["D4"]), (5, days["D5"]))},
         "segs": [[a, share("D3", b), share("D5", b)] for a, b in segs],
-        "fixes": [[t, *(f"about {round(fixes[d + k]['regretted_extra'])}" for d in ("D3", "D5"))] for t, k in FIX],
+        "fixes": [[t, *(f"{round(fixes[d + k]['regretted_extra'])} of {round(fixes[d + k]['extra_leavers'])}" for d in ("D3", "D5"))] for t, k in FIX],
         "targets": [
             ["Halve the old AI's typical miss", f"From {s['old']['median_error']:.0f} to {s['new']['median_error']:.0f}, about a third", v["a_halve_median_error"]],
             ["Beat the rule of thumb and \"nothing changes\"", "Lost to the rule. Split with \"nothing changes\"", v["b_beat_rule_and_nothing"]],

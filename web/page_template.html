@@ -50,7 +50,7 @@ ul{margin:0;padding-left:20px} li+li{margin-top:7px} [hidden]{display:none!impor
 <main>
 <header class="stack">
   <h1>A company changes a rule. How many more people quit?</h1>
-  <p>I built an AI that tries to answer that before the rule is announced. A one-line rule of thumb beat it. So I had it torn apart, rebuilt, and tested on six real cases it had never seen.</p>
+  <p>I built an AI that tries to answer that before the rule is announced. A one-line rule of thumb beat it. So I had it torn apart, rebuilt, and tested on six real cases kept out of the rebuild.</p>
   <p><strong>Take the same test first.</strong> It takes about a minute. Then see how you did against the AI.</p>
   <div class="row"><button id="start">Start guessing</button><button class="quiet" id="skip">Skip to the answers</button></div>
 </header>
@@ -70,8 +70,9 @@ ul{margin:0;padding-left:20px} li+li{margin-top:7px} [hidden]{display:none!impor
 <section id="decision">
   <h2>The decision: five office days, or three?</h2>
   <p>A technology centre in Bengaluru has 3,000 people. The CEO wants everyone in five days a week from next quarter (Draft A). The head of HR proposes three days, fixed for each team (Draft B). The CFO asks what each will cost.</p>
-  <div class="answer stack"><p class="verdict"><strong>Choose three fixed team days. Do not announce five.</strong></p>
-  <p>The best estimate is that five days loses about 85 more people a year than three, and costs about ₹8 crore more. Trust the order more than the size.</p></div>
+  <div class="answer stack"><p class="verdict"><strong>Do not announce five days. Pilot three fixed team days in a few teams first.</strong></p>
+  <p>The best estimate is that five days loses about 85 more people a year than three, and costs about ₹8 crore more. The case for three rests mainly on a real trial in Shanghai, not on this AI.</p>
+  <p>Is three better than today's two? Nobody knows yet. The AI expects two days to lose the fewest people. A real Chinese comparison found the opposite. So pilot it, and keep today's arrangement elsewhere until the results are in.</p></div>
 
   <div class="card stack">
     <label for="days"><strong>Try it: office days a week</strong></label>
@@ -85,19 +86,20 @@ ul{margin:0;padding-left:20px} li+li{margin-top:7px} [hidden]{display:none!impor
   <div class="scroll" id="segs"></div>
   <p class="small mut">The AI failed its one real test on <em>who</em> leaves, so treat this table as a question to check, not a finding.</p>
 
-  <h3>Three ways to keep the people you would regret losing</h3>
+  <h3>Three ways to keep the people you most want to keep</h3>
   <div class="scroll" id="fixes"></div>
-  <p class="small mut">These are extra leavers among top performers and hard-to-replace roles. I found no outside study that measured any of the three directly, so the real effect is unknown. Shuttle cost is not included.</p>
+  <p class="small mut">"13 of 37" means 37 extra leavers in all, 13 of them top performers or in hard-to-replace roles. These come from a separate run, so "nothing" differs a little from the slider. Exceptions help partly by design, because those people simply keep today's arrangement. I found no outside study that measured any of the three directly, so the real effect is unknown. Shuttle cost is not included.</p>
 
   <h3>Why three days, if the AI is shaky?</h3>
-  <p>Because real cases point the same way. In a randomised trial in Shanghai, going from five office days to three cut leaving by a third. In the US, leaving rose about 14% after office mandates. In a Chinese comparison, leaving was lowest at three or four office days.</p>
+  <p>The best evidence points this way, but not all of it. In a randomised trial in Shanghai, going from five office days to three cut leaving by a third. A Chinese comparison also found less leaving at three days than at five, though its groups may differ. US evidence is mixed: one study found leaving up about 14% after office mandates, another found no clear change. Neither compares three days with five.</p>
+  <p>The AI agrees, but it ranked other office patterns wrongly. The one-line rule that beat it sees no difference between the two drafts.</p>
   <div class="two">
-    <div class="card stack"><h3>What would change this advice</h3><ul><li>Badge data showing people already come in four days.</li><li>Proof that five days earns more than about ₹8 crore a year. I have not estimated any gain in output.</li><li>A pilot. Try three days in a few teams for a quarter. That beats any forecast here.</li></ul></div>
+    <div class="card stack"><h3>What would change this advice</h3><ul><li>Proof that five days adds output worth about 1.1% of the pay bill (₹8 crore of about ₹705 crore). If replacing someone costs 21% to 75% of a year's pay, that is 0.6% to 2.1%. I have no evidence either way.</li><li>Badge data changes the cost, not the order. If people already come in four days, five days adds about 45 leavers, not 115.</li><li>A pilot. Try three days in a few teams for a quarter. Measure teamwork, output and who asks for exceptions. Resignations will be too few to judge, unless the effect is very large.</li></ul></div>
     <div class="card stack"><h3>Where not to trust it here</h3><ul><li>The exact number of leavers or rupees.</li><li>The split by team or performance.</li><li>Anything beyond 12 months, or that depends on rival offers or how the news is told.</li></ul></div>
   </div>
   <details class="card"><summary>How the rupees were worked out</summary>
-    <p>Extra leavers × average pay × the cost of replacing one person. Pay is ₹23.5 lakh a year, tested from 18.4 to 36.8. Replacing someone costs 40% of a year's pay, about ₹9.4 lakh, tested from 21% to 75%. The hiring agency's fee and tax take 10% to 18% of pay. The rest is work lost while the seat is empty and the new person learns.</p>
-    <p class="small">Sources: <a href="https://zinnov.com/global-talent/high-performer-attrition-gcc-india-2026-zinnov-blog/">14.3% of Bengaluru engineering staff leave a year</a>, <a href="https://analyticsindiamag.com/ai-highlights/global-capability-centers-gccs-salary-trends-in-india-2026">average pay</a>, <a href="https://www.levels.fyi/t/software-engineer/locations/greater-bengaluru">high pay</a>, <a href="https://equitablegrowth.org/wp-content/uploads/2020/12/122120-turnover-costs-ib.pdf">replacement cost</a>, <a href="https://stratedgeglobal.com/understanding-the-true-cost-of-employment-in-india/">Indian estimate</a>, <a href="https://www.thehirehub.ai/blog/recruitment-agency-fees-india">agency fees</a>. The shares of top performers (20%), hard-to-replace roles (15%) and people with strong outside options (30%) are assumptions.</p>
+    <p>Extra leavers × typical pay × the cost of replacing one person. Typical (median) pay is ₹23.5 lakh a year, tested from 18.4 to 36.8. Replacing someone costs 40% of a year's pay, about ₹9.4 lakh, tested from 21% to 75%. The hiring agency's fee and tax take 10% to 18% of pay. The rest is work lost while the seat is empty and the new person learns.</p>
+    <p class="small">Sources: <a href="https://zinnov.com/global-talent/high-performer-attrition-gcc-india-2026-zinnov-blog/">14.3% of Bengaluru engineering staff leave a year</a>, <a href="https://analyticsindiamag.com/ai-highlights/global-capability-centers-gccs-salary-trends-in-india-2026">typical pay</a>, <a href="https://www.levels.fyi/t/software-engineer/locations/greater-bengaluru">high pay</a>, <a href="https://equitablegrowth.org/wp-content/uploads/2020/12/122120-turnover-costs-ib.pdf">replacement cost</a>, <a href="https://stratedgeglobal.com/understanding-the-true-cost-of-employment-in-india/">an Indian vendor's estimate (weaker evidence)</a>, <a href="https://www.thehirehub.ai/blog/recruitment-agency-fees-india">agency fees</a>. The shares of top performers (20%), hard-to-replace roles (15%) and people who could easily get another job (30%) are assumptions.</p>
   </details>
 </section>
 
@@ -118,7 +120,7 @@ ul{margin:0;padding-left:20px} li+li{margin-top:7px} [hidden]{display:none!impor
   <h3>When to use it</h3>
   <div class="scroll"><table><tr><th>Reasonable</th><th>Not yet</th></tr>
   <tr><td>Listing what each group stands to lose</td><td>Setting a budget or a hiring plan</td></tr>
-  <tr><td>Comparing two versions of an office policy, next to real evidence</td><td>Pay cuts, layoffs or fully remote work</td></tr>
+  <tr><td>A second opinion on two versions of an office policy, beside real evidence</td><td>Pay cuts, layoffs or fully remote work</td></tr>
   <tr><td>Choosing what to test in a pilot</td><td>Deciding who is a flight risk</td></tr></table></div>
   <p class="small mut">All forecasts were saved before the real answers were unlocked, and nothing was adjusted afterwards. In one case the AI guessed which company it was. Leaving that case out changes none of the four results.</p>
   <details class="card"><summary>The six studies</summary><div id="cites" class="stack small"></div></details>
@@ -131,7 +133,7 @@ const $=s=>document.querySelector(s), el=(t,c,h)=>{const e=document.createElemen
 const MAX=300, pos=v=>Math.max(0,Math.min(100,v/MAX*100));
 const guesses={}; let at=0;
 function chart(c,you){
-  const rows=[["truth","What happened",c.truth]];
+  const est=c.id=="S5",rows=[["truth",est?"Study's estimate":"What happened",c.truth]];
   if(you!=null)rows.push(["you","You",you]);
   rows.push(["old","Old AI",c.old],["new","New AI",c.new],["rule","Rule of thumb",c.rule],["none","Nothing changes",100]);
   const g=el("div","chart");
@@ -139,7 +141,7 @@ function chart(c,you){
     const bar=k=="new"?`<span class="bar" style="left:${pos(c.range[0])}%;width:${pos(c.range[1])-pos(c.range[0])}%" title="Its range: ${c.range[0]} to ${c.range[1]}"></span>`:"";
     g.append(el("div","lab r-"+k,l),el("div","track r-"+k,`<span class="base" style="left:${pos(100)}%"></span><span class="tl" style="left:${pos(c.truth)}%"></span>${bar}<i style="left:${pos(v)}%" title="${l}: ${v}"></i>`),el("div","val",v));
   }
-  const w=el("div","stack");w.append(g,el("p","small mut","How many leave, for every 100 who would have left anyway. The dark line marks what happened. The pale bar is the new AI's own range."));
+  const w=el("div","stack");w.append(g,el("p","small mut","How many leave, for every 100 who would have left anyway. The dark line marks "+(est?"the study's estimate, which could be chance":"what happened")+". The pale bar is the new AI's own range."));
   return w;
 }
 function ask(){
@@ -159,7 +161,7 @@ function reveal(c){
   const b=$("#cardbox"),y=guesses[c.id];b.innerHTML="";
   const g=[["You",y],["the old AI",c.old],["the new AI",c.new],["the rule of thumb",c.rule],["\u201cnothing changes\u201d",100]].map(([n,v])=>[n,Math.abs(v-c.truth)]);
   const best=Math.min(...g.map(x=>x[1])),win=names(g.filter(x=>x[1]==best).map(x=>x[0]));
-  b.append(el("p","steps",`Case ${at+1} of ${D.cases.length}`),el("h2",null,c.title),el("p","verdict",`<strong>${c.truth} left for every 100.</strong> Closest: ${win}.`),chart(c,y),el("p",null,c.lesson));
+  b.append(el("p","steps",`Case ${at+1} of ${D.cases.length}`),el("h2",null,c.title),el("p","verdict",c.id=="S5"?`<strong>The study's estimate is ${c.truth} for every 100, but it could be chance.</strong> The raw count was about 99.`:`<strong>${c.truth} left for every 100.</strong> Closest: ${win}.`),chart(c,y),el("p",null,c.lesson));
   const n=el("button",null,at+1<D.cases.length?"Next case":"See the final score");
   n.onclick=()=>{at++;at<D.cases.length?ask():finish(true)};
   const r=el("div","row");r.append(n);b.append(r);$("#guess").scrollIntoView({block:"start"});n.focus({preventScroll:true});
@@ -167,20 +169,20 @@ function reveal(c){
 function table(head,rows,num){return `<table><tr>${head.map((h,i)=>`<th${num.includes(i)?' class="n"':''}>${h}</th>`).join("")}</tr>${rows.map(r=>`<tr>${r.map((x,i)=>`<td${num.includes(i)?' class="n"':''}>${x}</td>`).join("")}</tr>`).join("")}</table>`}
 function finish(played){
   $("#guess").hidden=true;$("#after").hidden=false;$("header .row").hidden=true;
-  $("#scoreh").textContent="The new AI beat the old one. The one-line rule still beat them both.";
+  $("#scoreh").textContent="The new AI missed by less than the old one. The one-line rule missed by less still.";
   const s=D.score,b=$("#scorebox");b.innerHTML="";
   if(played){
-    const m=k=>Math.round(D.cases.reduce((t,c)=>t+Math.abs((k=="you"?guesses[c.id]:k=="none"?100:c[k])-c.truth),0)/D.cases.length);
+    const fair=D.cases.filter(c=>c.id!="S5"),m=k=>Math.round(fair.reduce((t,c)=>t+Math.abs((k=="you"?guesses[c.id]:k=="none"?100:c[k])-c.truth),0)/fair.length);
     const r=[["You",m("you")],["New AI",m("new")],["Old AI",m("old")],["Rule of thumb",m("rule")],["Nothing changes",m("none")]].sort((a,b)=>a[1]-b[1]);
     const place=r.findIndex(x=>x[0]=="You")+1;
-    b.append(el("h3",null,`On your six guesses you came ${["first","second","third","fourth","last"][place-1]} of five`),el("div","scroll",table(["Who","Average miss, in people per 100"],r.map(x=>x[0]=="You"?["<strong>You</strong>",`<strong>${x[1]}</strong>`]:x),[1])),
-      el("p","small mut","Six cases are too few to rank anyone, and one very large surprise (fully remote staff) dominates this average. The fair comparison is the full test below, which was fixed before the answers were opened."));
+    b.append(el("h3",null,`On your guesses you came ${["first","second","third","fourth","last"][place-1]} of five`),el("div","scroll",table(["Who","Average miss, in people per 100"],r.map(x=>x[0]=="You"?["<strong>You</strong>",`<strong>${x[1]}</strong>`]:x),[1])),
+      el("p","small mut","This uses five cases and leaves out the uncertain office one. That is too few to rank anyone, and one large surprise (fully remote staff) dominates the average. The fair comparison is the full test below, which was fixed before the answers were opened."));
   }
   b.append(el("h3",null,"The full test: eleven forecasts"),el("div","scroll",table(["Who","Typical miss","Average miss","Right direction"],
     [["New AI","new"],["Old AI","old"],["Rule of thumb","rule"],["Nothing changes","nothing"]].map(([l,k])=>[l,Math.round(s[k].median_error),Math.round(s[k].average_error),`${s[k].direction_right} of 11`]),[1,2,3])),
     el("p","small mut","Lower is better. A miss of 30 means 30 people out, for every 100 who would have left. The rule of thumb says: take something away and about a quarter more leave, give something and about a quarter fewer do. I told it which was which."),
-    el("p",null,"The rebuild cut the typical miss by about a third. I had aimed for half, and for beating the rule. Neither happened."));
-  $("#alltable").innerHTML=table(["Change","Happened","New AI","Its range","Old AI","Rule"],D.all.map(r=>[r.label,r.truth,r.new,`${r.range[0]} to ${r.range[1]}`,r.old,r.rule]),[1,2,3,4,5]);
+    el("p",null,"The rebuild cut the typical miss by about a third. I had aimed for half, and for beating the rule. Neither happened. If each of the six studies counts once, all four come out about level."));
+  $("#alltable").innerHTML=table(["Change","Happened","New AI","Its range","Old AI","Rule"],D.all.map(r=>[r.label,r.label.startsWith("Back to")?r.truth+" (uncertain)":r.truth,r.new,`${r.range[0]} to ${r.range[1]}`,r.old,r.rule]),[1,2,3,4,5]);
   $("#score").scrollIntoView({block:"start"});
 }
 const cr=v=>(v<0?"\u2212":"")+Math.abs(Math.round(v*10)/10), pl=v=>v<0?`${Math.abs(v)} fewer`:`${v} more`;
@@ -188,7 +190,7 @@ function day(){
   const d=D.days[$("#days").value],o=$("#dayout");
   if(!d){o.innerHTML='<p><span class="big">0</span> extra leavers. This is how things work today.</p>';return}
   o.innerHTML=`<div class="two"><p><span class="big">${d.extra}</span><br>extra leavers in 12 months</p><p><span class="big">₹${cr(d.cost)} crore</span><br>to replace them</p></div>
-  <p class="warn"><b>Plan for a wide range:</b> from ${pl(d.plan[0])} to ${pl(d.plan[1])} leavers, or \u2212₹${Math.abs(Math.round(d.plancost[0]))} crore to ₹${Math.round(d.plancost[1])} crore. That is the forecast give or take the AI's typical miss, and half of its misses were bigger. Its own range (${d.range[0]<0?"\u2212"+Math.abs(d.range[0]):d.range[0]} to ${d.range[1]}) proved far too narrow.</p>`;
+  <p class="warn"><b>Plan for a wide range:</b> from ${pl(d.plan[0])} to ${pl(d.plan[1])} leavers. At typical cost that is \u2212₹${Math.abs(Math.round(d.plancost[0]))} crore to ₹${Math.round(d.plancost[1])} crore. If pay and replacement cost also come in high, it is up to ₹${Math.round(d.worst)} crore. About half of past cases fell outside a range this wide. A minus means money saved because fewer people leave.</p>`;
 }
 $("#days").oninput=day;day();
 $("#segs").innerHTML=table(["Extra leavers per 100 people","Draft B, 3 days","Draft A, 5 days"],D.segs,[1,2]);
