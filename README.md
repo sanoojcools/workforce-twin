@@ -75,4 +75,4 @@ python -m twin.usage            # spend
 ```
 
 Costs and the spending cap: [COSTS.md](COSTS.md). The first version's own results: [runs/scoreboard.md](runs/scoreboard.md). Its human check:
-[validation/results.md](validation/results.md). Its explainer page, `web/explainer.html`, is out of date.
+[validation/results.md](validation/results.md). Its explainer page, `web/explainer.html`, is kept as a record and says so at the top.

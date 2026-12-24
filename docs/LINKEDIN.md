@@ -6,7 +6,7 @@ So I had the tool torn apart.
 
 The main fault: it asked simulated employees if they would quit, and believed them. For one office mandate it forecast a 91% rise in leaving. The real rise was 14%.
 
-Rebuilt, it asks what a change is worth, like a pay rise or cut. Published research turns that into leaving.
+Rebuilt, it asks what a change is worth, like a pay rise or cut. A published rate, adjusted with three older studies, turns that into leaving.
 
 Then the fair test: six real studies kept out of the build, answers locked until every forecast was saved. The AI guessed the company in one. Leaving it out changes nothing.
 
