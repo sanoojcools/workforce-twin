@@ -4,6 +4,8 @@
 
 > **Want to guess first?** Open `web/index.html` before reading on. The next section contains scores.
 
+**Links:** [The full story](https://sanoojcools.github.io/writing/workforce-twin/) · [Guess who quits (live page)](https://sanoojcools.github.io/guess-who-quits/)
+
 ## Does it work? Not well enough yet
 
 A one-line rule beat the first version. It was audited, rebuilt, and tested on 11 forecasts from 6 published studies it had
