@@ -1,0 +1,348 @@
+{
+ "twin": "old",
+ "case": "rto_sp500",
+ "seed": 7,
+ "model": "claude-sonnet-5-5",
+ "effort": "low",
+ "via": "batch",
+ "version": "v2",
+ "answers": {
+  "39": {
+   "base": 8.0,
+   "policy": 14.0,
+   "feeling": -1.0,
+   "quote": "Three days is annoying, and the badge tracking feels like they don't trust us, but my commute is short and it's not worth blowing up a good setup over. I'll comply, grumble, and keep an eye on what else is out there.",
+   "top_factor": "Loss of flexibility, short commute"
+  },
+  "22": {
+   "base": 8.0,
+   "policy": 16.0,
+   "feeling": -1.0,
+   "quote": "Three set days with badge tracking feels like being babysat, and I'm annoyed, but a 32-minute commute is livable and I live alone so it's not a family-logistics nightmare. I'll comply for now and quietly see what's out there; I'm not walking away from seven years over this alone.",
+   "top_factor": "Loss of autonomy, tolerable commute"
+  },
+  "28": {
+   "base": 12.0,
+   "policy": 20.0,
+   "feeling": -1.0,
+   "quote": "Three days is annoying with two little kids, but my commute is only 19 minutes so it's not a dealbreaker. I'm brand new here, so I'll grumble and comply, and maybe keep an eye out for something more flexible.",
+   "top_factor": "Childcare logistics, short commute"
+  },
+  "16": {
+   "base": 7.0,
+   "policy": 17.0,
+   "feeling": -1.0,
+   "quote": "Three days at 77 minutes each way is basically 8 hours a week in the car, and I've got a kid to pick up. I'm annoyed, but I'm not walking away from 13 years over this. I'll comply, see how strictly they enforce it, and quietly keep an eye on what's out there.",
+   "top_factor": "Commute and school-age child"
+  },
+  "41": {
+   "base": 8.0,
+   "policy": 20.0,
+   "feeling": -1.0,
+   "quote": "Three days at a 69-minute commute each way with two little kids is a real hit to my week, and the badge tracking feels like they don't trust us. I'm not walking out tomorrow, but I'll quietly start looking and see if anyone else is more flexible.",
+   "top_factor": "Long commute, young kids"
+  },
+  "7": {
+   "base": 12.0,
+   "policy": 18.0,
+   "feeling": -1.0,
+   "quote": "Three days is annoying, and the badge tracking feels a bit heavy-handed, but my commute is only 23 minutes and I'm still new. I'll grumble and go in, and I'll probably keep an eye on other openings.",
+   "top_factor": "Short commute, early career"
+  },
+  "42": {
+   "base": 8.0,
+   "policy": 22.0,
+   "feeling": -1.0,
+   "quote": "Three days at 100 minutes each way is about 10 hours a week in the car or on the train, and I get nothing back for it. I'm not walking out tomorrow, but I'll start taking recruiter calls and see what's out there.",
+   "top_factor": "200-minute daily commute"
+  },
+  "45": {
+   "base": 8.0,
+   "policy": 14.0,
+   "feeling": -1.0,
+   "quote": "Three days is annoying more than it's a dealbreaker, my commute is short, but having to police badge swipes for my own team is the part I hate, and with my dad at home I'd want some flexibility on a few days. I'll comply, push for exceptions where it makes sense, and keep an eye on what else is out there.",
+   "top_factor": "Loss of autonomy, badge policing"
+  },
+  "13": {
+   "base": 8.0,
+   "policy": 14.0,
+   "feeling": -1.0,
+   "quote": "Three set days is annoying with two little kids and daycare logistics, but my commute is only 17 minutes so I'll make it work. I'll grumble and keep an eye out, but I'm not walking out over this alone.",
+   "top_factor": "Short commute, kid logistics"
+  },
+  "14": {
+   "base": 12.0,
+   "policy": 20.0,
+   "feeling": -1.0,
+   "quote": "Honestly it's annoying, three set days with badge tracking feels like being babysat, but my commute is short and I live alone so the office isn't terrible. I'll grumble, comply, and keep half an eye on what else is out there.",
+   "top_factor": "Loss of autonomy, short commute"
+  },
+  "26": {
+   "base": 12.0,
+   "policy": 30.0,
+   "feeling": -1.0,
+   "quote": "Ninety-six minutes each way, three days a week, is about 9 hours a week in transit for no real work benefit. I'll grumble and probably comply at first, but I'll start looking at remote-friendly QA roles, and if something decent comes up I'll go.",
+   "top_factor": "96-minute commute, three days"
+  },
+  "10": {
+   "base": 12.0,
+   "policy": 27.0,
+   "feeling": -1.0,
+   "quote": "Three days at 95 minutes each way is nearly 10 hours a week on the road, and I'm not thrilled. I'll grumble and comply for now, but I'll start quietly looking at what else is out there, since other places still offer flexibility.",
+   "top_factor": "95-minute commute, three days"
+  },
+  "6": {
+   "base": 12.0,
+   "policy": 22.0,
+   "feeling": -1.0,
+   "quote": "Honestly it's annoying, three set days with badge tracking feels like being watched, and the commute eats a chunk of my day. But I'm only a year in and the market's not great, so I'll probably grumble and go in while keeping an eye on postings.",
+   "top_factor": "Lost flexibility, tracked attendance"
+  },
+  "29": {
+   "base": 12.0,
+   "policy": 20.0,
+   "feeling": -1.0,
+   "quote": "Three days is annoying with a kid in school, since pickup and drop-off get harder, but it's not worth quitting over by itself. I'll comply and quietly keep an eye on what else is out there.",
+   "top_factor": "Childcare logistics, modest commute"
+  },
+  "23": {
+   "base": 6.0,
+   "policy": 10.0,
+   "feeling": -1.0,
+   "quote": "Three days is annoying and the badge tracking feels a bit like being babysat, but I'm 19 minutes away and live alone, so it's not going to wreck my life. I'll grumble, comply, and keep an eye out for something better if it gets worse.",
+   "top_factor": "Short commute, mild annoyance"
+  },
+  "40": {
+   "base": 8.0,
+   "policy": 22.0,
+   "feeling": -1.0,
+   "quote": "Three set days with a 68-minute commute each way is a real hit on my week and on getting my kid to and from school, and badge tracking feels like they don't trust us. I'll comply for now and quietly see what else is out there, but I'm not walking out over this alone.",
+   "top_factor": "Long commute, kid logistics"
+  },
+  "3": {
+   "base": 12.0,
+   "policy": 22.0,
+   "feeling": -1.0,
+   "quote": "Three days with a 71-minute commute each way is a real hit on my time and gas money, and I'm still brand new here. I'm annoyed, but I'm not going to walk away from my first real accounting job over it. I'll grumble, comply, and keep an eye out for something closer or more flexible.",
+   "top_factor": "Long commute, early career"
+  },
+  "36": {
+   "base": 8.0,
+   "policy": 20.0,
+   "feeling": -1.0,
+   "quote": "Three set days with badge tracking is a pain, especially with my dad at home, but I'm not walking out over it. I'll try for an exception, see how it shakes out, and quietly keep an eye on what's out there.",
+   "top_factor": "Caregiving flexibility loss"
+  },
+  "2": {
+   "base": 12.0,
+   "policy": 27.0,
+   "feeling": -1.0,
+   "quote": "Three days a week is 5+ hours of commuting each of those days, and I'm barely a year in so I'm not getting a VP exception. I'll comply for now and quietly start looking, but I'm not walking out tomorrow.",
+   "top_factor": "92-minute commute, three days"
+  },
+  "38": {
+   "base": 12.0,
+   "policy": 20.0,
+   "feeling": -1.0,
+   "quote": "Three days is annoying, especially the badge tracking, but my commute is short and I'm not going to burn everything down over it. I'll quietly start looking at what's out there, though, and if something flexible comes along I'll take it seriously.",
+   "top_factor": "Loss of autonomy, short commute"
+  },
+  "44": {
+   "base": 8.0,
+   "policy": 12.0,
+   "feeling": -1.0,
+   "quote": "Three days isn't the end of the world with a 14-minute commute, and I'm not job-hunting over it. But the badge tracking feels like they don't trust us, and childcare logistics get harder. I'll grumble, comply, and keep an eye on what's out there.",
+   "top_factor": "Short commute, childcare logistics"
+  },
+  "27": {
+   "base": 12.0,
+   "policy": 24.0,
+   "feeling": -1.0,
+   "quote": "Seventy-five minutes each way, three days a week is a lot of my life in a car, and the badge tracking feels like they don't trust us. I'll grumble and comply for now, but I'll start looking around more seriously.",
+   "top_factor": "Long commute, lost flexibility"
+  },
+  "5": {
+   "base": 12.0,
+   "policy": 22.0,
+   "feeling": -1.0,
+   "quote": "Three set days is annoying, especially with my mom at home, but it's a 27-minute commute, not an hour and a half. I'll grumble and comply, maybe quietly start looking at remote-friendly postings, but I'm not walking out over this.",
+   "top_factor": "Caregiving flexibility loss"
+  },
+  "9": {
+   "base": 10.0,
+   "policy": 27.0,
+   "feeling": -1.0,
+   "quote": "Three set days with a 68-minute commute each way and a kid in school is a real hit on my week, and the badge tracking feels like they don't trust us. I'm not walking out tomorrow, but I'll start quietly looking, and if something flexible comes along I'll take it seriously.",
+   "top_factor": "Commute and childcare burden"
+  },
+  "21": {
+   "base": 8.0,
+   "policy": 17.0,
+   "feeling": -1.0,
+   "quote": "Three set days is annoying with a toddler and daycare pickups, and the badge tracking feels like they don't trust us. But my commute's only 27 minutes and I've got nine years here, so I'll grumble, rearrange childcare, and keep an eye on what else is out there.",
+   "top_factor": "Childcare logistics and lost flexibility"
+  },
+  "0": {
+   "base": 12.0,
+   "policy": 35.0,
+   "feeling": -2,
+   "quote": "Three days a week is almost three hours a day on the road, and I have my parent at home to look after. I'm not storming out tomorrow, but I'll start looking, and I'm not going to wait for a VP to decide if my situation counts.",
+   "top_factor": "88-minute commute plus caregiving"
+  },
+  "24": {
+   "base": 10.0,
+   "policy": 22.0,
+   "feeling": -1.0,
+   "quote": "Three days with an 80-minute commute each way and a kid in school is a real hit on my time and childcare, and I'm not happy about it. I'll probably grit my teeth and comply while I quietly see what else is out there, but I'm not walking out tomorrow.",
+   "top_factor": "Long commute, childcare strain"
+  },
+  "33": {
+   "base": 10.0,
+   "policy": 22.0,
+   "feeling": -1.0,
+   "quote": "Three days at 67 minutes each way is basically 7 hours a week in the car and daycare pickup gets ugly. I'll grumble and comply for now, but I'll start quietly looking at remote-friendly options.",
+   "top_factor": "Long commute, young kids"
+  },
+  "11": {
+   "base": 10.0,
+   "policy": 20.0,
+   "feeling": -1.0,
+   "quote": "Ugh, three set days with a 57-minute commute each way is a real hit on my time and gas, and the badge tracking feels like they don't trust us. I'll grumble and comply for now, but I'll probably start quietly looking around.",
+   "top_factor": "Long commute, lost flexibility"
+  },
+  "12": {
+   "base": 8.0,
+   "policy": 18.0,
+   "feeling": -1.0,
+   "quote": "Three days is annoying but doable with an 18-minute commute, and I'm not going to throw away six years over it. What bugs me is the badge tracking and needing a VP to sign off if my mom has a bad week. I'll comply, keep an eye on what's out there, and see how strictly they actually enforce it.",
+   "top_factor": "Loss of flexibility, caregiving"
+  },
+  "25": {
+   "base": 12.0,
+   "policy": 24.0,
+   "feeling": -1.0,
+   "quote": "Three days is two hours of driving each of those days, and that's school pickup and dinner gone. I'm not quitting tomorrow, but I'll quietly start looking at remote-friendly QA roles and see what turns up.",
+   "top_factor": "120-minute commute, childcare logistics"
+  },
+  "37": {
+   "base": 10.0,
+   "policy": 20.0,
+   "feeling": -1.0,
+   "quote": "Three days is annoying with a toddler and daycare pickups, but my commute is only 27 minutes so I'll probably just grumble and comply. I'll quietly start watching what other places offer, though, and if something flexible comes up I'll take a real look.",
+   "top_factor": "Childcare logistics, loss of flexibility"
+  },
+  "46": {
+   "base": 8.0,
+   "policy": 12.0,
+   "feeling": -1.0,
+   "quote": "Honestly it doesn't hurt me much with a 12-minute commute and no family at home, but the badge tracking is annoying and I'll have to enforce it on my team, which is the real headache. I'll grumble, comply, and keep an eye on what other places are offering.",
+   "top_factor": "Low personal impact, badge-tracking annoyance"
+  },
+  "15": {
+   "base": 12.0,
+   "policy": 20.0,
+   "feeling": -1.0,
+   "quote": "Three set days with badge tracking feels like being treated like a kid, but it's not the end of the world. I live alone and my commute is only half an hour, so I'll comply and quietly keep an eye on what else is out there.",
+   "top_factor": "Loss of autonomy, tracking"
+  },
+  "31": {
+   "base": 12.0,
+   "policy": 20.0,
+   "feeling": -1.0,
+   "quote": "Three days is annoying, especially with badge tracking, but my commute's only half an hour and I'm still early in my career here. I'll grumble and comply, and maybe keep an eye on what else is out there.",
+   "top_factor": "Loss of flexibility, manageable commute"
+  },
+  "30": {
+   "base": 12.0,
+   "policy": 17.0,
+   "feeling": -1.0,
+   "quote": "Three days isn't the end of the world with a 17-minute commute, and I'm single so it's not like I have to juggle anything. But the badge tracking feels kind of petty, and I'd rather not have to ask a VP for anything. I'll comply and keep an eye on what else is out there.",
+   "top_factor": "Short commute, mild annoyance"
+  },
+  "43": {
+   "base": 8.0,
+   "policy": 16.0,
+   "feeling": -1.0,
+   "quote": "Three days at nearly an hour each way is a real hit, and I'm not thrilled about having to police my own team's badge swipes. But I've got ten years in here, so I'll grumble and comply, and maybe take a casual look at what else is out there.",
+   "top_factor": "Long commute, lost flexibility"
+  },
+  "20": {
+   "base": 8.0,
+   "policy": 14.0,
+   "feeling": -1.0,
+   "quote": "Honestly, three days is annoying but doable for me with a 17-minute commute. What bugs me is the badge tracking, and I'll need to rework care for my mom on those days. I'll grumble, comply, and keep an eye on what's out there.",
+   "top_factor": "Eldercare logistics and badge tracking"
+  },
+  "18": {
+   "base": 6.0,
+   "policy": 14.0,
+   "feeling": -1.0,
+   "quote": "Three days at 80 minutes each way is about 8 hours a week in the car, and it's not like the work changed. I'll complain, probably comply, and quietly look around, but I'm not walking out after ten years over this alone.",
+   "top_factor": "80-minute commute, lost autonomy"
+  },
+  "35": {
+   "base": 8.0,
+   "policy": 17.0,
+   "feeling": -1.0,
+   "quote": "Three days at 80 minutes each way is about 8 hours a week in the car for work I do fine from my kitchen table. It's annoying and I'll grumble, but I'm not walking away from eight years over it. I'll comply and start quietly looking around.",
+   "top_factor": "80-minute commute burden"
+  },
+  "1": {
+   "base": 12.0,
+   "policy": 30.0,
+   "feeling": -1.5,
+   "quote": "Three days at 85 minutes each way with a toddler is brutal, and daycare pickup becomes a nightmare. I'm not storming out, but I'm going to start quietly looking and see if anyone else offers remote or hybrid with less rigid rules.",
+   "top_factor": "Commute plus toddler logistics"
+  },
+  "17": {
+   "base": 8.0,
+   "policy": 22.0,
+   "feeling": -1.0,
+   "quote": "Three set days with a 65-minute commute each way, and my mom at home who needs me around, is a real hit. I'm going to ask for an exception and start quietly looking, but I'm not walking out tomorrow, I've built a lot here.",
+   "top_factor": "Commute plus eldercare burden"
+  },
+  "8": {
+   "base": 10.0,
+   "policy": 27.0,
+   "feeling": -1.0,
+   "quote": "Three set days with badge tracking and a 56-minute commute each way, while I'm looking after my mom at home, is a real hit. I'm not walking out tomorrow, but I'll quietly start talking to recruiters, and if I can get a VP exception I'll try that first.",
+   "top_factor": "Commute plus elder care"
+  },
+  "4": {
+   "base": 8.0,
+   "policy": 14.0,
+   "feeling": -1.0,
+   "quote": "Honestly, three days is annoying with a toddler and daycare pickup, but my commute is only 13 minutes so I can make it work. I'll grumble, keep my head down, and maybe keep an eye on openings, but I'm not walking out over this.",
+   "top_factor": "Short commute, toddler logistics"
+  },
+  "32": {
+   "base": 8.0,
+   "policy": 22.0,
+   "feeling": -1.5,
+   "quote": "Three days at 98 minutes each way is nearly 10 hours a week in the car, and I've got a toddler and a partner who works too. I'm not storming out, but I'll start looking quietly and try for an exception first.",
+   "top_factor": "98-minute commute with toddler"
+  },
+  "19": {
+   "base": 8.0,
+   "policy": 17.0,
+   "feeling": -1.0,
+   "quote": "Three days with a nearly hour-long commute each way is a real hit, and the badge tracking feels like they don't trust us. I'll grumble and comply for now, but I'll start keeping an eye out for flexible roles elsewhere.",
+   "top_factor": "Long commute, lost flexibility"
+  },
+  "47": {
+   "base": 6.0,
+   "policy": 9.0,
+   "feeling": -0.5,
+   "quote": "Honestly it's a hassle, but I live eleven minutes away and I'm single, so it costs me a lot less than it does most of my team. I'll be the one fielding complaints from my people, and that's the part I don't love.",
+   "top_factor": "Short commute, low personal impact"
+  },
+  "34": {
+   "base": 10.0,
+   "policy": 22.0,
+   "feeling": -1.0,
+   "quote": "Three set days with a 68-minute commute each way is a real hit, and badge tracking feels like they don't trust us. I'll probably grumble and comply for now, but I'll start quietly looking around, since other places still offer flexibility.",
+   "top_factor": "Long commute, lost flexibility"
+  }
+ },
+ "expected": 48
+}

@@ -1,0 +1,348 @@
+{
+ "twin": "old",
+ "case": "hybrid_trip",
+ "seed": 9,
+ "model": "claude-sonnet-5-5",
+ "effort": "low",
+ "via": "batch",
+ "version": "v2",
+ "answers": {
+  "2": {
+   "base": 22.0,
+   "policy": 14.0,
+   "feeling": 1.0,
+   "quote": "Two days a week without the 76-minute commute each way is a real improvement, honestly. It's not a big deal for my career, but it makes staying easier and I'm not hunting for a new job right now.",
+   "top_factor": "Fewer commute days"
+  },
+  "26": {
+   "base": 15.0,
+   "policy": 9.0,
+   "feeling": 2,
+   "quote": "Two days a week without the 80-minute commute each way is a real gain, that's about three extra hours a day back. Nothing else changes, so I'm just happy and will probably stay put a bit longer.",
+   "top_factor": "Saved commute time"
+  },
+  "6": {
+   "base": 15.0,
+   "policy": 11.0,
+   "feeling": 1.0,
+   "quote": "Two WFH days is nice, saves me some commuting and I can focus better on coding. Nothing else changes, so I'm just happy to take it.",
+   "top_factor": "Two days WFH perk"
+  },
+  "24": {
+   "base": 14.0,
+   "policy": 8.0,
+   "feeling": 2,
+   "quote": "Two WFH days a week is a real help. I save almost two hours of commuting on those days and can be around more for my kid. I'm not going anywhere over this, and it makes me less likely to look around.",
+   "top_factor": "Saved commute, family time"
+  },
+  "46": {
+   "base": 12.0,
+   "policy": 9.0,
+   "feeling": 1.0,
+   "quote": "Two days at home is a nice bonus, and my commute is short anyway so it's not life-changing. Pay and everything else stay the same, so I'm happy to take it.",
+   "top_factor": "Small perk, short commute"
+  },
+  "16": {
+   "base": 12.0,
+   "policy": 7.0,
+   "feeling": 1.0,
+   "quote": "Two days a week without a 77-minute commute each way helps a lot with the little one. It's not a big change to my career, but it makes things easier, and I'm glad they did it.",
+   "top_factor": "Two fewer commute days"
+  },
+  "47": {
+   "base": 8.0,
+   "policy": 7.0,
+   "feeling": 1.0,
+   "quote": "It's a nice perk, though it doesn't change much for me since I only live 12 minutes away and live alone. I might go in anyway on some of those days, but it's good to have the choice.",
+   "top_factor": "Short commute, little impact"
+  },
+  "20": {
+   "base": 8.0,
+   "policy": 6.0,
+   "feeling": 1.0,
+   "quote": "It's a nice bonus, two days at home is fine with me. My commute is only 12 minutes, so it doesn't change much for me, but it'll help a bit with the kids.",
+   "top_factor": "Small perk, short commute"
+  },
+  "32": {
+   "base": 15.0,
+   "policy": 8.0,
+   "feeling": 2,
+   "quote": "Two days a week without the three-hour round trip is a real gain, and I'll get to see my kid more. Pay and everything else stay the same, so I'm happy to stay put for now.",
+   "top_factor": "Two fewer commute days"
+  },
+  "9": {
+   "base": 14.0,
+   "policy": 8.0,
+   "feeling": 1.0,
+   "quote": "Two days a week without the 100-minute commute each way is a real relief with a toddler at home, and I'm glad they finally gave a bit. It doesn't change my pay or promotion path, so I'll just take it and keep going.",
+   "top_factor": "Fewer commute days"
+  },
+  "7": {
+   "base": 15.0,
+   "policy": 11.0,
+   "feeling": 1.0,
+   "quote": "Nice, two days at home is a real perk even with my short commute. It won't change my plans much, but it's better than five days in the office.",
+   "top_factor": "Two WFH days added"
+  },
+  "18": {
+   "base": 12.0,
+   "policy": 8.0,
+   "feeling": 1.0,
+   "quote": "Two WFH days a week is a nice bump, I'll save almost two hours on those days and still keep my team and my role. Not life-changing, but I'm not complaining.",
+   "top_factor": "Less commuting time"
+  },
+  "14": {
+   "base": 14.0,
+   "policy": 9.0,
+   "feeling": 1.0,
+   "quote": "Two WFH days a week is a nice bonus, honestly. My commute isn't terrible, but not having to go in on Wednesdays and Fridays is a real quality-of-life gain, and nothing else is changing.",
+   "top_factor": "Two free WFH days"
+  },
+  "15": {
+   "base": 12.0,
+   "policy": 8.0,
+   "feeling": 1.0,
+   "quote": "Two WFH days is a nice perk, especially Fridays, and it costs me nothing. My commute isn't bad so it's not life-changing, but I'll take it.",
+   "top_factor": "Free flexibility perk"
+  },
+  "36": {
+   "base": 10.0,
+   "policy": 7.0,
+   "feeling": 1.0,
+   "quote": "Two days at home is a nice bonus, especially with my parent at home, and nothing else changes. My commute is short so it's not huge for me, but I'll take it.",
+   "top_factor": "Small flexibility perk, short commute"
+  },
+  "34": {
+   "base": 12.0,
+   "policy": 8.0,
+   "feeling": 1.0,
+   "quote": "Two WFH days is a nice win, saves me a couple of hours of commuting each of those days. Nothing else changes, but I'll take it.",
+   "top_factor": "Less commuting time"
+  },
+  "35": {
+   "base": 14.0,
+   "policy": 8.0,
+   "feeling": 1.0,
+   "quote": "Two days a week without the 3-hour round trip is a real improvement, honestly. Still not perfect, but it makes staying a lot easier to justify.",
+   "top_factor": "Saves two commutes weekly"
+  },
+  "13": {
+   "base": 12.0,
+   "policy": 8.0,
+   "feeling": 1.0,
+   "quote": "Two WFH days a week is a nice bonus, especially with a kid in primary school. It saves me some hassle on pickups and homework days. My commute isn't bad anyway, so it's not life-changing, but I'm happy about it.",
+   "top_factor": "Flexibility for child care"
+  },
+  "17": {
+   "base": 8.0,
+   "policy": 5.0,
+   "feeling": 1.0,
+   "quote": "Two days a week without that three-hour commute is a real relief, and it helps with my mom at home. Nothing else changes, so I'm just glad and getting on with it.",
+   "top_factor": "Less commuting, more home time"
+  },
+  "11": {
+   "base": 15.0,
+   "policy": 9.0,
+   "feeling": 1.0,
+   "quote": "Two days a week without the 76-minute commute each way is a real improvement, honestly. It's not a reason to celebrate, but it makes staying easier and I'll take it.",
+   "top_factor": "Two fewer commute days"
+  },
+  "25": {
+   "base": 22.0,
+   "policy": 12.0,
+   "feeling": 2,
+   "quote": "Two days a week without a three-hour commute is a big deal with two little kids at home. I'm not going to complain about it, and it makes me a lot less likely to start looking around.",
+   "top_factor": "Two fewer commute days"
+  },
+  "31": {
+   "base": 14.0,
+   "policy": 9.0,
+   "feeling": 1.0,
+   "quote": "Two WFH days a week is a nice bonus, saves me some commute time and I can get focused work done at home. Doesn't change my bigger career plans, but it's a good move and makes staying easier.",
+   "top_factor": "Two days WFH perk"
+  },
+  "44": {
+   "base": 6.0,
+   "policy": 4.0,
+   "feeling": 1.0,
+   "quote": "Two WFH days is a nice bonus, especially with my parent at home, and nothing else changes. Commute isn't bad for me, but I'll take it.",
+   "top_factor": "Flexibility to help parent"
+  },
+  "39": {
+   "base": 12.0,
+   "policy": 9.0,
+   "feeling": 1.0,
+   "quote": "Two days at home is a nice perk, saves me some commuting and I can focus better on the models. Nothing else changes, so I'm not going anywhere, just glad they loosened up a bit.",
+   "top_factor": "Two WFH days gained"
+  },
+  "45": {
+   "base": 8.0,
+   "policy": 5.0,
+   "feeling": 1.0,
+   "quote": "Two WFH days a week is a nice perk with the kids at home, and my commute is short anyway so it's not life-changing. Nothing else changes, so I'm just glad to have it.",
+   "top_factor": "Flexibility with young kids"
+  },
+  "21": {
+   "base": 8.0,
+   "policy": 5.0,
+   "feeling": 1.0,
+   "quote": "Two WFH days is a nice bonus with the kids at home, and it saves me some commuting time. My commute isn't bad anyway, so it's not life-changing, but I'll take it.",
+   "top_factor": "Extra flexibility for family"
+  },
+  "23": {
+   "base": 6.0,
+   "policy": 5.0,
+   "feeling": 1.0,
+   "quote": "It's a nice bonus, but my commute is only 14 minutes and I live alone, so I'll probably still come in some days. Fine by me, nothing changes about my job otherwise.",
+   "top_factor": "Short commute, mild perk"
+  },
+  "27": {
+   "base": 15.0,
+   "policy": 9.0,
+   "feeling": 1.0,
+   "quote": "Two WFH days a week is nice, saves me two long commutes and I can actually get stuff done at home. Not a game changer, but it's a better deal than before.",
+   "top_factor": "Fewer long commute days"
+  },
+  "41": {
+   "base": 8.0,
+   "policy": 5.0,
+   "feeling": 2,
+   "quote": "Two days a week without the 70-minute commute each way is a real gain, and I'll get more time with the kids. Nothing else changes, so I'm happy to stay.",
+   "top_factor": "Saved commute time, family"
+  },
+  "40": {
+   "base": 8.0,
+   "policy": 5.0,
+   "feeling": 1.0,
+   "quote": "Two days at home is a real help. I save about two hours of commuting on those days and can look after my father more easily. It's not something that changes my life, but it's a good change and I'll take it.",
+   "top_factor": "Less commuting, more home time"
+  },
+  "37": {
+   "base": 8.0,
+   "policy": 5.0,
+   "feeling": 1.0,
+   "quote": "Two WFH days is a nice bonus, especially with my parent at home. My commute isn't bad, so it's not life-changing, but I'll take it.",
+   "top_factor": "Flexibility to care for parent"
+  },
+  "38": {
+   "base": 12.0,
+   "policy": 10.0,
+   "feeling": 1.0,
+   "quote": "Nice little perk, though my commute is only 15 minutes so it doesn't change much for me. I'll probably still come in some Wednesdays to see people, but it's good to have the option.",
+   "top_factor": "Small perk, short commute"
+  },
+  "33": {
+   "base": 12.0,
+   "policy": 8.0,
+   "feeling": 1.0,
+   "quote": "Two WFH days a week is a real help with the toddler and saves me about two hours of commuting on each of those days. Pay and promotion aren't changing, so I'm not going anywhere over this, and I'm glad we got it.",
+   "top_factor": "Saved commute, toddler time"
+  },
+  "0": {
+   "base": 22.0,
+   "policy": 14.0,
+   "feeling": 1.0,
+   "quote": "Two days a week without the 83-minute commute each way is a real relief, and I can look after my parent more easily. It's not a perfect setup, but I'm happy to take it and I'm less likely to be job hunting now.",
+   "top_factor": "Fewer commute days"
+  },
+  "22": {
+   "base": 10.0,
+   "policy": 8.0,
+   "feeling": 1.0,
+   "quote": "Two WFH days is a nice bonus, though my commute is short so it doesn't change my life. I'll take it, and nothing else about the job is different.",
+   "top_factor": "Small perk, short commute"
+  },
+  "30": {
+   "base": 12.0,
+   "policy": 9.0,
+   "feeling": 1.0,
+   "quote": "Two days at home is nice, saves me some commuting and I get a bit more time for myself. Pay and everything else stay the same, so I'm not going to make a big deal of it, just take the benefit.",
+   "top_factor": "Less commuting, small perk"
+  },
+  "10": {
+   "base": 15.0,
+   "policy": 9.0,
+   "feeling": 1.0,
+   "quote": "Two days a week without the 100-minute commute each way is a real gain for me, so I'm happy about it. It's not going to change my life, but I'm less tempted to start looking around.",
+   "top_factor": "Cutting commute two days"
+  },
+  "19": {
+   "base": 12.0,
+   "policy": 8.0,
+   "feeling": 2,
+   "quote": "Two days a week without the three-hour commute is a real relief, and nothing else about the job changes. I'm happy with it, and it makes staying easier.",
+   "top_factor": "Cutting commute two days"
+  },
+  "29": {
+   "base": 12.0,
+   "policy": 9.0,
+   "feeling": 1.0,
+   "quote": "Two WFH days a week is a nice bonus, especially with my parent at home. Doesn't change my pay or promotion, so I'm not rethinking anything big, but I'll take it.",
+   "top_factor": "Two free WFH days"
+  },
+  "1": {
+   "base": 18.0,
+   "policy": 9.0,
+   "feeling": 2,
+   "quote": "Two days a week without a 72-minute commute each way is huge, and I can actually be there for my kid's school stuff. Nothing else changes, so I'm happy and not looking around as much.",
+   "top_factor": "Two fewer commute days"
+  },
+  "12": {
+   "base": 12.0,
+   "policy": 8.0,
+   "feeling": 1.0,
+   "quote": "Nice, two days at home is a real help with the kids, though my commute is short so it's not life-changing. I'll take it, and it makes me a bit more likely to stay.",
+   "top_factor": "Flexibility with young kids"
+  },
+  "28": {
+   "base": 12.0,
+   "policy": 9.0,
+   "feeling": 1.0,
+   "quote": "Two WFH days is a nice bonus, and I can keep an eye on my parent at home those days. My commute is short so it's not life-changing, but I'll take it.",
+   "top_factor": "Small perk, helps parent care"
+  },
+  "5": {
+   "base": 12.0,
+   "policy": 8.0,
+   "feeling": 1.0,
+   "quote": "Two WFH days a week is a nice bonus, especially with the little one, since I can skip the commute and be around for pickups. It's not going to change my life, but I'll take it, and nothing else changes.",
+   "top_factor": "Extra flexibility with toddler"
+  },
+  "42": {
+   "base": 12.0,
+   "policy": 8.0,
+   "feeling": 1.0,
+   "quote": "Two days a week without the 65-minute commute each way is a real gain, and nothing else changes. I'm not going anywhere over this, but it does make staying easier.",
+   "top_factor": "Two fewer commute days"
+  },
+  "3": {
+   "base": 22.0,
+   "policy": 12.0,
+   "feeling": 2,
+   "quote": "Honestly, two days at home is great, that's almost three hours less on the metro each of those days. I'm not going anywhere over this, if anything it makes me want to stay longer.",
+   "top_factor": "Fewer long commute days"
+  },
+  "43": {
+   "base": 12.0,
+   "policy": 8.0,
+   "feeling": 1.0,
+   "quote": "Two days a week without the 3-hour round trip is a real improvement, honestly. Nothing else changes, so I'm just glad and I'll keep my head down.",
+   "top_factor": "Fewer long commute days"
+  },
+  "4": {
+   "base": 12.0,
+   "policy": 8.0,
+   "feeling": 1.0,
+   "quote": "Two WFH days is nice, especially with my kid in primary school. I save the commute and can do pickup on those days. It doesn't change my pay, but it makes the job easier to keep.",
+   "top_factor": "Two WFH days with child"
+  },
+  "8": {
+   "base": 12.0,
+   "policy": 7.0,
+   "feeling": 2,
+   "quote": "Two days a week without the 70-minute commute each way is a real gain for me, especially with the kids. Nothing else changes, so I'm happy and I'm not going anywhere soon.",
+   "top_factor": "Fewer commute days, more family time"
+  }
+ },
+ "expected": 48
+}

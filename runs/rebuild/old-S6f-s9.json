@@ -1,0 +1,348 @@
+{
+ "twin": "old",
+ "case": "S6f",
+ "seed": 9,
+ "model": "claude-sonnet-5-5",
+ "effort": "low",
+ "via": "batch",
+ "version": "v2",
+ "answers": {
+  "10": {
+   "base": 22.0,
+   "policy": 14.0,
+   "feeling": 2,
+   "quote": "Honestly, that's great, I get over two hours of my day back and no more packed subway. I'd just want to make sure it doesn't hurt visibility for promotions, but I'm not complaining.",
+   "top_factor": "Saving 2+ hours commuting"
+  },
+  "20": {
+   "base": 12.0,
+   "policy": 7.0,
+   "feeling": 1.0,
+   "quote": "Honestly it's a relief. No more 33-minute commute each way, and I can actually be there for the kids at dinner. My only worry is managing the team remotely and whether being out of sight hurts me, but after 12 years I'm not too worried.",
+   "top_factor": "Saves commute, more family time"
+  },
+  "12": {
+   "base": 25.0,
+   "policy": 18.0,
+   "feeling": 1.0,
+   "quote": "Honestly it's fine by me, I save a bit of time and can be around for my toddler, though my commute was already short. I just hope it doesn't mean fewer chances to be seen or fewer classes on my schedule.",
+   "top_factor": "Flexibility with toddler at home"
+  },
+  "9": {
+   "base": 25.0,
+   "policy": 12.0,
+   "feeling": 2,
+   "quote": "Honestly, this is a huge relief. I'd get almost three hours of my day back and I could be around for my mom, so I'm not going anywhere soon. I just hope it actually sticks and they don't quietly pull it back later.",
+   "top_factor": "Eliminating 3-hour daily commute"
+  },
+  "43": {
+   "base": 30.0,
+   "policy": 18.0,
+   "feeling": 2,
+   "quote": "Ninety-eight minutes each way is gone, that's over three hours a day back. I'm happy to run my team from home, and honestly it makes me less likely to look around.",
+   "top_factor": "Eliminating 98-minute commute"
+  },
+  "13": {
+   "base": 25.0,
+   "policy": 15.0,
+   "feeling": 2,
+   "quote": "Honestly this is a relief. No more 66 minutes of commuting a day, I can actually be home with my toddler in the evenings, and I still do the same research work. I just hope it stays like this and doesn't quietly change when things get busy.",
+   "top_factor": "Saved commute, toddler time"
+  },
+  "40": {
+   "base": 15.0,
+   "policy": 8.0,
+   "feeling": 2,
+   "quote": "No more 79 minutes each way, and I'm home with my parent every day. Honestly it's a relief, I just hope it doesn't hurt how managers get seen for promotions.",
+   "top_factor": "Eliminating long commute, eldercare"
+  },
+  "14": {
+   "base": 18.0,
+   "policy": 15.0,
+   "feeling": 1.0,
+   "quote": "Honestly my commute is short so it doesn't change much for me, but working from home is fine. I live alone, so I might miss some of the office energy, but I'm not going to complain about the flexibility.",
+   "top_factor": "Short commute, lives alone"
+  },
+  "38": {
+   "base": 22.0,
+   "policy": 17.0,
+   "feeling": 1.0,
+   "quote": "Honestly, working from home is fine by me, I save the commute and can focus more. I just hope it doesn't change how performance gets judged, and I'd still want some face time with the team now and then.",
+   "top_factor": "Saves commute, more flexibility"
+  },
+  "39": {
+   "base": 25.0,
+   "policy": 22.0,
+   "feeling": 0.0,
+   "quote": "My commute is only ten minutes, so I don't gain much from staying home, and I'll miss having people around for quick marketing coordination. But it's not a big deal, I'll adjust and see how it goes.",
+   "top_factor": "Short commute, little benefit"
+  },
+  "28": {
+   "base": 30.0,
+   "policy": 22.0,
+   "feeling": 1.0,
+   "quote": "Honestly it's nice, no commute and I can keep an eye on my parent at home. I just hope it doesn't mean less chance to learn from the seniors, and that they don't cut things because of it.",
+   "top_factor": "No commute, home with parent"
+  },
+  "2": {
+   "base": 25.0,
+   "policy": 18.0,
+   "feeling": 1.0,
+   "quote": "Honestly, cutting two and a quarter hours of commuting a day is great. I live alone though, so I'd miss the team energy, and I'm a bit worried about how sales gets done and whether I'll still be seen as a top performer.",
+   "top_factor": "Saving commute time"
+  },
+  "23": {
+   "base": 22.0,
+   "policy": 15.0,
+   "feeling": 1.0,
+   "quote": "Honestly, not commuting 68 minutes a day is nice, and I can still run my team on calls. I just worry it's harder to keep an eye on the teachers and the team will feel more distant.",
+   "top_factor": "Saved commute time"
+  },
+  "1": {
+   "base": 30.0,
+   "policy": 12.0,
+   "feeling": 2,
+   "quote": "Honestly, this is huge for me. Almost three hours a day on the road with a toddler at home was wearing me down, and now I get that time back. I'm not going anywhere if this sticks.",
+   "top_factor": "Eliminating 98-minute commute"
+  },
+  "17": {
+   "base": 22.0,
+   "policy": 12.0,
+   "feeling": 2,
+   "quote": "Honestly, no more 2+ hours on the road every day with two little kids at home is a huge relief. I just hope managing my team remotely doesn't get harder, but I'll take it.",
+   "top_factor": "Saves 2+ hours commuting"
+  },
+  "21": {
+   "base": 22.0,
+   "policy": 17.0,
+   "feeling": 1.0,
+   "quote": "Honestly, not commuting and being home when my kid gets back from school is a real plus. I just worry about managing the team through screens and whether the work-from-home setup quietly hurts how we're seen.",
+   "top_factor": "Saved commute, family time"
+  },
+  "3": {
+   "base": 30.0,
+   "policy": 20.0,
+   "feeling": 1.0,
+   "quote": "Honestly, not spending over two hours a day on the commute is great. I just hope it doesn't hurt my numbers, since a lot of my deals come from being around the team and the customers.",
+   "top_factor": "Saved commute time"
+  },
+  "33": {
+   "base": 30.0,
+   "policy": 15.0,
+   "feeling": 2,
+   "quote": "No more three hours a day on the road is huge, I'd get time back with my kid and my partner. Honestly I'm just relieved, and I'd be a lot less tempted to look around.",
+   "top_factor": "Eliminating 3-hour commute"
+  },
+  "22": {
+   "base": 14.0,
+   "policy": 11.0,
+   "feeling": 1.0,
+   "quote": "Honestly not having the commute is nice, and I can still run my team on calls. I just hope it doesn't make it harder to keep the team close or to be seen by leadership.",
+   "top_factor": "Saved commute, flexibility"
+  },
+  "36": {
+   "base": 15.0,
+   "policy": 9.0,
+   "feeling": 1.0,
+   "quote": "Honestly it's good for me, I save the commute and can be around the kids more. I just worry about being out of sight for promotions and whether the team stays as tight, but I'm not complaining.",
+   "top_factor": "Saved commute, family time"
+  },
+  "32": {
+   "base": 25.0,
+   "policy": 12.0,
+   "feeling": 2,
+   "quote": "Honestly this is great, I get almost three hours of my day back and can actually be around when my kid gets home from school. I just hope it sticks and doesn't hurt my visibility with the bosses.",
+   "top_factor": "Saving 160 minutes commuting"
+  },
+  "24": {
+   "base": 30.0,
+   "policy": 18.0,
+   "feeling": 2,
+   "quote": "Honestly, this is great. I get almost three hours of my day back and I can be home with my parent. Sales might be harder without people around, but I'll take it.",
+   "top_factor": "Saves 3 hours commuting daily"
+  },
+  "6": {
+   "base": 25.0,
+   "policy": 20.0,
+   "feeling": 1.0,
+   "quote": "Honestly, not commuting is nice and I'd save time, but for sales I'm a bit worried I'll lose the energy from the team and that people won't see my work as much. I'll take it and see how it goes.",
+   "top_factor": "Saved commute, less visibility"
+  },
+  "29": {
+   "base": 25.0,
+   "policy": 18.0,
+   "feeling": 1.0,
+   "quote": "Honestly my commute is only ten minutes so it's not a huge deal, but being home when my kid gets back from school is nice. I'd just want to make sure the equipment and internet stipend are sorted and that it doesn't mean they're quietly cutting hours.",
+   "top_factor": "Being home for my child"
+  },
+  "30": {
+   "base": 25.0,
+   "policy": 20.0,
+   "feeling": 1.0,
+   "quote": "Honestly, not commuting 66 minutes a day is nice, and I save on rent and food if I want. But living alone, I might get lonely and it'll be harder to learn from seniors, and I need to see how they track performance.",
+   "top_factor": "Saved commute time, less office contact"
+  },
+  "16": {
+   "base": 25.0,
+   "policy": 12.0,
+   "feeling": 2,
+   "quote": "Honestly, getting back over two hours a day with my kid is huge for me. I'm not going to complain, I'll just make sure my team stays on track and nobody can say remote doesn't work.",
+   "top_factor": "Saved commute, toddler time"
+  },
+  "5": {
+   "base": 30.0,
+   "policy": 20.0,
+   "feeling": 1.0,
+   "quote": "Honestly it's a relief, no more commute and I can be home when my kid gets back from school. I just hope they don't use it to cut pay or watch us even more closely.",
+   "top_factor": "Saves commute, helps childcare"
+  },
+  "8": {
+   "base": 25.0,
+   "policy": 12.0,
+   "feeling": 2,
+   "quote": "Honestly, this is a huge relief. I get almost three hours of my day back and can actually be home with my kid. I just hope it doesn't quietly hurt how visible I am for promotions.",
+   "top_factor": "Saving 2.5 hours commuting"
+  },
+  "47": {
+   "base": 15.0,
+   "policy": 13.0,
+   "feeling": 0.0,
+   "quote": "My commute is only eleven minutes, so it doesn't change much for me. Working from home is fine, but I manage people and run operations, and that goes better when we're all in the same place. I'll adapt, and I'm not going anywhere over this.",
+   "top_factor": "Short commute, little change"
+  },
+  "35": {
+   "base": 25.0,
+   "policy": 15.0,
+   "feeling": 1.0,
+   "quote": "Honestly, cutting two and a half hours of commuting a day is great, and I live alone so I can focus fine. I just hope it doesn't mean we get forgotten when it comes to promotions or that they use it as an excuse to cut people.",
+   "top_factor": "Saved commute time"
+  },
+  "45": {
+   "base": 14.0,
+   "policy": 11.0,
+   "feeling": 1.0,
+   "quote": "Honestly fine by me, I save the commute and can be around for my kid's homework. I just hope managing the ops team remotely doesn't turn into everyone being on call all the time.",
+   "top_factor": "Family time, saved commute"
+  },
+  "37": {
+   "base": 22.0,
+   "policy": 15.0,
+   "feeling": 1.0,
+   "quote": "Honestly it's fine by me, I save the commute and I can be there when my kid gets home from school. I just hope it doesn't hurt my visibility or how collaboration works with the team, and that they don't use it as a step toward cuts.",
+   "top_factor": "Saved commute, family time"
+  },
+  "18": {
+   "base": 12.0,
+   "policy": 8.0,
+   "feeling": 1.0,
+   "quote": "Honestly, saving two and a half hours a day on the commute is great, and I can still run my team fine over calls. I just hope it doesn't mean the company is cutting back, and that being out of sight doesn't hurt me with the bosses.",
+   "top_factor": "Saved 150 minutes commuting daily"
+  },
+  "15": {
+   "base": 22.0,
+   "policy": 15.0,
+   "feeling": 1.0,
+   "quote": "Honestly it's fine by me, I save a bit of time and can prep lessons at home, though my commute was short anyway. What I really worry about is the whole sector after the tutoring crackdown, not where I sit.",
+   "top_factor": "Saves time, minor change"
+  },
+  "7": {
+   "base": 25.0,
+   "policy": 20.0,
+   "feeling": 1.0,
+   "quote": "Honestly my commute is short so it's not a huge deal, but working from home means more flexibility and I can save a bit of time. I just hope it doesn't hurt how people see my work or my chances to learn from seniors.",
+   "top_factor": "Flexibility, but less visibility"
+  },
+  "42": {
+   "base": 12.0,
+   "policy": 7.0,
+   "feeling": 1.0,
+   "quote": "Honestly, not commuting almost two hours a day is a relief, and I live alone so I won't mind the quiet. I just need to make sure my team doesn't drift and that being out of sight doesn't hurt me.",
+   "top_factor": "Saves two hours commuting"
+  },
+  "27": {
+   "base": 30.0,
+   "policy": 18.0,
+   "feeling": 2,
+   "quote": "No more three hours a day on the subway, honestly that's huge. As long as my numbers and commission stay the same I'm happy, though I'll miss the team energy that helps close deals.",
+   "top_factor": "Eliminating 95-minute commute"
+  },
+  "4": {
+   "base": 22.0,
+   "policy": 12.0,
+   "feeling": 2,
+   "quote": "Honestly this is great for me. With two little kids at home, no more rushing to be in the office, and I can still do tech support from my laptop. I just hope it doesn't hurt how my work is seen or my chances to move up.",
+   "top_factor": "Childcare flexibility at home"
+  },
+  "26": {
+   "base": 30.0,
+   "policy": 18.0,
+   "feeling": 2,
+   "quote": "Honestly, this is great. I get back about three hours a day, and my job is tickets and remote support anyway. I just hope it lasts and they don't pull it back later.",
+   "top_factor": "Saving 3 hours commuting"
+  },
+  "46": {
+   "base": 12.0,
+   "policy": 9.0,
+   "feeling": 1.0,
+   "quote": "Honestly, no more 35-minute commute each way is nice, and I can still run my team fine over video. I just hope it doesn't hurt the team's cohesion or how management sees us when it comes to promotions.",
+   "top_factor": "Saved commute time"
+  },
+  "25": {
+   "base": 22.0,
+   "policy": 12.0,
+   "feeling": 2,
+   "quote": "Honestly this is great, no almost two hours of commuting a day and I can be home with my parent. I'm not going anywhere if they keep this up.",
+   "top_factor": "Saves commute, home with parent"
+  },
+  "34": {
+   "base": 30.0,
+   "policy": 18.0,
+   "feeling": 2,
+   "quote": "Honestly, getting back almost three hours a day is huge. I'm not complaining. I'd just hope it sticks and doesn't get reversed, and that the company stays stable given everything happening with the tutoring regulations.",
+   "top_factor": "Saving 3 hours commuting"
+  },
+  "41": {
+   "base": 12.0,
+   "policy": 6.0,
+   "feeling": 2,
+   "quote": "Honestly, getting back over two hours a day with the kids is a huge relief, and I can still manage the team fine from home. I just hope it doesn't mean they're quietly cutting back on us, since the industry is shaky right now.",
+   "top_factor": "Saved commute, family time"
+  },
+  "31": {
+   "base": 25.0,
+   "policy": 20.0,
+   "feeling": 1.0,
+   "quote": "Working from home is fine by me, I save the commute and can fit in more classes. My short commute means it's not a huge deal, but I'd take it. Though in spring 2021 with all the tutoring regulation news, I'm more worried about the industry than where I sit.",
+   "top_factor": "Convenience, but industry uncertainty"
+  },
+  "0": {
+   "base": 22.0,
+   "policy": 12.0,
+   "feeling": 2,
+   "quote": "Honestly this is great, I save two hours a day on the commute and can actually be there for my kid after school. I just hope it sticks and doesn't hurt how my work gets seen.",
+   "top_factor": "Saved commute, time with child"
+  },
+  "44": {
+   "base": 12.0,
+   "policy": 10.0,
+   "feeling": 1.0,
+   "quote": "Honestly my commute is short so it doesn't change much for me, but being home for the kid's school pickups is nice. My worry is managing the ops team remotely and whether this is a sign of something bigger going on with the business.",
+   "top_factor": "Flexibility, but remote management worries"
+  },
+  "19": {
+   "base": 15.0,
+   "policy": 10.0,
+   "feeling": 1.0,
+   "quote": "Honestly, no more 110 minutes on the road every day is a real relief, and my team can mostly be managed over video anyway. I just hope it doesn't mean fewer chances to be seen by leadership, and that this holds up given everything going on in the industry.",
+   "top_factor": "Saved commute time"
+  },
+  "11": {
+   "base": 22.0,
+   "policy": 12.0,
+   "feeling": 2,
+   "quote": "Honestly this is great, I get almost two and a half hours of my day back and still do the same work. I'm not going anywhere over this, if anything I'm more settled now.",
+   "top_factor": "Saved 2.4 hours commuting"
+  }
+ },
+ "expected": 48
+}

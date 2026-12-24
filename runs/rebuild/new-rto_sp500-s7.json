@@ -1,0 +1,396 @@
+{
+ "twin": "new",
+ "case": "rto_sp500",
+ "seed": 7,
+ "model": "claude-sonnet-5-5",
+ "effort": "low",
+ "via": "batch",
+ "version": "r1",
+ "answers": {
+  "2": {
+   "A": {
+    "pay": -6.0,
+    "feeling": -1.0,
+    "quote": "The commute is only 14 minutes, so it's not terrible, but I'd hate being badge-tracked and having less flexibility with my parent at home.",
+    "what_changes": "Three fixed office days weekly, tracked badges, loss of my own choice of location."
+   }
+  },
+  "32": {
+   "A": {
+    "pay": -8.0,
+    "feeling": -1.0,
+    "quote": "I can do the three days, but losing the choice and being badge-tracked after six years of good work feels like I'm not trusted.",
+    "what_changes": "Three fixed office days weekly, badge-tracked, with a 66-minute daily commute"
+   }
+  },
+  "13": {
+   "A": {
+    "pay": -9.0,
+    "feeling": -1.0,
+    "quote": "Three set days plus badge reviews means losing about 3.5 hours a week to commuting and my say over my own schedule, and I'm only 27 with recruiters in my inbox every week, so it's annoying but not the end of the world.",
+    "what_changes": "Three fixed office days weekly, 70 minutes commuting each, badge tracking, no flexibility."
+   }
+  },
+  "6": {
+   "A": {
+    "pay": -9.0,
+    "feeling": -1.0,
+    "quote": "Three days a week is about seven hours of commuting I currently get back, and the badge tracking makes it feel like they don't trust us.",
+    "what_changes": "Three fixed office days weekly, 69-minute commute each way, badge tracking"
+   }
+  },
+  "38": {
+   "A": {
+    "pay": -6.0,
+    "feeling": -1.0,
+    "quote": "Three set days isn't the end of the world, but I lose my flexibility and the tracking feels like they don't trust us.",
+    "what_changes": "Three fixed office days weekly, tracked by badge, 22-minute commute each way."
+   }
+  },
+  "11": {
+   "A": {
+    "pay": -17.0,
+    "feeling": -2,
+    "quote": "Six-plus hours a week on the road and less time with my kids, all so a badge reader can confirm I showed up, is a massive pay cut in everything but name.",
+    "what_changes": "Three fixed office days weekly, each with a 200-minute round-trip commute, badge-tracked."
+   }
+  },
+  "3": {
+   "A": {
+    "pay": -7.0,
+    "feeling": -1.0,
+    "quote": "It's not awful with a 19-minute commute, but I liked choosing my own days, and being badge-tracked feels like they don't trust me.",
+    "what_changes": "Must be in office three set days weekly, tracked, instead of my choice"
+   }
+  },
+  "10": {
+   "A": {
+    "pay": -4.0,
+    "feeling": -1.0,
+    "quote": "Eighteen minutes each way isn't terrible, but losing the freedom to decide where I work, and being badge-tracked like a junior, stings.",
+    "what_changes": "Three fixed office days weekly, badge-tracked, instead of choosing my location freely."
+   }
+  },
+  "23": {
+   "A": {
+    "pay": -5.0,
+    "feeling": -1.0,
+    "quote": "Eighteen minutes each way isn't awful, but being tracked and losing the choice stings, and with few openings out there I'll just go along with it.",
+    "what_changes": "Three fixed office days weekly with badge tracking; lose choice over where I work."
+   }
+  },
+  "0": {
+   "A": {
+    "pay": -13.0,
+    "feeling": -1.5,
+    "quote": "Three fixed days means about seven and a half extra hours of commuting a week and less time for my parent at home, and I can get recruiters on the phone tomorrow if I want a flexible job.",
+    "what_changes": "Forced 3 set office days weekly, 146 minutes daily commuting, badge tracking, lost flexibility"
+   }
+  },
+  "1": {
+   "A": {
+    "pay": -12.0,
+    "feeling": -1.5,
+    "quote": "Six hours a week in the car and less time with my kids, for work I already do fine from home, and the badge tracking feels like they don't trust us.",
+    "what_changes": "Three fixed office days weekly, 116 min commute each, badge tracking, replacing my own choice."
+   }
+  },
+  "16": {
+   "A": {
+    "pay": -12.0,
+    "feeling": -1.5,
+    "quote": "Three set days means almost six hours a week on the road and less time with my kids, plus being badge-tracked like I'm a kid myself, when I've been delivering fine from home for years.",
+    "what_changes": "Three fixed office days weekly, 114 minutes commuting each, badge tracking, less flexibility with kids"
+   }
+  },
+  "7": {
+   "A": {
+    "pay": -6.0,
+    "feeling": -1.0,
+    "quote": "I'll lose about 3 x 48 minutes of commuting a week and my freedom to plan my days, and the badge tracking feels like being watched, though I can live with it.",
+    "what_changes": "Three fixed office days weekly, tracked by badge, instead of choosing where I work."
+   }
+  },
+  "9": {
+   "A": {
+    "pay": -14.0,
+    "feeling": -1.5,
+    "quote": "Nine hours a week in the car is time I'd otherwise spend with my kids, plus extra childcare costs, and being badge-tracked feels like they don't trust us.",
+    "what_changes": "Three fixed office days weekly, 196-minute daily commute, badge tracking, VP approval for exceptions."
+   }
+  },
+  "21": {
+   "A": {
+    "pay": -8.0,
+    "feeling": -1.5,
+    "quote": "I already go in when the team needs me, so being forced in three set days with badge tracking feels like a pointless loss of trust, and with few openings out there I'd just have to take it.",
+    "what_changes": "Must commute 3 set days weekly, tracked by badge; lose choice of location."
+   }
+  },
+  "31": {
+   "A": {
+    "pay": -12.0,
+    "feeling": -1.5,
+    "quote": "Nearly eight and a half extra hours of commuting a week is a real loss of my time, and being badge-tracked on top of it feels like they don't trust us, though I'll grudgingly go because there's nowhere else to go right now.",
+    "what_changes": "Three fixed office days weekly, 164 minutes commuting each, badge tracking, VP exceptions"
+   }
+  },
+  "45": {
+   "A": {
+    "pay": -7.0,
+    "feeling": -1.0,
+    "quote": "Three days a week means about three hours of commuting I don't do now, and with few openings and an easily replaced role I'd just have to accept it.",
+    "what_changes": "Must commute three set days weekly, tracked by badge, instead of choosing"
+   }
+  },
+  "28": {
+   "A": {
+    "pay": -17.0,
+    "feeling": -2,
+    "quote": "Over three hours of commuting on each of three days, plus less time for my parent at home, is a huge loss for me, and being tracked on top of it feels like I'm not trusted.",
+    "what_changes": "Three fixed office days weekly, 188-minute daily commute, tracked badges, and VP approval needed for exceptions."
+   }
+  },
+  "12": {
+   "A": {
+    "pay": -5.0,
+    "feeling": -1.0,
+    "quote": "The commute is only 14 minutes so it's not a disaster, but being badge-tracked and losing my say over where I work feels like I'm not trusted after eight years.",
+    "what_changes": "Three fixed office days weekly, badge-tracked, instead of choosing my own location."
+   }
+  },
+  "36": {
+   "A": {
+    "pay": -14.0,
+    "feeling": -1.5,
+    "quote": "Three days a week is about 7 more hours of commuting, plus daycare juggling, for work I can do fine from home, and being tracked on top of it feels insulting.",
+    "what_changes": "Three set office days weekly, 146-minute daily commute, tracked badge swipes, less flexibility with kids."
+   }
+  },
+  "25": {
+   "A": {
+    "pay": -12.0,
+    "feeling": -1.5,
+    "quote": "Three days a week is about 9 hours on the road, and being badge-tracked like a hall monitor target is insulting when I already go in whenever the team needs me.",
+    "what_changes": "Three fixed office days weekly, 88-minute commute each way, badge tracking, loss of choice."
+   }
+  },
+  "27": {
+   "A": {
+    "pay": -12.0,
+    "feeling": -1.5,
+    "quote": "Three days a week of almost two and a half hours on the road means I miss the kids' mornings and evenings, and I'd be paying for more childcare, so it really does feel like a pay cut.",
+    "what_changes": "Three fixed office days weekly, 144 minutes commuting each, badge tracked, childcare logistics harder"
+   }
+  },
+  "40": {
+   "A": {
+    "pay": -14.0,
+    "feeling": -1.5,
+    "quote": "Three days of nearly five hours round trip with two little kids at home is real lost time, and being badge-tracked feels like I'm not trusted after 13 years.",
+    "what_changes": "Three fixed office days weekly, 144 minutes commuting each, badge tracked, exceptions need VP approval."
+   }
+  },
+  "19": {
+   "A": {
+    "pay": -6.0,
+    "feeling": -1.0,
+    "quote": "It's not the end of the world with a 21-minute commute, but losing the choice and being badge-tracked feels like being watched, and I can't easily go elsewhere right now.",
+    "what_changes": "Must be in office three set days weekly, badge-tracked, instead of choosing my own."
+   }
+  },
+  "17": {
+   "A": {
+    "pay": -4.0,
+    "feeling": -1.0,
+    "quote": "The commute is only 12 minutes so the days themselves are fine, but being badge-tracked and having to police my team over it feels like a trust downgrade after 12 years.",
+    "what_changes": "Three fixed office days weekly, badge-tracked, and I must enforce it with my team."
+   }
+  },
+  "29": {
+   "A": {
+    "pay": -6.0,
+    "feeling": -1.0,
+    "quote": "The commute is short so it's not awful, but I live alone and do my best focused work at home, and being badge-tracked like a hall monitor target is irritating.",
+    "what_changes": "Three fixed office days weekly, badge-tracked, instead of choosing my own location."
+   }
+  },
+  "37": {
+   "A": {
+    "pay": -14.0,
+    "feeling": -2,
+    "quote": "Three days a week is about 7.5 hours of commuting that I'd otherwise spend with my kids, and being tracked on badge swipes makes it feel like they don't trust us.",
+    "what_changes": "Three fixed office days weekly, 76-minute commute each way, tracked badges"
+   }
+  },
+  "22": {
+   "A": {
+    "pay": -8.0,
+    "feeling": -1.0,
+    "quote": "I don't mind seeing the team, but losing the choice and being badge-tracked feels like a step backward, and I can't easily go elsewhere right now.",
+    "what_changes": "Three fixed office days weekly, 52 min daily commute, badge tracking, flexibility lost"
+   }
+  },
+  "42": {
+   "A": {
+    "pay": -17.0,
+    "feeling": -2,
+    "quote": "Losing 10 hours a week to commuting, with badge swipes reviewed, is basically a big pay cut, and with few openings out there I can't do much about it.",
+    "what_changes": "Three set office days weekly, 200-minute round-trip commute each, badge tracking, less control"
+   }
+  },
+  "18": {
+   "A": {
+    "pay": -17.0,
+    "feeling": -2,
+    "quote": "That's about ten extra hours a week on the road, time I'd lose with my kids, and I'd also have to police my own team's badge swipes.",
+    "what_changes": "Three fixed office days weekly, 98-minute commute each way, tracked badge swipes."
+   }
+  },
+  "30": {
+   "A": {
+    "pay": -5.0,
+    "feeling": -1.0,
+    "quote": "I live alone and the commute is short, so it's not a disaster, but I'd miss deciding my own week, and being badge-tracked as a manager feels a bit insulting.",
+    "what_changes": "Three fixed office days weekly, tracked badge swipes, lose my choice of where to work"
+   }
+  },
+  "20": {
+   "A": {
+    "pay": -6.0,
+    "feeling": -1.0,
+    "quote": "I live alone and I'm 23, so the office isn't terrible, but losing my say over where I work and being badge-tracked feels like a step backward.",
+    "what_changes": "Three fixed office days weekly, tracked badges, 25-minute commute each way, less flexibility."
+   }
+  },
+  "34": {
+   "A": {
+    "pay": -7.0,
+    "feeling": -1.0,
+    "quote": "Three set days means 54 minutes of commuting each of those days, scrambling school pickups, and losing the flexibility I've relied on for years, though I can make it work.",
+    "what_changes": "Three fixed office days weekly, badge-tracked, instead of choosing where I work"
+   }
+  },
+  "33": {
+   "A": {
+    "pay": -9.0,
+    "feeling": -1.5,
+    "quote": "I'm fine going in when the team needs me, but having badge swipes reviewed and losing three days of my week to a commute feels like a real pay cut, especially when jobs elsewhere are scarce right now.",
+    "what_changes": "Three fixed office days weekly, 70 minutes commuting each, badge tracking, less control."
+   }
+  },
+  "44": {
+   "A": {
+    "pay": -15.0,
+    "feeling": -1.5,
+    "quote": "That's about 8 extra hours of commuting every week for work I already do fine from home, and I can't easily leave right now.",
+    "what_changes": "Three fixed office days weekly, 82-minute commute each way, tracked badges"
+   }
+  },
+  "39": {
+   "A": {
+    "pay": -8.0,
+    "feeling": -1.5,
+    "quote": "Three set days means 21 minutes each way and rigid school pickups, and the badge tracking feels like they don't trust us after 11 years.",
+    "what_changes": "Three fixed office days weekly, tracked badges, VP approval for exceptions; lose choice of location."
+   }
+  },
+  "15": {
+   "A": {
+    "pay": -6.0,
+    "feeling": -1.0,
+    "quote": "It's not terrible with a short commute and I live alone, but losing my flexibility and being badge-tracked feels like I'm not trusted.",
+    "what_changes": "Three fixed office days weekly, tracked badges, 20-minute commute each way"
+   }
+  },
+  "14": {
+   "A": {
+    "pay": -12.0,
+    "feeling": -1.5,
+    "quote": "Three days a week is about 8 hours of commuting that I currently get back, and being badge-tracked feels like they don't trust us.",
+    "what_changes": "Forced 3 set office days weekly, 79-minute commute each way, tracked badges."
+   }
+  },
+  "26": {
+   "A": {
+    "pay": -14.0,
+    "feeling": -1.5,
+    "quote": "Six-plus hours a week on the road for the same job is a real loss, and now I'm also the one policing badge swipes for my team.",
+    "what_changes": "Three fixed office days weekly, 200-minute daily commute, badge tracking, I must enforce it"
+   }
+  },
+  "24": {
+   "A": {
+    "pay": -14.0,
+    "feeling": -1.5,
+    "quote": "Six hours a week on the road plus school pickups falling apart is a real hit, and being badge-tracked makes it feel like they don't trust us.",
+    "what_changes": "Three fixed office days weekly, 92-minute each-way commute, tracked badges, VP exceptions."
+   }
+  },
+  "35": {
+   "A": {
+    "pay": -11.0,
+    "feeling": -1.5,
+    "quote": "Six extra hours a week stuck in the car or on the train, plus someone watching my badge, is basically a pay cut, and with few openings out there I just have to absorb it.",
+    "what_changes": "Three fixed office days weekly, 2 hours commuting each, badge tracking, lose flexibility"
+   }
+  },
+  "4": {
+   "A": {
+    "pay": -11.0,
+    "feeling": -1.5,
+    "quote": "Three set days means about 6 more hours a week on the road, less time with my parent, and being badge-tracked like I'm not trusted after seven years of delivering.",
+    "what_changes": "Three fixed office days weekly, 128 minutes commuting each, tracked badges, loss of autonomy"
+   }
+  },
+  "8": {
+   "A": {
+    "pay": -7.0,
+    "feeling": -1.0,
+    "quote": "I can live with three days in, but losing the choice and being badge-tracked feels like I'm not trusted after six years of delivering.",
+    "what_changes": "Forced 3 set office days weekly, tracked badges, about 56 minutes commuting each day"
+   }
+  },
+  "43": {
+   "A": {
+    "pay": -9.0,
+    "feeling": -1.5,
+    "quote": "With two little kids at home, losing three days of flexibility and adding 50 minutes of commuting each of those days hurts, and I can't easily go elsewhere right now.",
+    "what_changes": "Three fixed office days weekly, tracked badges, losing my choice of where I work."
+   }
+  },
+  "47": {
+   "A": {
+    "pay": -12.0,
+    "feeling": -1.5,
+    "quote": "Three days a week of almost two and a half hours on the road is time I won't have with my kids, and I can't really push back with so few jobs out there.",
+    "what_changes": "Three fixed office days weekly, 144 minutes commuting each, tracked badges"
+   }
+  },
+  "41": {
+   "A": {
+    "pay": -8.0,
+    "feeling": -1.0,
+    "quote": "Three set days plus badge tracking means school pickups and my flexibility take a real hit, and I know I can get offers elsewhere.",
+    "what_changes": "Three fixed office days weekly, tracked badges, 58 minutes of commuting each of those days."
+   }
+  },
+  "5": {
+   "A": {
+    "pay": -14.0,
+    "feeling": -1.5,
+    "quote": "Almost six hours a week on the road, plus losing control over my schedule, is a real pay cut, even if I'd grumble and adapt.",
+    "what_changes": "Three fixed office days weekly, each with a 176-minute round-trip commute, tracked by badge."
+   }
+  },
+  "46": {
+   "A": {
+    "pay": -14.0,
+    "feeling": -1.5,
+    "quote": "Three set days means almost two hours of commuting each of those days plus scrambling for school pickup, and with few jobs out there I can't really push back.",
+    "what_changes": "Three fixed office days weekly, 110 minutes commuting each, tracked badges, child logistics harder"
+   }
+  }
+ },
+ "expected": 48
+}

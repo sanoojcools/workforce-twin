@@ -1,0 +1,396 @@
+{
+ "twin": "new",
+ "case": "S1",
+ "seed": 9,
+ "model": "claude-sonnet-5-5",
+ "effort": "low",
+ "via": "batch",
+ "version": "r1",
+ "answers": {
+  "20": {
+   "S1": {
+    "pay": -14.0,
+    "feeling": -2,
+    "quote": "I'm doing the exact same job as before and suddenly I'm taking home way less, while the service people next to me lose nothing.",
+    "what_changes": "Same calls, but commission thresholds higher; earnings fall about 13% with no warning."
+   }
+  },
+  "41": {
+   "S1": {
+    "pay": -13.0,
+    "feeling": -1.5,
+    "quote": "Same calls, same effort, and suddenly I'm taking home about 13% less while the customer-service people next to me aren't touched, which feels unfair.",
+    "what_changes": "Same work, harder commission thresholds, about 13% less earnings, no notice"
+   }
+  },
+  "36": {
+   "S1": {
+    "pay": -13.0,
+    "feeling": -2,
+    "quote": "Same calls, same effort, and I'm suddenly taking home about 13% less while the customer-service people next to me aren't touched, which feels unfair.",
+    "what_changes": "Same work, harder commission thresholds, about 13% less expected earnings, no notice."
+   }
+  },
+  "44": {
+   "S1": {
+    "pay": -14.0,
+    "feeling": -1.5,
+    "quote": "Same calls, same effort, and I'm taking home about 13% less, with no warning, while the fixed-wage people next to me don't lose a cent.",
+    "what_changes": "Same work, but commission thresholds rise, cutting my expected earnings about 13%."
+   }
+  },
+  "6": {
+   "S1": {
+    "pay": -13.0,
+    "feeling": -2,
+    "quote": "Same calls, same effort, and suddenly I'm taking home 13% less, and nobody even warned us, that's just a pay cut with a nicer name.",
+    "what_changes": "Same work, commission thresholds raised, earnings drop about 13% without notice."
+   }
+  },
+  "17": {
+   "S1": {
+    "pay": -13.0,
+    "feeling": -2,
+    "quote": "Eight years of top numbers and they just move the goalposts overnight with no warning, while the fixed-wage folks next to me lose nothing.",
+    "what_changes": "Same work, harder commission thresholds; expected earnings drop about 13%, no notice."
+   }
+  },
+  "9": {
+   "S1": {
+    "pay": -13.0,
+    "feeling": -2,
+    "quote": "I do the same calls, work just as hard, and suddenly I'm paid 13% less with no warning, while the service desk people keep their pay.",
+    "what_changes": "Same work, but commission thresholds rise, cutting my expected earnings about 13%."
+   }
+  },
+  "2": {
+   "S1": {
+    "pay": -13.0,
+    "feeling": -2,
+    "quote": "Same calls, same results, and suddenly I'm paid 13% less with no warning, while the fixed-wage people next to me aren't touched, so that's just a pay cut and it stings.",
+    "what_changes": "Same work, higher commission thresholds, earnings drop about 13% without notice"
+   }
+  },
+  "22": {
+   "S1": {
+    "pay": -14.0,
+    "feeling": -2,
+    "quote": "Same calls, same effort, and suddenly I'm taking home 13% less while the fixed-wage folks next to me aren't touched, and nobody even warned us.",
+    "what_changes": "Same work, harder commission thresholds, earnings drop about 13%, no notice."
+   }
+  },
+  "46": {
+   "S1": {
+    "pay": -13.0,
+    "feeling": -1.5,
+    "quote": "Same calls, same effort, and suddenly I'm taking home about 13% less while the customer-service folks down the row aren't touched, which stings.",
+    "what_changes": "Same work, harder commission thresholds, earnings down about 13%, no notice."
+   }
+  },
+  "1": {
+   "S1": {
+    "pay": -13.0,
+    "feeling": -2,
+    "quote": "Same calls, same results, and they just move the goalposts with no warning so I get paid 13% less while the fixed-wage people get left alone.",
+    "what_changes": "Same work and hours, but commission thresholds rise, cutting my earnings about 13%."
+   }
+  },
+  "33": {
+   "S1": {
+    "pay": -14.0,
+    "feeling": -1.5,
+    "quote": "I'm doing the exact same job with two kids and a 70-minute commute each way, and suddenly I'm paid 13% less while the fixed-wage people next to me aren't touched?",
+    "what_changes": "Same work, harder commission thresholds, about 13% less pay, no warning."
+   }
+  },
+  "30": {
+   "S1": {
+    "pay": -13.0,
+    "feeling": -2,
+    "quote": "I'm doing the exact same calls for the same company and suddenly I'm paid 13% less, and nobody even warned us, while the service reps next to me keep their pay.",
+    "what_changes": "Same work, harder commission thresholds; earnings drop about 13% without notice."
+   }
+  },
+  "12": {
+   "S1": {
+    "pay": -13.0,
+    "feeling": -1.5,
+    "quote": "Same calls, same effort, and suddenly I'm taking home 13% less with no warning, while the fixed-wage folks next to me are untouched, which stings a bit too.",
+    "what_changes": "Same work, harder commission thresholds, no notice; earnings drop about 13%."
+   }
+  },
+  "24": {
+   "S1": {
+    "pay": -14.0,
+    "feeling": -2,
+    "quote": "I'm doing the exact same work and suddenly I take home 13% less, with no warning, while the service reps down the hall don't lose a dime.",
+    "what_changes": "Same calls, but harder commission thresholds; earnings drop about 13%, no notice."
+   }
+  },
+  "21": {
+   "S1": {
+    "pay": -13.0,
+    "feeling": -1.5,
+    "quote": "Same calls, same effort, and suddenly I'm taking home about 13% less while the fixed-wage folks next to me are untouched, and I have few other places to go.",
+    "what_changes": "Same work, harder commission thresholds, expected earnings drop about 13%, no notice."
+   }
+  },
+  "18": {
+   "S1": {
+    "pay": -13.0,
+    "feeling": -2,
+    "quote": "I'm doing the exact same job as before and suddenly I'm paid 13% less with a toddler at home, and the customer-service people next to me don't take the hit.",
+    "what_changes": "Same work, harder commission thresholds, about 13% less earnings, no notice"
+   }
+  },
+  "37": {
+   "S1": {
+    "pay": -13.0,
+    "feeling": -1.5,
+    "quote": "Same work, same calls, and they just moved the goalposts so I take home about 13% less, with no warning, and the fixed-wage people don't get hit at all.",
+    "what_changes": "Same calls, but harder commission thresholds; my pay drops about 13%."
+   }
+  },
+  "11": {
+   "S1": {
+    "pay": -13.0,
+    "feeling": -2,
+    "quote": "I'm doing exactly the same job as before and suddenly I'm paid 13% less for it, while the fixed-wage people next to me aren't touched at all.",
+    "what_changes": "Same work, harder commission thresholds, earnings drop about 13%, no notice."
+   }
+  },
+  "43": {
+   "S1": {
+    "pay": -14.0,
+    "feeling": -2,
+    "quote": "I'm doing exactly the same work and now I'm just taking home 13% less, and CS people next to me aren't touched, which feels unfair when there's nowhere else to go right now.",
+    "what_changes": "Same calls, but harder commission thresholds cut my earnings about 13%, no warning."
+   }
+  },
+  "13": {
+   "S1": {
+    "pay": -14.0,
+    "feeling": -1.5,
+    "quote": "Same calls, same effort, and suddenly I'm paid 13% less while the fixed-wage folks down the row aren't touched, and nobody even warned us.",
+    "what_changes": "Same work, harder commission thresholds, about 13% less earnings, no notice"
+   }
+  },
+  "42": {
+   "S1": {
+    "pay": -14.0,
+    "feeling": -2,
+    "quote": "Same calls, same effort, and suddenly I'm taking home about $120 less every paycheck with no warning, while the service folks keep theirs, and I've got a kid to cover.",
+    "what_changes": "Same work, but commission thresholds rise; my earnings drop about 13% without notice."
+   }
+  },
+  "3": {
+   "S1": {
+    "pay": -13.0,
+    "feeling": -2,
+    "quote": "I'm doing the exact same job as a top performer and getting paid 13% less for it, with no warning, while the fixed-wage people next to me aren't touched at all.",
+    "what_changes": "Same work, harder commission thresholds; my pay drops about 13% without notice."
+   }
+  },
+  "14": {
+   "S1": {
+    "pay": -14.0,
+    "feeling": -2,
+    "quote": "Same calls, same results, and suddenly I'm paid 13% less with no warning, with a toddler at home and other colleagues untouched; that's a flat-out pay cut, and it stings that they did it so abruptly.",
+    "what_changes": "Same work, harder commission thresholds; earnings drop about 13% without notice."
+   }
+  },
+  "10": {
+   "S1": {
+    "pay": -14.0,
+    "feeling": -2,
+    "quote": "I'm doing the exact same job as before, and they just cut my pay without warning while the fixed-wage people don't take a hit.",
+    "what_changes": "Same work, but commission thresholds rise and my earnings drop about 13%."
+   }
+  },
+  "38": {
+   "S1": {
+    "pay": -13.0,
+    "feeling": -1.5,
+    "quote": "Same work, same calls, and suddenly I'm taking home 13% less while the customer-service folks next to me get nothing changed. That's just a pay cut with extra steps.",
+    "what_changes": "Same calls, harder commission thresholds; earnings drop about 13% with no notice."
+   }
+  },
+  "25": {
+   "S1": {
+    "pay": -13.0,
+    "feeling": -1.5,
+    "quote": "Same work, same calls, and suddenly I'm taking home 13% less with zero warning, while the fixed-wage folks next to me are untouched, which stings.",
+    "what_changes": "Same calls, but harder commission thresholds; expected earnings drop about 13%, no notice."
+   }
+  },
+  "0": {
+   "S1": {
+    "pay": -13.0,
+    "feeling": -2,
+    "quote": "Same work, same hours, and they just quietly took 13% of my paycheck, and the people on fixed wages didn't lose a cent.",
+    "what_changes": "Same calls, harder commission thresholds, roughly 13% less pay, no notice given."
+   }
+  },
+  "27": {
+   "S1": {
+    "pay": -13.0,
+    "feeling": -1.5,
+    "quote": "Same calls, same effort, and suddenly I'm paid 13% less with no warning, while the service desk next to me isn't touched.",
+    "what_changes": "Same work, harder commission thresholds, about 13% less pay, no notice."
+   }
+  },
+  "4": {
+   "S1": {
+    "pay": -15.0,
+    "feeling": -2,
+    "quote": "I'm doing exactly the same job as before and getting paid 13% less for it, while the fixed-wage people next to me aren't touched, and nobody even warned us first.",
+    "what_changes": "Same work, but commission thresholds rise, cutting my expected earnings about 13%."
+   }
+  },
+  "40": {
+   "S1": {
+    "pay": -13.0,
+    "feeling": -1.5,
+    "quote": "Same calls, same effort, and they just moved the goalposts so I take home about 13% less, with no warning, while the fixed-wage folks next to me get nothing changed.",
+    "what_changes": "Same work, but commission thresholds rise, cutting my expected earnings about 13%."
+   }
+  },
+  "28": {
+   "S1": {
+    "pay": -13.0,
+    "feeling": -1.5,
+    "quote": "I'm doing exactly the same job and just getting paid less for it, and the fixed-wage people next to me get off scot-free, which feels pretty unfair.",
+    "what_changes": "Same work, harder commission thresholds, about 13% less expected pay, no notice"
+   }
+  },
+  "47": {
+   "S1": {
+    "pay": -13.0,
+    "feeling": -1.5,
+    "quote": "I'm doing exactly the same job and suddenly I'm taking home a lot less, with no warning, while the service reps next to me keep their pay.",
+    "what_changes": "Same work, but commission thresholds rise; expected earnings drop about 13%."
+   }
+  },
+  "5": {
+   "S1": {
+    "pay": -14.0,
+    "feeling": -2,
+    "quote": "I'm doing exactly the same job as last week and suddenly I make 13% less, while the people on fixed wages don't lose anything, and nobody even warned us.",
+    "what_changes": "Same work, harder commission thresholds, about 13% less pay, no notice"
+   }
+  },
+  "26": {
+   "S1": {
+    "pay": -13.0,
+    "feeling": -1.5,
+    "quote": "Same calls, same effort, and they just move the goalposts so I take home about 13% less, and I'm the one singled out while customer service isn't touched.",
+    "what_changes": "Same work, harder commission thresholds, earnings drop about 13% with no notice."
+   }
+  },
+  "34": {
+   "S1": {
+    "pay": -13.0,
+    "feeling": -2,
+    "quote": "Same work, no warning, and suddenly I'm taking home 13% less while the customer-service people next to me get off untouched.",
+    "what_changes": "Same calls, same hours, but commission thresholds rise, so earnings drop about 13%."
+   }
+  },
+  "45": {
+   "S1": {
+    "pay": -13.0,
+    "feeling": -1.5,
+    "quote": "Same calls, same effort, and suddenly I'm taking home about 13% less with a toddler to feed, and nobody even warned us.",
+    "what_changes": "Same work, harder commission thresholds, about 13% less expected earnings, no notice."
+   }
+  },
+  "16": {
+   "S1": {
+    "pay": -13.0,
+    "feeling": -2,
+    "quote": "I'm doing the exact same job as last week and they just cut my pay by a chunk, with two kids at home and a 94-minute commute each way.",
+    "what_changes": "Same work, harder commission thresholds, about 13% less pay, no notice."
+   }
+  },
+  "39": {
+   "S1": {
+    "pay": -13.0,
+    "feeling": -1.5,
+    "quote": "They moved the goalposts with no warning, and I'm doing the exact same job for about $120 less every paycheck, while the fixed-wage people next to me get off untouched.",
+    "what_changes": "Same work and hours, but commission thresholds rise, cutting my earnings about 13%."
+   }
+  },
+  "7": {
+   "S1": {
+    "pay": -13.0,
+    "feeling": -2,
+    "quote": "I'm doing exactly the same job as last week and suddenly I'm paid 13% less, while the fixed-wage people next to me aren't touched, and nobody even warned us.",
+    "what_changes": "Same work, higher commission thresholds, about 13% less pay, no notice"
+   }
+  },
+  "8": {
+   "S1": {
+    "pay": -14.0,
+    "feeling": -2,
+    "quote": "I'm doing exactly the same job as yesterday and suddenly I'm paid 13% less, with no warning, while the fixed-wage people next to me aren't touched.",
+    "what_changes": "Same work, but commission thresholds rise and my earnings drop about 13%."
+   }
+  },
+  "35": {
+   "S1": {
+    "pay": -14.0,
+    "feeling": -2,
+    "quote": "Same calls, same effort, and suddenly I'm taking home 13% less while the customer-service folks down the hall aren't touched, and nobody even warned us.",
+    "what_changes": "Same work, harder commission thresholds, earnings drop about 13%, no notice."
+   }
+  },
+  "19": {
+   "S1": {
+    "pay": -13.0,
+    "feeling": -1.5,
+    "quote": "I'm doing the exact same job and selling just as much, and suddenly I'm taking home noticeably less while the fixed-wage folks next to me aren't touched.",
+    "what_changes": "Same work, harder commission thresholds; my earnings drop about 13% without notice."
+   }
+  },
+  "31": {
+   "S1": {
+    "pay": -13.0,
+    "feeling": -2,
+    "quote": "Same work, same calls, and suddenly I'm taking home 13% less because they moved the goalposts without telling anyone.",
+    "what_changes": "Same calls, but harder commission thresholds; earnings drop about 13% with no notice."
+   }
+  },
+  "15": {
+   "S1": {
+    "pay": -13.0,
+    "feeling": -2,
+    "quote": "I'm doing the exact same job as one of the top people here, and suddenly I'm paid 13% less while the service team gets left alone, which feels unfair.",
+    "what_changes": "Same work, but commission thresholds rise; my earnings drop about 13%, with no notice."
+   }
+  },
+  "29": {
+   "S1": {
+    "pay": -13.0,
+    "feeling": -2,
+    "quote": "I'm doing the exact same calls, and suddenly I'm paid 13% less with no warning, while the customer-service people next to me aren't touched at all.",
+    "what_changes": "Same work, but commission thresholds rise; expected earnings drop about 13%, no notice."
+   }
+  },
+  "32": {
+   "S1": {
+    "pay": -14.0,
+    "feeling": -2,
+    "quote": "I'm doing the exact same job and suddenly I'm paid 13% less, with no warning, while the service desk next to me gets left alone, which is not okay.",
+    "what_changes": "Same work, harder commission thresholds, expected earnings down about 13%, no notice."
+   }
+  },
+  "23": {
+   "S1": {
+    "pay": -14.0,
+    "feeling": -2,
+    "quote": "I'm doing the exact same job as before and suddenly I'm paid 13% less for it, while the customer-service people next to me lose nothing.",
+    "what_changes": "Same work, harder commission thresholds; my earnings drop about 13%, no warning."
+   }
+  }
+ },
+ "expected": 48
+}

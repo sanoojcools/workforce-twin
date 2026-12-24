@@ -1,0 +1,396 @@
+{
+ "twin": "new",
+ "case": "S2",
+ "seed": 7,
+ "model": "claude-sonnet-5-5",
+ "effort": "low",
+ "via": "batch",
+ "version": "r1",
+ "answers": {
+  "33": {
+   "S2": {
+    "pay": -8.0,
+    "feeling": -1.5,
+    "quote": "They cut our commission with no warning, and only in two divisions, so I'm doing the same job for about 7% less and it feels unfair.",
+    "what_changes": "Same calls, same work, but commission formula cut; take-home down about 7%."
+   }
+  },
+  "45": {
+   "S2": {
+    "pay": -8.0,
+    "feeling": -1.5,
+    "quote": "They cut our commission with no warning while four other divisions keep theirs, and I'm doing the same job for about 7% less pay.",
+    "what_changes": "Same calls, same work, but commission formula cuts my take-home about 7%."
+   }
+  },
+  "40": {
+   "S2": {
+    "pay": -9.0,
+    "feeling": -1.5,
+    "quote": "They cut our commission with no warning while four other divisions kept theirs, which feels unfair and makes me look at other jobs.",
+    "what_changes": "Same calls, same work, but commission formula cut; take-home drops about 7%."
+   }
+  },
+  "37": {
+   "S2": {
+    "pay": -8.0,
+    "feeling": -1.5,
+    "quote": "They cut our commission overnight with no heads-up, and the other four divisions didn't get hit, so that's just a pay cut for the same work and it feels unfair.",
+    "what_changes": "Same calls, same base, but commission formula cuts my take-home about 7%, no warning."
+   }
+  },
+  "17": {
+   "S2": {
+    "pay": -8.0,
+    "feeling": -1.5,
+    "quote": "They cut our commission with no warning while four other divisions kept theirs, and as a top performer I take the biggest hit, so it's a real pay cut and it feels unfair.",
+    "what_changes": "Same calls, same work, but commission formula cuts my take-home about 7%."
+   }
+  },
+  "34": {
+   "S2": {
+    "pay": -8.0,
+    "feeling": -1.5,
+    "quote": "They cut our commission overnight with no warning, and four other divisions didn't get touched, so I'm taking home less for the exact same work with a kid to support.",
+    "what_changes": "Same calls, same work, but my commission pays about 17% less."
+   }
+  },
+  "9": {
+   "S2": {
+    "pay": -8.0,
+    "feeling": -1.5,
+    "quote": "They cut commission with zero warning, only in two divisions, and I'm one of the people bringing in the most, so it feels like getting punished for performing.",
+    "what_changes": "Same calls, same work, but commission formula cuts my pay about 7%."
+   }
+  },
+  "35": {
+   "S2": {
+    "pay": -9.0,
+    "feeling": -1.5,
+    "quote": "They cut our commission overnight with no notice, and four other divisions didn't get touched, so I'm paying for it with a toddler at home and a long commute.",
+    "what_changes": "Same calls and hours, but take-home pay drops about 7% with no warning."
+   }
+  },
+  "15": {
+   "S2": {
+    "pay": -9.0,
+    "feeling": -1.5,
+    "quote": "They cut our commission with no warning while four other divisions kept theirs, and with a toddler at home I notice every dollar.",
+    "what_changes": "Commission formula cut without notice; take-home down about 7%, other divisions untouched."
+   }
+  },
+  "46": {
+   "S2": {
+    "pay": -9.0,
+    "feeling": -1.5,
+    "quote": "They cut our commission with no warning while four other divisions kept theirs, and I can't easily go anywhere else right now, so I just have to take it.",
+    "what_changes": "Same calls, same work, but take-home pay drops about 7% with no notice."
+   }
+  },
+  "39": {
+   "S2": {
+    "pay": -9.0,
+    "feeling": -1.5,
+    "quote": "Cutting commission with no warning, and only in two divisions, tells me they'll squeeze us whenever they can, and I'm taking home 7% less for the same calls.",
+    "what_changes": "Same calls, same work, but take-home pay drops about 7%, only in my division."
+   }
+  },
+  "23": {
+   "S2": {
+    "pay": -9.0,
+    "feeling": -1.5,
+    "quote": "They cut our commission with no warning while four other divisions kept theirs, and as a top performer I'm the one who loses most.",
+    "what_changes": "Commission formula cut without notice; my take-home falls roughly 7% or more."
+   }
+  },
+  "6": {
+   "S2": {
+    "pay": -8.0,
+    "feeling": -1.5,
+    "quote": "They cut our commission with no warning while four other divisions keep theirs, and top performers like me take the biggest hit, which feels unfair.",
+    "what_changes": "Commission formula cut without notice; my take-home falls roughly 7% or more."
+   }
+  },
+  "16": {
+   "S2": {
+    "pay": -8.0,
+    "feeling": -1.5,
+    "quote": "They cut commission on just two divisions with zero notice, so I'm doing the same job for less and I'm taking calls from recruiters more seriously now.",
+    "what_changes": "Same calls, same work, but about 7% less take-home, with no warning."
+   }
+  },
+  "13": {
+   "S2": {
+    "pay": -8.0,
+    "feeling": -1.5,
+    "quote": "They cut our commission with no warning while four other divisions kept theirs, and with a toddler at home I notice every dollar.",
+    "what_changes": "Same calls, same work, but commission formula cuts my take-home about 7%."
+   }
+  },
+  "14": {
+   "S2": {
+    "pay": -9.0,
+    "feeling": -1.5,
+    "quote": "No warning, and four divisions keep the old formula? As a top performer I'm doing the same work for less, and that's the part that stings.",
+    "what_changes": "Same calls, but commission formula cut; take-home about 7% lower, only two divisions hit."
+   }
+  },
+  "24": {
+   "S2": {
+    "pay": -9.0,
+    "feeling": -1.5,
+    "quote": "They cut our commission with no warning, and only two divisions got hit, so yeah, that feels unfair and I'm not happy about it.",
+    "what_changes": "Same calls and work, but commission formula cut; take-home falls about 7%."
+   }
+  },
+  "3": {
+   "S2": {
+    "pay": -9.0,
+    "feeling": -1.5,
+    "quote": "They cut our commission with no warning while four other divisions kept theirs, and I'm one of the people bringing in the sales, so that stings.",
+    "what_changes": "Same calls, same work, but commission formula cut without notice; pay down about 7%"
+   }
+  },
+  "44": {
+   "S2": {
+    "pay": -8.0,
+    "feeling": -1.5,
+    "quote": "They cut our commission overnight with no warning, and only in two divisions, so I'm just doing the same work for less and it feels unfair.",
+    "what_changes": "Same calls and work, but commission formula cut, about 7% less take-home pay"
+   }
+  },
+  "4": {
+   "S2": {
+    "pay": -9.0,
+    "feeling": -1.5,
+    "quote": "Cutting commission with no warning, and only in our division and one other, is a pay cut and it feels unfair, especially for the people who actually produce.",
+    "what_changes": "Commission formula cut without notice; my take-home drops about 7%, only two divisions hit."
+   }
+  },
+  "21": {
+   "S2": {
+    "pay": -9.0,
+    "feeling": -1.5,
+    "quote": "No warning, and only two divisions get hit? I'm still doing the same work and my top-performer numbers now earn me less, and that stings.",
+    "what_changes": "Same calls and hours, but commission formula cut, pay down about 7%"
+   }
+  },
+  "42": {
+   "S2": {
+    "pay": -9.0,
+    "feeling": -1.5,
+    "quote": "They cut our commission overnight with no warning, and only two divisions got hit, so it feels unfair as well as costing me money.",
+    "what_changes": "Same calls, but commission formula cuts my total pay about 7%, unannounced."
+   }
+  },
+  "47": {
+   "S2": {
+    "pay": -9.0,
+    "feeling": -1.5,
+    "quote": "Same work, same calls, and they just cut my pay with no warning, and only for two divisions, which feels unfair.",
+    "what_changes": "Same calls, same base, but commission cut so take-home drops about 7%."
+   }
+  },
+  "2": {
+   "S2": {
+    "pay": -9.0,
+    "feeling": -1.5,
+    "quote": "Same calls, same targets, and they just cut my pay with no warning while four other divisions got left alone, which stings more than the money does.",
+    "what_changes": "Same calls, same work, but commission formula cuts my pay; other divisions spared."
+   }
+  },
+  "0": {
+   "S2": {
+    "pay": -10.0,
+    "feeling": -1.5,
+    "quote": "They cut our commission with no warning while four other divisions kept theirs, and as a top performer I'm taking a bigger hit than the average 7%, which feels unfair.",
+    "what_changes": "Commission formula cut without notice; my pay drops, other divisions spared"
+   }
+  },
+  "1": {
+   "S2": {
+    "pay": -9.0,
+    "feeling": -1.5,
+    "quote": "They cut our commission with no warning while four other divisions kept theirs, and I'm one of the people bringing in the most sales, so that stings.",
+    "what_changes": "Commission formula cut without notice; my take-home drops about 7%, four divisions unaffected."
+   }
+  },
+  "43": {
+   "S2": {
+    "pay": -9.0,
+    "feeling": -1.5,
+    "quote": "They cut our commission overnight while four other divisions kept theirs, and I can't easily go anywhere else right now, so I just have to eat it.",
+    "what_changes": "Same calls, same work, but about 7% less take-home pay, no notice."
+   }
+  },
+  "26": {
+   "S2": {
+    "pay": -8.0,
+    "feeling": -1.5,
+    "quote": "Same calls, same effort, and they just cut my pay with no warning, and only in two divisions, which feels pretty unfair when I'm covering care for my parent at home.",
+    "what_changes": "Same work, same calls, but commission formula cut; take-home down about 7%"
+   }
+  },
+  "30": {
+   "S2": {
+    "pay": -9.0,
+    "feeling": -1.5,
+    "quote": "Same work, same targets, and I'm suddenly paid 7% less with no warning while four other divisions weren't touched, which stings.",
+    "what_changes": "Same calls, but commission cut; take-home about 7% lower, other divisions unaffected."
+   }
+  },
+  "31": {
+   "S2": {
+    "pay": -9.0,
+    "feeling": -1.5,
+    "quote": "Cutting our commission with no warning while four other divisions keep theirs feels unfair, and I'm doing the same work for about 7% less.",
+    "what_changes": "Same calls, but commission formula cut; take-home falls about 7%, no notice."
+   }
+  },
+  "32": {
+   "S2": {
+    "pay": -9.0,
+    "feeling": -1.5,
+    "quote": "They cut our commission with no warning while four other divisions kept theirs, which feels unfair, and I'm out about seven percent of my pay for the exact same calls.",
+    "what_changes": "Same work and hours, but commission formula cut, take-home down about 7%"
+   }
+  },
+  "7": {
+   "S2": {
+    "pay": -9.0,
+    "feeling": -1.5,
+    "quote": "They cut commission in just two divisions with zero warning, and I'm one of the people bringing in the most, so it feels like a slap and a real hit to my paycheck.",
+    "what_changes": "Same calls, same work, but commission formula cut with no notice"
+   }
+  },
+  "19": {
+   "S2": {
+    "pay": -9.0,
+    "feeling": -1.5,
+    "quote": "I'm doing the exact same job and hitting the same numbers, and they just quietly cut my pay with no warning, and only in two divisions, which feels pretty unfair.",
+    "what_changes": "Same calls, same work, but commission formula cuts my pay about 7% or more."
+   }
+  },
+  "27": {
+   "S2": {
+    "pay": -8.0,
+    "feeling": -1.5,
+    "quote": "Doing the exact same job for about 7% less, with no warning, and other divisions didn't get hit? That's not okay.",
+    "what_changes": "Same calls, same work, but commission formula cut; take-home down about 7%."
+   }
+  },
+  "28": {
+   "S2": {
+    "pay": -9.0,
+    "feeling": -1.5,
+    "quote": "Same work, same calls, and I'm just handed 7% less with no warning while four other divisions get left alone, which stings with two kids at home.",
+    "what_changes": "Same calls, but commission formula cut; take-home down about 7%, other divisions spared."
+   }
+  },
+  "25": {
+   "S2": {
+    "pay": -8.0,
+    "feeling": -1.5,
+    "quote": "No warning, and only two divisions get hit? That's a straight pay cut and it feels unfair, especially when I can get recruiter offers every week.",
+    "what_changes": "Same calls and work, but commission formula cuts my take-home about 7%."
+   }
+  },
+  "20": {
+   "S2": {
+    "pay": -9.0,
+    "feeling": -1.5,
+    "quote": "They cut our commission with no warning while four other divisions got left alone, and as a top performer I take that personally, and it costs me real money every month.",
+    "what_changes": "Same calls, same work, but commission formula cuts my pay without notice"
+   }
+  },
+  "36": {
+   "S2": {
+    "pay": -8.0,
+    "feeling": -1.5,
+    "quote": "They cut our commission with no warning while four other divisions kept theirs, and that's just not fair when I'm doing the same work for less money.",
+    "what_changes": "Same calls, but commission formula cuts my take-home about 7%, no notice."
+   }
+  },
+  "41": {
+   "S2": {
+    "pay": -9.0,
+    "feeling": -1.5,
+    "quote": "Same calls, same targets, and I'm just handed 7% less with no warning, and four other divisions keep their rates, which is a joke.",
+    "what_changes": "Same calls, same work, but commission formula cut; take-home down about 7%"
+   }
+  },
+  "5": {
+   "S2": {
+    "pay": -8.0,
+    "feeling": -1.5,
+    "quote": "I'm one of the top people here, and they cut my commission with no warning while four other divisions got left alone? That's not okay.",
+    "what_changes": "Same calls, same work, but commission formula cuts my pay about 7%."
+   }
+  },
+  "18": {
+   "S2": {
+    "pay": -9.0,
+    "feeling": -1.5,
+    "quote": "They cut our commission with no warning, and other divisions didn't get hit, so it feels unfair as well as costing me money.",
+    "what_changes": "Same calls, same work, but commission formula cuts my take-home about 7%."
+   }
+  },
+  "10": {
+   "S2": {
+    "pay": -8.0,
+    "feeling": -1.5,
+    "quote": "They cut our commission with no warning while four other divisions kept theirs, and I'm carrying an elderly parent at home, so that stings.",
+    "what_changes": "Same calls, same work, but commission formula cut; take-home down about 7%."
+   }
+  },
+  "12": {
+   "S2": {
+    "pay": -9.0,
+    "feeling": -1.5,
+    "quote": "No warning, and only two divisions get hit? Top performers like me lose the most, and that's not okay.",
+    "what_changes": "Commission formula cut without notice; my take-home falls about 7%, or more as a top performer."
+   }
+  },
+  "8": {
+   "S2": {
+    "pay": -9.0,
+    "feeling": -1.5,
+    "quote": "Same calls, same hours, and I'm just handed a pay cut with no warning, and it only hits two divisions, which feels unfair.",
+    "what_changes": "Same work, but commission formula cut; take-home about 7% lower, only my division hit."
+   }
+  },
+  "22": {
+   "S2": {
+    "pay": -8.0,
+    "feeling": -1.5,
+    "quote": "Same calls, same effort, and I'm just paid less for it, and only in our division, which feels unfair, especially with no heads-up.",
+    "what_changes": "Same work, but commission formula cut; take-home about 7% lower, no notice."
+   }
+  },
+  "11": {
+   "S2": {
+    "pay": -8.0,
+    "feeling": -1.5,
+    "quote": "They cut my commission with no warning, only in two divisions, and I'm one of the people actually carrying the numbers, so yeah, that stings.",
+    "what_changes": "Same calls and work, but commission formula cuts my take-home about 7%."
+   }
+  },
+  "38": {
+   "S2": {
+    "pay": -7.0,
+    "feeling": -1.5,
+    "quote": "They cut our commission with no warning while four other divisions kept theirs, which feels unfair and makes me look at other listings.",
+    "what_changes": "Same calls, same work, but commission formula cuts my take-home about 7%."
+   }
+  },
+  "29": {
+   "S2": {
+    "pay": -9.0,
+    "feeling": -1.5,
+    "quote": "They cut our commission with no warning while four other divisions kept theirs, which feels unfair and tells me how they see us.",
+    "what_changes": "Same calls, same work, but commission formula cut; take-home down about 7%."
+   }
+  }
+ },
+ "expected": 48
+}

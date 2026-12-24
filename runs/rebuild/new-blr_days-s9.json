@@ -1,0 +1,972 @@
+{
+ "twin": "new",
+ "case": "blr_days",
+ "seed": 9,
+ "model": "claude-sonnet-5-5",
+ "effort": "low",
+ "via": "batch",
+ "version": "r1",
+ "answers": {
+  "9": {
+   "D3": {
+    "pay": -6.0,
+    "feeling": -1.0,
+    "quote": "An extra 3 hours on the road every week and no say in which days, it's annoying but I can live with it.",
+    "what_changes": "One more office day weekly, and the days are fixed by the team"
+   },
+   "D4": {
+    "pay": -13.0,
+    "feeling": -1.5,
+    "quote": "Nearly 12 hours a week in traffic, that eats my evenings and sleep, and it really feels like a pay cut.",
+    "what_changes": "Two more commute days weekly, days fixed; most home time gone"
+   },
+   "D5": {
+    "pay": -20.0,
+    "feeling": -2,
+    "quote": "Almost 15 hours a week on the road, I'd have no life outside work and other centres still offer hybrid.",
+    "what_changes": "Three more commute days weekly; no home days at all"
+   }
+  },
+  "10": {
+   "D3": {
+    "pay": -3.0,
+    "feeling": -1.0,
+    "quote": "One more day in and fixed days is a bit annoying, but I can live with it; the commute is only 34 minutes.",
+    "what_changes": "One extra office day weekly, and the days are fixed by the team"
+   },
+   "D4": {
+    "pay": -7.0,
+    "feeling": -1.0,
+    "quote": "Four days is a real hit to my week, about 2.5 more hours of travel and almost no flexibility.",
+    "what_changes": "Two extra office days weekly, fixed days, little home flexibility left"
+   },
+   "D5": {
+    "pay": -11.0,
+    "feeling": -2,
+    "quote": "Five days in with no flexibility feels like a clear step backwards when other centres still offer hybrid.",
+    "what_changes": "Three extra office days weekly, no remote work at all"
+   }
+  },
+  "1": {
+   "D3": {
+    "pay": -5.0,
+    "feeling": -1.0,
+    "quote": "One extra commute day and losing my choice of days is annoying, but I can live with it.",
+    "what_changes": "One more office day weekly, and the days are fixed by the team"
+   },
+   "D4": {
+    "pay": -11.0,
+    "feeling": -1.5,
+    "quote": "Four days means almost two extra hours of traffic a day, and my week is gone.",
+    "what_changes": "Two more commute days weekly, with fixed days and little remote time"
+   },
+   "D5": {
+    "pay": -17.0,
+    "feeling": -2,
+    "quote": "Five days in traffic is a real pay cut for me, and other centres still offer hybrid.",
+    "what_changes": "Three more commute days weekly, no remote flexibility at all"
+   }
+  },
+  "40": {
+   "D3": {
+    "pay": -6.0,
+    "feeling": -1.0,
+    "quote": "An extra 2.5 hours of travel every week, on days someone else picked, is annoying but I can live with it.",
+    "what_changes": "One extra office day weekly, and the days are no longer my choice."
+   },
+   "D4": {
+    "pay": -13.0,
+    "feeling": -1.5,
+    "quote": "Four days means I lose most of my week to the road, and I'd want real money for that.",
+    "what_changes": "Two extra office days weekly, fixed days, around 10 extra commute hours."
+   },
+   "D5": {
+    "pay": -20.0,
+    "feeling": -2,
+    "quote": "Five days with a 76-minute commute each way eats my evenings and sleep, and other centres still offer hybrid.",
+    "what_changes": "Office every day, three extra commutes weekly, no home days at all."
+   }
+  },
+  "42": {
+   "D3": {
+    "pay": -5.0,
+    "feeling": -1.0,
+    "quote": "One more day in that traffic, about three hours on the road, and I lose choice of days, but I can live with it.",
+    "what_changes": "One extra office day weekly, and the days are fixed by the team."
+   },
+   "D4": {
+    "pay": -11.0,
+    "feeling": -1.0,
+    "quote": "Four days is a big chunk of my week gone to the road, and my evenings with my partner shrink.",
+    "what_changes": "Two extra office days weekly, fixed days, about 6 hours commuting daily."
+   },
+   "D5": {
+    "pay": -17.0,
+    "feeling": -2,
+    "quote": "Five days at roughly three hours of commute a day is basically a pay cut, and I have little room to push back.",
+    "what_changes": "Three extra commute days; no remote days left at all."
+   }
+  },
+  "16": {
+   "D3": {
+    "pay": -8.0,
+    "feeling": -1.0,
+    "quote": "One more day is about three more hours on the road away from my toddler, and losing the choice of days makes it harder to plan childcare.",
+    "what_changes": "One extra office day weekly, and days fixed by team, not chosen"
+   },
+   "D4": {
+    "pay": -17.0,
+    "feeling": -2,
+    "quote": "Four days means I leave before my child wakes and get back near bedtime, which is a big loss for me.",
+    "what_changes": "Two extra office days weekly, fixed days, about six more commute hours"
+   },
+   "D5": {
+    "pay": -27.0,
+    "feeling": -2,
+    "quote": "Five days with a 95-minute commute each way is nearly unlivable with a toddler; I'd need a very large raise to accept it.",
+    "what_changes": "Three extra office days, no home days, about 16 hours commuting weekly"
+   }
+  },
+  "22": {
+   "D3": {
+    "pay": -4.0,
+    "feeling": -1.0,
+    "quote": "One more day in traffic is annoying, but I can live with three days if the team days are sensible.",
+    "what_changes": "One extra office day weekly; days fixed by team, not me"
+   },
+   "D4": {
+    "pay": -9.0,
+    "feeling": -1.0,
+    "quote": "Four days means almost my whole week goes to commuting, and I'd barely have time for anything else.",
+    "what_changes": "Two extra office days weekly, fixed days, about 2 more hours commuting each"
+   },
+   "D5": {
+    "pay": -14.0,
+    "feeling": -2,
+    "quote": "Five days is nearly 10 hours a week lost on the road, it's a real pay cut for me.",
+    "what_changes": "Three extra commute days; no home days at all"
+   }
+  },
+  "12": {
+   "D3": {
+    "pay": -6.0,
+    "feeling": -1.0,
+    "quote": "An extra three hours of commute every week and no choice of days is annoying, but I can live with it.",
+    "what_changes": "One extra office day weekly, and days fixed by team, not me"
+   },
+   "D4": {
+    "pay": -13.0,
+    "feeling": -1.5,
+    "quote": "Four days means I lose most of my week to traffic, and I'd want real money or flexibility to make up for it.",
+    "what_changes": "Two extra office days weekly, fixed days, about 6 more commute hours"
+   },
+   "D5": {
+    "pay": -20.0,
+    "feeling": -2,
+    "quote": "Five days at 90 minutes each way is brutal; I'd basically lose all my time outside work and sleep.",
+    "what_changes": "Office every day; 15 hours of weekly commute, no home days"
+   }
+  },
+  "14": {
+   "D3": {
+    "pay": -5.0,
+    "feeling": -1.0,
+    "quote": "One more day in traffic is annoying, and losing my choice of days stings a bit, but I can live with it.",
+    "what_changes": "One extra office day weekly, and the days are fixed for me."
+   },
+   "D4": {
+    "pay": -11.0,
+    "feeling": -1.0,
+    "quote": "Four days means almost 10 hours a week on the road, and that eats my evenings and gym time.",
+    "what_changes": "Two extra commute days weekly, fixed days, little home focus time left."
+   },
+   "D5": {
+    "pay": -17.0,
+    "feeling": -2,
+    "quote": "Five days is basically a big pay cut for me, since other centres still offer hybrid and I'd feel it.",
+    "what_changes": "Five commute days weekly, about 12 hours on the road, no home days."
+   }
+  },
+  "24": {
+   "D3": {
+    "pay": -5.0,
+    "feeling": -1.0,
+    "quote": "One more day is about two and a half hours of commuting, and now I can't pick which days, but I can live with it.",
+    "what_changes": "One extra office day weekly, and the days are no longer my choice."
+   },
+   "D4": {
+    "pay": -11.0,
+    "feeling": -1.0,
+    "quote": "Four days means I'm basically spending my week in traffic, and I'd start comparing offers from other centres seriously.",
+    "what_changes": "Two extra commute days weekly, fixed days, almost no home focus time."
+   },
+   "D5": {
+    "pay": -17.0,
+    "feeling": -2,
+    "quote": "Five days is a huge loss of my time and energy, and other centres still offer hybrid, so this feels like a real pay cut.",
+    "what_changes": "Three extra commute days weekly, over 10 hours more travel, no flexibility."
+   }
+  },
+  "44": {
+   "D3": {
+    "pay": -4.0,
+    "feeling": -1.0,
+    "quote": "One more day of two hours on the road, and I lose the choice of days, but I can live with it.",
+    "what_changes": "One more office day weekly, and the days are fixed by the team."
+   },
+   "D4": {
+    "pay": -9.0,
+    "feeling": -1.0,
+    "quote": "Four days means eight hours a week on the road, and my evenings are mostly gone.",
+    "what_changes": "Two more office days weekly, with fixed days, and less time at home."
+   },
+   "D5": {
+    "pay": -14.0,
+    "feeling": -2,
+    "quote": "Five days is like losing a whole day of my life every week to traffic, and I live alone so I have errands and chores to squeeze in too.",
+    "what_changes": "Three more office days, so 10 hours a week commuting, with no home days."
+   }
+  },
+  "3": {
+   "D3": {
+    "pay": -7.0,
+    "feeling": -1.0,
+    "quote": "An extra 2.7 hours on the road each week, and I can't pick my days around my parent's appointments, so it's annoying but I can manage it.",
+    "what_changes": "One extra office day weekly, and the days are no longer my choice"
+   },
+   "D4": {
+    "pay": -15.0,
+    "feeling": -1.5,
+    "quote": "Four days means about 11 hours a week in traffic, and I'd barely see my parent on weekdays, so I'd feel it as a real pay cut.",
+    "what_changes": "Two extra commute days weekly, fixed days, little time left at home"
+   },
+   "D5": {
+    "pay": -23.0,
+    "feeling": -2,
+    "quote": "Five days means almost 14 hours a week commuting, nothing left for my parent or myself, and other centres still offer hybrid.",
+    "what_changes": "Three extra commute days weekly, no home days, about 14 hours in traffic"
+   }
+  },
+  "33": {
+   "D3": {
+    "pay": -6.0,
+    "feeling": -1.0,
+    "quote": "One more day means about 160 more minutes on the road, and I lose the freedom to pick my days.",
+    "what_changes": "One extra office day weekly, and the days are no longer my choice."
+   },
+   "D4": {
+    "pay": -13.0,
+    "feeling": -1.5,
+    "quote": "Four days in means I'm on the road about 13 hours a week, and there's hardly any evening left.",
+    "what_changes": "Two extra office days weekly, fixed days, about 5 extra commute hours."
+   },
+   "D5": {
+    "pay": -19.0,
+    "feeling": -2,
+    "quote": "Five days with 160 minutes of commuting each day is exhausting, and it feels like a big pay cut.",
+    "what_changes": "Three extra office days weekly; no home days at all."
+   }
+  },
+  "28": {
+   "D3": {
+    "pay": -7.0,
+    "feeling": -1.0,
+    "quote": "An extra 3.3 hours of travel every week, on days I don't even get to pick, is a real loss.",
+    "what_changes": "One extra office day weekly, and the days are no longer my choice."
+   },
+   "D4": {
+    "pay": -15.0,
+    "feeling": -1.5,
+    "quote": "Four days means roughly 13 hours a week in traffic, and that's most of my free time gone.",
+    "what_changes": "Two extra commute days weekly, with fixed days and little home time."
+   },
+   "D5": {
+    "pay": -23.0,
+    "feeling": -2,
+    "quote": "Five days of 99-minute commutes each way is brutal, and I know other centres still offer hybrid.",
+    "what_changes": "Three extra commute days; remote work disappears entirely, about 16.5 hours travelling weekly."
+   }
+  },
+  "15": {
+   "D3": {
+    "pay": -1.5,
+    "feeling": -0.5,
+    "quote": "My commute is short so one more day is fine, I just lose a bit of choice over which days.",
+    "what_changes": "One extra office day weekly, and days fixed by team"
+   },
+   "D4": {
+    "pay": -3.5,
+    "feeling": -1.0,
+    "quote": "Four days is annoying, I'd lose most of my flexibility even though the commute isn't bad.",
+    "what_changes": "Two extra office days weekly, fixed days, little home time"
+   },
+   "D5": {
+    "pay": -6.0,
+    "feeling": -1.5,
+    "quote": "Five days means no flexibility at all, and other centres still offer hybrid so it feels like a step backwards.",
+    "what_changes": "Fully in office, no remote days at all"
+   }
+  },
+  "21": {
+   "D3": {
+    "pay": -2.0,
+    "feeling": -0.5,
+    "quote": "Three days is fine for me since I live close, I just lose a bit of flexibility with the kids.",
+    "what_changes": "One extra office day weekly, days fixed; 11-minute commute only"
+   },
+   "D4": {
+    "pay": -4.0,
+    "feeling": -1.0,
+    "quote": "Four days is annoying with two little ones at home, but my commute is short so I can manage.",
+    "what_changes": "Two extra office days weekly, fixed days, less time at home"
+   },
+   "D5": {
+    "pay": -7.0,
+    "feeling": -1.0,
+    "quote": "Five days hurts because I lose all flexibility for the kids, though at least I'm only 11 minutes away.",
+    "what_changes": "Full-time office, no home days, less flexibility for childcare"
+   }
+  },
+  "37": {
+   "D3": {
+    "pay": -6.0,
+    "feeling": -1.0,
+    "quote": "Another 3+ hours on the road every week, and I can't even pick my days, which is annoying but I'd cope.",
+    "what_changes": "One extra office day weekly, and the days are no longer my choice."
+   },
+   "D4": {
+    "pay": -13.0,
+    "feeling": -1.5,
+    "quote": "Four days means I'm spending nearly 13 hours a week in traffic and I'd have little energy left for anything else.",
+    "what_changes": "Two extra office days weekly, fixed days, about 6.5 more hours commuting."
+   },
+   "D5": {
+    "pay": -20.0,
+    "feeling": -2,
+    "quote": "Five days with a 98-minute commute each way eats my whole life, and other places still offer hybrid.",
+    "what_changes": "Office every day, three extra days, about 10 more commute hours weekly."
+   }
+  },
+  "17": {
+   "D3": {
+    "pay": -3.0,
+    "feeling": -1.0,
+    "quote": "One more commute day and no choice of days is annoying, but I can live with it.",
+    "what_changes": "One extra office day weekly, and the days are fixed by the team"
+   },
+   "D4": {
+    "pay": -7.0,
+    "feeling": -1.0,
+    "quote": "Four days in is really cutting into my time, and other places still offer hybrid.",
+    "what_changes": "Two extra office days weekly, fixed days, little home time"
+   },
+   "D5": {
+    "pay": -11.0,
+    "feeling": -2,
+    "quote": "Five days in is basically a pay cut for me, about 66 minutes of travel every day for no clear gain.",
+    "what_changes": "Office every day: three extra commutes, no remote flexibility at all"
+   }
+  },
+  "45": {
+   "D3": {
+    "pay": -5.0,
+    "feeling": -1.0,
+    "quote": "One more day of that 76-minute crawl each way is annoying, but I can live with three days.",
+    "what_changes": "One extra office day weekly, and the days are fixed by the team."
+   },
+   "D4": {
+    "pay": -10.0,
+    "feeling": -1.0,
+    "quote": "Four days means my week is basically work and traffic, and I live alone so there's no one to share the load at home.",
+    "what_changes": "Two extra office days weekly, about 5 more hours commuting, fixed days."
+   },
+   "D5": {
+    "pay": -15.0,
+    "feeling": -2,
+    "quote": "Five days at 76 minutes each way is over 12 hours a week on the road, and with few openings out there I'd just have to take it.",
+    "what_changes": "Three extra office days weekly, about 7.5 more hours of commuting."
+   }
+  },
+  "41": {
+   "D3": {
+    "pay": -6.0,
+    "feeling": -1.0,
+    "quote": "One more day is about three extra hours on the road, and I lose choosing my own days, which is annoying but I can live with it.",
+    "what_changes": "One extra office day weekly, and days are fixed by team."
+   },
+   "D4": {
+    "pay": -13.0,
+    "feeling": -1.5,
+    "quote": "Four days means almost six extra hours on the road every week, and my evenings and sleep take the hit.",
+    "what_changes": "Two extra commute days weekly; only one home day, fixed."
+   },
+   "D5": {
+    "pay": -20.0,
+    "feeling": -2,
+    "quote": "Five days at 86 minutes each way is about 14 hours a week in traffic, and that is basically a big pay cut for me.",
+    "what_changes": "Three extra commute days; no home days at all."
+   }
+  },
+  "13": {
+   "D3": {
+    "pay": -2.0,
+    "feeling": -0.5,
+    "quote": "One more day is manageable with my short commute, but I'd miss choosing my own days.",
+    "what_changes": "One extra office day weekly, and the days are fixed by team."
+   },
+   "D4": {
+    "pay": -5.0,
+    "feeling": -1.0,
+    "quote": "Four days leaves little focus time at home, though my commute is short so it's not awful.",
+    "what_changes": "Two extra office days weekly, with fixed team days."
+   },
+   "D5": {
+    "pay": -8.0,
+    "feeling": -1.5,
+    "quote": "Full office means no flexibility, and I know other centres still offer hybrid.",
+    "what_changes": "Three extra office days; no remote flexibility at all."
+   }
+  },
+  "4": {
+   "D3": {
+    "pay": -1.5,
+    "feeling": -0.5,
+    "quote": "With an 11-minute commute it's barely a hassle, though I'd rather pick my own days.",
+    "what_changes": "One more office day weekly, and days fixed by team"
+   },
+   "D4": {
+    "pay": -3.5,
+    "feeling": -1.0,
+    "quote": "My commute is short so it's tolerable, but I lose the focus days and the flexibility.",
+    "what_changes": "Two more office days weekly, fixed days, little home flexibility"
+   },
+   "D5": {
+    "pay": -6.0,
+    "feeling": -1.5,
+    "quote": "Five days is a real loss of flexibility, and other centres still offer hybrid, so I'd notice that.",
+    "what_changes": "Full-time office, no home days at all"
+   }
+  },
+  "18": {
+   "D3": {
+    "pay": -3.0,
+    "feeling": -1.0,
+    "quote": "One more day is manageable, and fixed team days might even help collaboration, but I lose some flexibility.",
+    "what_changes": "One extra office day weekly, and the days are fixed by the team."
+   },
+   "D4": {
+    "pay": -7.0,
+    "feeling": -1.0,
+    "quote": "Four days means about 5 extra commute hours a week and almost no flexibility, which I'd really feel.",
+    "what_changes": "Two extra office days weekly, fixed days, little remote time left."
+   },
+   "D5": {
+    "pay": -11.0,
+    "feeling": -2,
+    "quote": "Five days in traffic is like losing a chunk of my life every week, and other centres still offer hybrid.",
+    "what_changes": "Five office days weekly; all remote flexibility is gone, with 3 more commutes."
+   }
+  },
+  "47": {
+   "D3": {
+    "pay": -3.0,
+    "feeling": -1.0,
+    "quote": "One more day is manageable with a 28-minute commute, though fixed days make school pickups harder to juggle.",
+    "what_changes": "One extra office day weekly, and the days are fixed by the team."
+   },
+   "D4": {
+    "pay": -7.0,
+    "feeling": -1.0,
+    "quote": "Four days means I'm barely home before the kids sleep, and I can't swap days when something comes up.",
+    "what_changes": "Two extra office days weekly, with fixed team days, so little home time."
+   },
+   "D5": {
+    "pay": -11.0,
+    "feeling": -2,
+    "quote": "Five days feels like a real pay cut, and with few openings elsewhere I'd just have to absorb it.",
+    "what_changes": "Office every day, so no remote flexibility for family needs."
+   }
+  },
+  "5": {
+   "D3": {
+    "pay": -1.0,
+    "feeling": 0.0,
+    "quote": "Honestly it's fine for me since I live close, though fixed days are a bit rigid with a toddler.",
+    "what_changes": "One more office day, fixed days; 11-minute commute makes it cheap."
+   },
+   "D4": {
+    "pay": -4.0,
+    "feeling": -1.0,
+    "quote": "My commute is short so I can cope, but losing nearly all home days with a toddler stings.",
+    "what_changes": "Four fixed office days; less home time with toddler, little flexibility."
+   },
+   "D5": {
+    "pay": -8.0,
+    "feeling": -1.0,
+    "quote": "Five days is a real step back, and with recruiters calling weekly I'd feel the policy is out of step.",
+    "what_changes": "Full-time office; no home days, no flexibility for toddler or focus work."
+   }
+  },
+  "38": {
+   "D3": {
+    "pay": -3.0,
+    "feeling": -1.0,
+    "quote": "One more day in and no choice of which days, it's a bit annoying, but my commute is short so I can live with it.",
+    "what_changes": "One extra office day weekly, and the days are fixed by the team."
+   },
+   "D4": {
+    "pay": -7.0,
+    "feeling": -1.0,
+    "quote": "Four days in means I'm losing real hours and flexibility, and I'd start looking at other hybrid options.",
+    "what_changes": "Two extra office days weekly, fixed days, little home time left."
+   },
+   "D5": {
+    "pay": -11.0,
+    "feeling": -2,
+    "quote": "Full office every day is basically a pay cut for me, and other centres still offer hybrid, so this feels like a step backwards.",
+    "what_changes": "Five days in office every week, no remote days at all."
+   }
+  },
+  "29": {
+   "D3": {
+    "pay": -6.0,
+    "feeling": -1.0,
+    "quote": "It's one more day of almost three hours on the road, and I lose the freedom to pick my days, which is annoying but I can live with it.",
+    "what_changes": "One more office day weekly, and the days are fixed for me"
+   },
+   "D4": {
+    "pay": -12.0,
+    "feeling": -1.5,
+    "quote": "Four days is about eleven extra hours a week on the road, so I'd barely have an evening left.",
+    "what_changes": "Two more office days weekly, fixed days, around 170 minutes commuting each"
+   },
+   "D5": {
+    "pay": -18.0,
+    "feeling": -2,
+    "quote": "Five days means I'm leaving in the dark and coming home exhausted, and other centres still offer hybrid, so this feels like a real step backwards.",
+    "what_changes": "Office every day, no remote days, about 14 hours weekly commuting"
+   }
+  },
+  "7": {
+   "D3": {
+    "pay": -6.0,
+    "feeling": -1.0,
+    "quote": "It's one extra day of almost two hours on the road, and I can't swap days around my parent's appointments anymore.",
+    "what_changes": "One more office day, and the days are fixed by the team."
+   },
+   "D4": {
+    "pay": -13.0,
+    "feeling": -1.5,
+    "quote": "I'd lose most of my week to traffic, and my parent would be alone at home much more.",
+    "what_changes": "Four fixed office days, which is about 7.5 hours of commuting a week."
+   },
+   "D5": {
+    "pay": -20.0,
+    "feeling": -2,
+    "quote": "That's like a big pay cut: no flexibility, no time for my parent, and I'd be exhausted every day.",
+    "what_changes": "Five days in the office, about 9.5 hours of commuting a week, with no home days."
+   }
+  },
+  "27": {
+   "D3": {
+    "pay": -5.0,
+    "feeling": -1.0,
+    "quote": "An extra 3 hours of commuting every week hurts, and I lose the choice of days, but I can live with it.",
+    "what_changes": "One extra office day weekly, and days are fixed by team"
+   },
+   "D4": {
+    "pay": -11.0,
+    "feeling": -1.5,
+    "quote": "That's about 6 more hours on the road each week, and my focused work and evenings suffer.",
+    "what_changes": "Two extra commute days weekly; only one day at home"
+   },
+   "D5": {
+    "pay": -17.0,
+    "feeling": -2,
+    "quote": "Nearly 15 hours a week commuting is brutal, and other centres still offer hybrid, so this feels like a real cut.",
+    "what_changes": "Full office every day; three extra commutes, no home days"
+   }
+  },
+  "26": {
+   "D3": {
+    "pay": -4.0,
+    "feeling": -1.0,
+    "quote": "One more day is manageable with a 31-minute commute, but I'd miss choosing which days I go in around my toddler.",
+    "what_changes": "One extra office day weekly, and the days are fixed by the team"
+   },
+   "D4": {
+    "pay": -9.0,
+    "feeling": -1.0,
+    "quote": "Four days means over five hours a week commuting and barely any evenings with my little one.",
+    "what_changes": "Two extra office days weekly, fixed days, little home time"
+   },
+   "D5": {
+    "pay": -14.0,
+    "feeling": -2,
+    "quote": "Five days in the office is basically a pay cut for me, and other centres still offer hybrid.",
+    "what_changes": "Office every day, no home days, about 5 hours commuting weekly"
+   }
+  },
+  "2": {
+   "D3": {
+    "pay": -3.0,
+    "feeling": -1.0,
+    "quote": "One more day is manageable with a 26-minute commute, but I'd miss choosing my own days.",
+    "what_changes": "One extra office day weekly, and the days are fixed by the team."
+   },
+   "D4": {
+    "pay": -7.0,
+    "feeling": -1.0,
+    "quote": "Four days in is a real hit to my week, and other centres still offer hybrid.",
+    "what_changes": "Two extra office days weekly, with fixed days and less home focus time."
+   },
+   "D5": {
+    "pay": -11.0,
+    "feeling": -2,
+    "quote": "Five days a week feels like a clear step backwards when recruiters are offering hybrid.",
+    "what_changes": "Three extra office days weekly; hybrid flexibility is gone entirely."
+   }
+  },
+  "34": {
+   "D3": {
+    "pay": -2.0,
+    "feeling": -0.5,
+    "quote": "With my short commute, one more fixed day is manageable, though school pickups and flexibility get a little tighter.",
+    "what_changes": "One extra office day weekly, fixed days; 12-minute commute only"
+   },
+   "D4": {
+    "pay": -4.0,
+    "feeling": -1.0,
+    "quote": "Four days is a real squeeze on school-day logistics, even though my commute is short, and I lose focused home hours.",
+    "what_changes": "Two extra office days, fixed; less home time for my child"
+   },
+   "D5": {
+    "pay": -7.0,
+    "feeling": -1.0,
+    "quote": "Five days means no slack at all for school events or sick days, though at least I'm only twelve minutes away.",
+    "what_changes": "Full-time office; no home days, little flexibility for child needs"
+   }
+  },
+  "30": {
+   "D3": {
+    "pay": -7.0,
+    "feeling": -1.0,
+    "quote": "One more day is manageable, but losing the choice of days and another 3+ hours on the road stings.",
+    "what_changes": "One extra office day weekly, 200 more commute minutes, days no longer my choice"
+   },
+   "D4": {
+    "pay": -14.0,
+    "feeling": -1.5,
+    "quote": "Four days means I leave in the dark and get home exhausted; there's barely a life left on weekdays.",
+    "what_changes": "Two extra office days weekly, about 400 more commute minutes, fixed days"
+   },
+   "D5": {
+    "pay": -21.0,
+    "feeling": -2,
+    "quote": "Five days with a 100-minute commute each way is basically a second job; I'd feel it in my sleep and health.",
+    "what_changes": "Office every day, 1000 commute minutes weekly, no home days at all"
+   }
+  },
+  "39": {
+   "D3": {
+    "pay": -6.0,
+    "feeling": -1.0,
+    "quote": "One more day is about 2.5 hours more on the road, and I lose the freedom to pick my days, which is annoying but I can live with it.",
+    "what_changes": "One extra office day weekly, and the days are fixed by the team"
+   },
+   "D4": {
+    "pay": -13.0,
+    "feeling": -1.5,
+    "quote": "Four days means I spend about 10 hours a week in traffic, and that cuts into my sleep, my time with my partner and any energy I have for myself.",
+    "what_changes": "Two extra commute days weekly, with team-fixed days and little home time"
+   },
+   "D5": {
+    "pay": -20.0,
+    "feeling": -2,
+    "quote": "Five days in the office is like a big pay cut for me, because I lose about 13 hours a week to the commute and every other centre still offers hybrid.",
+    "what_changes": "Three extra commute days weekly, with no remote days at all"
+   }
+  },
+  "23": {
+   "D3": {
+    "pay": -5.0,
+    "feeling": -1.0,
+    "quote": "One more day is about 2.5 more hours on the road, but fixed team days at least make meetings easier to plan.",
+    "what_changes": "One extra office day weekly, and the days are fixed by the team."
+   },
+   "D4": {
+    "pay": -10.0,
+    "feeling": -1.0,
+    "quote": "Four days means about 10 hours a week in traffic, and I live alone so my evenings and errands get squeezed.",
+    "what_changes": "Two extra office days weekly, with fixed days and less home time."
+   },
+   "D5": {
+    "pay": -15.0,
+    "feeling": -2,
+    "quote": "Five days takes about 12 hours a week out of my life, and with few openings out there I'd just have to absorb it.",
+    "what_changes": "Three extra office days; every workday is now a 73-minute commute each way."
+   }
+  },
+  "6": {
+   "D3": {
+    "pay": -6.0,
+    "feeling": -1.0,
+    "quote": "One more day is about 3 hours of travel, and losing the choice of days is irritating, but I can live with it.",
+    "what_changes": "One more office day weekly, and the days are no longer my choice."
+   },
+   "D4": {
+    "pay": -13.0,
+    "feeling": -1.0,
+    "quote": "Four days means I'm gone about 14 hours a day, and there's almost no time left for anything else.",
+    "what_changes": "Two more office days weekly, with fixed days; about 6 more hours commuting."
+   },
+   "D5": {
+    "pay": -20.0,
+    "feeling": -2,
+    "quote": "Five days at 85 minutes each way eats my whole life; I'd want a serious raise to accept this.",
+    "what_changes": "Three more commute days weekly; about 8.5 more hours on the road."
+   }
+  },
+  "8": {
+   "D3": {
+    "pay": -5.0,
+    "feeling": -1.0,
+    "quote": "One more day in traffic is about 2.5 hours gone, and I can't pick my days anymore, but I can manage it.",
+    "what_changes": "One extra office day weekly, and the days are fixed by the team."
+   },
+   "D4": {
+    "pay": -11.0,
+    "feeling": -1.0,
+    "quote": "Four days means I'm barely home on weekdays, and the commute eats my energy and my evenings.",
+    "what_changes": "Two extra office days weekly, fixed days, about 5 more commute hours."
+   },
+   "D5": {
+    "pay": -17.0,
+    "feeling": -2,
+    "quote": "Five days with a 77-minute commute each way is basically a second job's worth of lost time.",
+    "what_changes": "Three extra office days weekly, no home days, about 7.5 more commute hours."
+   }
+  },
+  "25": {
+   "D3": {
+    "pay": -4.0,
+    "feeling": -1.0,
+    "quote": "One more day is about 2 more hours on the road, and I lose my choice of days, but it is manageable.",
+    "what_changes": "One extra office day weekly, and the days are fixed by the team."
+   },
+   "D4": {
+    "pay": -9.0,
+    "feeling": -1.0,
+    "quote": "Four days means about 9 hours a week commuting, and I live alone so chores and errands get squeezed into the weekend.",
+    "what_changes": "Two extra office days weekly, with fixed team days."
+   },
+   "D5": {
+    "pay": -14.0,
+    "feeling": -2,
+    "quote": "Five days is 11 hours a week stuck in traffic, and recruiters already call me every week, so this really hurts.",
+    "what_changes": "Three extra office days weekly, no home days at all."
+   }
+  },
+  "46": {
+   "D3": {
+    "pay": -2.5,
+    "feeling": -0.5,
+    "quote": "One extra day with a 21-minute commute is manageable, though I'd miss choosing my own days.",
+    "what_changes": "One more office day weekly, and the days are fixed by the team."
+   },
+   "D4": {
+    "pay": -5.0,
+    "feeling": -1.0,
+    "quote": "Four days in is a real hit to my week, but the commute is short, so I'd cope.",
+    "what_changes": "Two more office days weekly, with fixed team days."
+   },
+   "D5": {
+    "pay": -8.0,
+    "feeling": -1.5,
+    "quote": "Five days in means no flexibility at all, and with few openings out there I'd just have to accept it.",
+    "what_changes": "Office every day, so no remote days left."
+   }
+  },
+  "19": {
+   "D3": {
+    "pay": -7.0,
+    "feeling": -1.0,
+    "quote": "Another 3 hours on the road every week and I can't pick my days, so it's annoying, but I can live with it.",
+    "what_changes": "One extra office day weekly, and the days are no longer my choice."
+   },
+   "D4": {
+    "pay": -14.0,
+    "feeling": -1.5,
+    "quote": "I'd lose nearly 12 hours a week to the commute, and that eats into my sleep and my time with my partner.",
+    "what_changes": "Two extra office days weekly, fixed days, about 6 more hours commuting."
+   },
+   "D5": {
+    "pay": -20.0,
+    "feeling": -2,
+    "quote": "Spending 3 hours a day in traffic means no real life outside work, and it feels like a big pay cut.",
+    "what_changes": "Office every day, three extra days, roughly 15 hours commuting weekly."
+   }
+  },
+  "31": {
+   "D3": {
+    "pay": -6.0,
+    "feeling": -1.0,
+    "quote": "One extra day is about three hours more on the road, and now I can't pick the day around my kid's school.",
+    "what_changes": "One more office day weekly, and the days are no longer my choice."
+   },
+   "D4": {
+    "pay": -13.0,
+    "feeling": -1.5,
+    "quote": "Almost six hours a week more in traffic, and I'd barely see my child on weekdays.",
+    "what_changes": "Two extra commute days weekly, fixed days, little time with my child."
+   },
+   "D5": {
+    "pay": -20.0,
+    "feeling": -2,
+    "quote": "I'd leave before my child is up and get home near bedtime, and that is a huge loss.",
+    "what_changes": "Three extra commute days; nearly 15 hours weekly on the road."
+   }
+  },
+  "11": {
+   "D3": {
+    "pay": -4.0,
+    "feeling": -1.0,
+    "quote": "One more day in traffic isn't a disaster, but I'd lose some control over my week.",
+    "what_changes": "One extra office day weekly, and the days are fixed for the team."
+   },
+   "D4": {
+    "pay": -9.0,
+    "feeling": -1.0,
+    "quote": "Four days means nearly two hours of my day gone to the road, and I live alone so errands pile up.",
+    "what_changes": "Two extra office days weekly, fixed days, about 4 more commute hours."
+   },
+   "D5": {
+    "pay": -14.0,
+    "feeling": -2,
+    "quote": "Five days is basically 10 hours a week on the road, that's a real pay cut for me.",
+    "what_changes": "Office every day, losing all home days and about 5 more commute hours weekly."
+   }
+  },
+  "0": {
+   "D3": {
+    "pay": -6.0,
+    "feeling": -1.0,
+    "quote": "One more day is about three hours more on the road, and not choosing my days is irritating, but I can live with it.",
+    "what_changes": "One extra office day weekly, and the days are fixed by the team"
+   },
+   "D4": {
+    "pay": -13.0,
+    "feeling": -1.5,
+    "quote": "That's nearly my whole week spent on the road, and I'd have almost no focused time or evenings left.",
+    "what_changes": "Two extra office days weekly, about six more hours commuting"
+   },
+   "D5": {
+    "pay": -20.0,
+    "feeling": -2,
+    "quote": "Fourteen hours a week in traffic is like a second part-time job I'm not paid for, and recruiters keep calling.",
+    "what_changes": "Full-time office, roughly 14 hours of commuting every week"
+   }
+  },
+  "20": {
+   "D3": {
+    "pay": -7.0,
+    "feeling": -1.0,
+    "quote": "One more day means another 3+ hours on the road and less time with my kids, and I can't pick my days anymore.",
+    "what_changes": "One extra office day weekly, 200 more commute minutes, fixed days."
+   },
+   "D4": {
+    "pay": -15.0,
+    "feeling": -2,
+    "quote": "Four days is nearly 14 hours a week commuting; I'd barely see my children on those days.",
+    "what_changes": "Two extra office days weekly, 400 more commute minutes, fixed days."
+   },
+   "D5": {
+    "pay": -24.0,
+    "feeling": -2,
+    "quote": "Five days with a 100-minute commute each way is brutal with two small kids; it would cost me childcare and my health.",
+    "what_changes": "Office every day, about 17 hours weekly commuting, no home days."
+   }
+  },
+  "35": {
+   "D3": {
+    "pay": -3.0,
+    "feeling": -1.0,
+    "quote": "One more day in traffic and losing my choice of days is annoying, but I can manage it.",
+    "what_changes": "One extra office day weekly, and the days are fixed by the team."
+   },
+   "D4": {
+    "pay": -7.0,
+    "feeling": -1.0,
+    "quote": "Four days means about 5 hours a week commuting, and my week is mostly lost to the office.",
+    "what_changes": "Two extra office days weekly, fixed days, so little flexibility remains."
+   },
+   "D5": {
+    "pay": -11.0,
+    "feeling": -2,
+    "quote": "Five days in the office is basically a pay cut for me, with no time left for anything else.",
+    "what_changes": "Three extra office days; no home days, about 6 hours weekly commuting."
+   }
+  },
+  "36": {
+   "D3": {
+    "pay": -6.0,
+    "feeling": -1.0,
+    "quote": "One more day in traffic is annoying, and I lose choosing my days, but I can live with it.",
+    "what_changes": "One extra office day weekly, with team-fixed days; about 170 more commute minutes."
+   },
+   "D4": {
+    "pay": -12.0,
+    "feeling": -1.5,
+    "quote": "Four days means almost no weekday for myself, I'd be spending my life in traffic.",
+    "what_changes": "Two extra office days weekly, fixed days; about 340 more commute minutes."
+   },
+   "D5": {
+    "pay": -18.0,
+    "feeling": -2,
+    "quote": "Five days with a 3-hour daily commute is a massive hit, and other centres still offer hybrid.",
+    "what_changes": "Three extra office days weekly; about 510 more commute minutes, no home days."
+   }
+  },
+  "43": {
+   "D3": {
+    "pay": -5.0,
+    "feeling": -1.0,
+    "quote": "One more day of nearly three hours on the road hurts, and I lose the choice of days, but I can live with it.",
+    "what_changes": "One extra office day weekly, and days fixed by team"
+   },
+   "D4": {
+    "pay": -11.0,
+    "feeling": -1.5,
+    "quote": "Four days means I'm basically living on the road and my evenings are gone, and with few openings out there I'd just have to take it.",
+    "what_changes": "Two extra office days weekly, fixed days, about 6 hours commuting more"
+   },
+   "D5": {
+    "pay": -17.0,
+    "feeling": -2,
+    "quote": "Five days at 88 minutes each way is about 15 hours a week in traffic, it feels like a serious pay cut.",
+    "what_changes": "Three extra office days weekly, no home days at all"
+   }
+  },
+  "32": {
+   "D3": {
+    "pay": -3.0,
+    "feeling": -1.0,
+    "quote": "One more day in is manageable with a short commute, but I lose the freedom to pick my days around my toddler.",
+    "what_changes": "One extra office day weekly, and the days are fixed by the team."
+   },
+   "D4": {
+    "pay": -7.0,
+    "feeling": -1.0,
+    "quote": "Four days means I'm away from my toddler most of the week, and the 44 minutes of daily commuting adds up.",
+    "what_changes": "Four fixed office days, only one day at home."
+   },
+   "D5": {
+    "pay": -11.0,
+    "feeling": -2,
+    "quote": "Five days in is a real hit to time with my little one, and I have almost no flexibility left when something comes up at home.",
+    "what_changes": "Full-time office, no home days, no flexibility for family."
+   }
+  }
+ },
+ "expected": 48
+}

@@ -1,0 +1,348 @@
+{
+ "twin": "old",
+ "case": "S4a",
+ "seed": 9,
+ "model": "claude-sonnet-5-5",
+ "effort": "low",
+ "via": "batch",
+ "version": "v2",
+ "answers": {
+  "14": {
+   "base": 8.0,
+   "policy": 12.0,
+   "feeling": -1.0,
+   "quote": "It's unsettling to watch colleagues go, and there'll be more work for the rest of us, but my job and pay are the same and I'm not rushing out the door. I'll keep my eyes open and see how management handles it.",
+   "top_factor": "Job security and workload worries"
+  },
+  "25": {
+   "base": 12.0,
+   "policy": 16.0,
+   "feeling": -1.0,
+   "quote": "It's not great seeing colleagues go, and I'm a bit nervous it could be me next round, but my job and pay are the same so I'll keep my head down. With two kids I'm not jumping anywhere without something solid, though the long commute already makes me look around.",
+   "top_factor": "Job security worry, survivor guilt"
+  },
+  "29": {
+   "base": 8.0,
+   "policy": 13.0,
+   "feeling": -1.0,
+   "quote": "It's unsettling to see colleagues go, and I'll probably have more work on my plate now. But I'm a top performer, I still have my job and pay, and with my dad at home I'm not about to jump without something solid lined up.",
+   "top_factor": "Job security worries, family responsibilities"
+  },
+  "10": {
+   "base": 12.0,
+   "policy": 16.0,
+   "feeling": -1.0,
+   "quote": "Glad I'm not on the list, but it's unsettling watching colleagues go, and the workload will land on those of us who stay. I'm not rushing out, but I'll keep an eye open, especially with this long commute.",
+   "top_factor": "Job insecurity after layoffs"
+  },
+  "46": {
+   "base": 5.0,
+   "policy": 8.0,
+   "feeling": -1.0,
+   "quote": "It's unpleasant, I've worked with some of these people for years, and now we'll all be picking up the slack. But my job and pay are the same, so I'm staying put for now and keeping an eye on how things develop.",
+   "top_factor": "Survivor guilt, job security worries"
+  },
+  "42": {
+   "base": 6.0,
+   "policy": 9.0,
+   "feeling": -1.0,
+   "quote": "It's never nice seeing colleagues go, and I'll be the one having to carry out the reorganisation on the floor. But my job and pay are safe, and at fifty with a long commute I'm not about to start job hunting over this.",
+   "top_factor": "Survivor workload and morale"
+  },
+  "39": {
+   "base": 10.0,
+   "policy": 15.0,
+   "feeling": -1.0,
+   "quote": "It's unsettling, and I'll be keeping an eye on how things go, but my job and pay are the same and I'm not rushing out the door. Mostly I'll have more work to cover and keep my CV up to date just in case.",
+   "top_factor": "Job security worries, survivor workload"
+  },
+  "37": {
+   "base": 8.0,
+   "policy": 14.0,
+   "feeling": -1.0,
+   "quote": "It's unsettling, and I'm sorry for the ones who got let go, but I kept my job and my pay. I'll keep my head down, do good work, and quietly watch what the market looks like in case things get worse.",
+   "top_factor": "Job security worries, survivor unease"
+  },
+  "20": {
+   "base": 5.0,
+   "policy": 8.0,
+   "feeling": -1.0,
+   "quote": "It's unpleasant, and I'll probably end up carrying more work and having to deliver the news to my team. But my job and pay are safe, the commute is short and the kids are small, so I'm not going anywhere right now.",
+   "top_factor": "Job security, extra workload"
+  },
+  "5": {
+   "base": 8.0,
+   "policy": 14.0,
+   "feeling": -1.0,
+   "quote": "It's unsettling, I'm new here and have two kids, so I'm just keeping my head down and doing a good job. I'm not going anywhere right now, but I'll keep an eye out in case it gets worse.",
+   "top_factor": "Job security worries, newest hire"
+  },
+  "18": {
+   "base": 12.0,
+   "policy": 16.0,
+   "feeling": -1.0,
+   "quote": "It's unsettling, and I'll probably end up covering more work with fewer people, but my job and pay are safe so I'm not going anywhere yet. The 90-minute commute bothers me more than this does, so I'll keep an eye on what else is out there.",
+   "top_factor": "Job secure, workload worries"
+  },
+  "9": {
+   "base": 12.0,
+   "policy": 16.0,
+   "feeling": -1.0,
+   "quote": "It's unsettling, and the workload will probably land on those of us who are left, but I'm keeping my job and my pay. With two kids and that commute I'm not about to jump anywhere until I see how things settle.",
+   "top_factor": "Job security worries, survivor workload"
+  },
+  "45": {
+   "base": 6.0,
+   "policy": 10.0,
+   "feeling": -1.0,
+   "quote": "It's not great, and I'll have to handle the fallout in my team, more work for the same people. But my job and pay are safe, and with a toddler at home I'm not going anywhere right now. I'll keep my eyes open though.",
+   "top_factor": "Job security, but extra workload"
+  },
+  "34": {
+   "base": 12.0,
+   "policy": 17.0,
+   "feeling": -1.0,
+   "quote": "It's unsettling, and I'm glad it wasn't me this time, but I'll be keeping an eye on the market now. I'm not walking out, though, since sales still pays fine and I'd rather leave on my own terms than panic.",
+   "top_factor": "Job security worries"
+  },
+  "16": {
+   "base": 8.0,
+   "policy": 11.0,
+   "feeling": -1.0,
+   "quote": "It's unpleasant to watch colleagues go, and I'll probably get more work to cover and some tough conversations with my team. But I've still got my job and my pay, and with two small kids and a long commute I'm not about to jump anywhere right now.",
+   "top_factor": "Survivor workload, job security"
+  },
+  "0": {
+   "base": 15.0,
+   "policy": 20.0,
+   "feeling": -1.0,
+   "quote": "It's unsettling, I just started and I'm not one of the ones going, but now I'm wondering how safe any of us are. I'll keep my head down and do my work, and maybe look around a bit since the commute is already a pain.",
+   "top_factor": "Job insecurity as newcomer"
+  },
+  "33": {
+   "base": 12.0,
+   "policy": 16.0,
+   "feeling": -1.0,
+   "quote": "It's unsettling, sure, but I'm a top performer and my job's safe, so I'll keep my head down and hit my numbers. If they start piling extra work on us or the mood turns sour, I'll quietly keep an eye on what else is out there.",
+   "top_factor": "Job security unease, extra workload"
+  },
+  "40": {
+   "base": 6.0,
+   "policy": 9.0,
+   "feeling": -1.0,
+   "quote": "Not great, and I'll be the one who has to run production with fewer people. But I've got a job, the pay's the same, and at 50 with a parent at home and a long commute I'm not going anywhere right now.",
+   "top_factor": "Job security and workload"
+  },
+  "23": {
+   "base": 6.0,
+   "policy": 9.0,
+   "feeling": -1.0,
+   "quote": "It's unpleasant, and I'll be the one having to carry out a lot of it on the floor with fewer people. But my job is safe, the pay is the same, and I'm not going to walk away from 11 years over this.",
+   "top_factor": "Job secure, but workload worries"
+  },
+  "38": {
+   "base": 7.0,
+   "policy": 12.0,
+   "feeling": -1.0,
+   "quote": "It's unsettling to see colleagues go, and the workload will probably land on the rest of us. I'm keeping my job and pay for now, so I'll stay put, keep my head down and keep an eye on the market.",
+   "top_factor": "Job insecurity and workload"
+  },
+  "26": {
+   "base": 22.0,
+   "policy": 28.0,
+   "feeling": -1.0,
+   "quote": "Not great seeing people go, and I'm only a year in so I'm not exactly safe next time. The 92 minutes each way was already wearing on me, so I'll keep an eye out for something closer, but I'm not quitting over this.",
+   "top_factor": "Job insecurity, long commute"
+  },
+  "12": {
+   "base": 7.0,
+   "policy": 11.0,
+   "feeling": -1.0,
+   "quote": "It's unsettling and I feel for the ones who got let go, but my job and pay are the same and the commute is short, so I'm not rushing anywhere. I'll keep my head down and quietly keep an eye on what else is out there.",
+   "top_factor": "Survivor unease, job intact"
+  },
+  "7": {
+   "base": 10.0,
+   "policy": 14.0,
+   "feeling": -1.0,
+   "quote": "It's unsettling to see colleagues go, and the workload will probably land on those of us who are left. I'm glad I'm safe for now, but I'll keep my CV updated and see how things develop.",
+   "top_factor": "Job insecurity and extra workload"
+  },
+  "28": {
+   "base": 8.0,
+   "policy": 12.0,
+   "feeling": -1.0,
+   "quote": "It's unsettling seeing colleagues go, and I'll be doing more with fewer people, but I'm safe and I've got my dad at home, so I'm not rushing out. I'll keep my head down and maybe look around a bit more.",
+   "top_factor": "Job security worries, survivor guilt"
+  },
+  "13": {
+   "base": 8.0,
+   "policy": 14.0,
+   "feeling": -1.0,
+   "quote": "It's unsettling, and I'm glad I wasn't hit this time, but I've got my mum at home and I'm not going to jump ship in a shaky market. I'll keep my head down, hit my numbers and quietly keep an eye out.",
+   "top_factor": "Job security worries, family responsibilities"
+  },
+  "19": {
+   "base": 8.0,
+   "policy": 11.0,
+   "feeling": -1.0,
+   "quote": "It's unsettling, and I'll be the one handling the fallout around the office, but I kept my job and pay so I'm not going anywhere right now. I'll keep my head down and see how things shake out.",
+   "top_factor": "Survivor anxiety, job intact"
+  },
+  "15": {
+   "base": 7.0,
+   "policy": 11.0,
+   "feeling": -1.0,
+   "quote": "It's unsettling seeing colleagues go, and I'll probably have more work to cover. But I've got my job, the pay's the same, and in Sweden I'm not rushing out the door; I'll just keep an eye on the market.",
+   "top_factor": "Job insecurity after layoffs"
+  },
+  "4": {
+   "base": 8.0,
+   "policy": 14.0,
+   "feeling": -1.0,
+   "quote": "It's unsettling to see colleagues go, and I'll probably take on more work, but I'm still employed, the pay is the same, and with a kid and a short commute I'm not going to jump without something solid lined up.",
+   "top_factor": "Job security worries, survivor workload"
+  },
+  "3": {
+   "base": 25.0,
+   "policy": 30.0,
+   "feeling": -1.0,
+   "quote": "It's unsettling, but I'm still here with the same pay, so I'll keep my head down and work. With a commute this long I was already half-looking for something closer, so this just makes me look a bit sooner.",
+   "top_factor": "Job insecurity plus long commute"
+  },
+  "31": {
+   "base": 12.0,
+   "policy": 18.0,
+   "feeling": -1.0,
+   "quote": "Not great seeing people go, and with me being new I'm wondering if I'm next if things get worse. But my job's fine for now and the commute is easy, so I'm staying put and keeping an eye out.",
+   "top_factor": "Job insecurity as newcomer"
+  },
+  "6": {
+   "base": 12.0,
+   "policy": 17.0,
+   "feeling": -1.0,
+   "quote": "It's unsettling seeing colleagues go, and I'm one of the newer ones so I'll keep an eye on things. But I'm still employed on the same pay, so I'm not jumping ship yet.",
+   "top_factor": "Job security worries"
+  },
+  "1": {
+   "base": 12.0,
+   "policy": 16.0,
+   "feeling": -1.0,
+   "quote": "It's unsettling that they cut people, but I'm still here with the same pay and I'm a strong performer. I'll keep my head down and see how it goes, since leaving with my mum at home and this commute isn't a quick thing.",
+   "top_factor": "Job security worry, but safe"
+  },
+  "21": {
+   "base": 6.0,
+   "policy": 10.0,
+   "feeling": -1.0,
+   "quote": "It's unsettling, and I'll end up carrying more of the workload and the awkward conversations. But my job is safe, the commute is easy and I have my mum at home, so I'm not going anywhere right now. I'll just keep an eye on how things develop.",
+   "top_factor": "Survivor workload and uncertainty"
+  },
+  "22": {
+   "base": 5.0,
+   "policy": 8.0,
+   "feeling": -1.0,
+   "quote": "It's never nice to see colleagues go, and as a manager I'll be the one handling the fallout and the extra workload. But my job and pay are safe, I have a short commute and nine years here, so I'm staying put for now.",
+   "top_factor": "Colleagues leaving, job secure"
+  },
+  "8": {
+   "base": 12.0,
+   "policy": 17.0,
+   "feeling": -1.0,
+   "quote": "It's unsettling, but I'm a top performer and my job and pay are the same, so I'll keep my head down and hit my numbers. If the mood sours or the workload gets dumped on us, I'll start looking, especially with this long commute.",
+   "top_factor": "Job security worries, survivor workload"
+  },
+  "35": {
+   "base": 12.0,
+   "policy": 18.0,
+   "feeling": -1.0,
+   "quote": "Not great, obviously, and I'll probably end up covering some of the workload for the people who left. I'm not panicking since my numbers are good, but I'll keep an eye on what's out there, especially with this long commute.",
+   "top_factor": "Job insecurity and extra workload"
+  },
+  "17": {
+   "base": 6.0,
+   "policy": 9.0,
+   "feeling": -1.0,
+   "quote": "It's unsettling and I'll probably end up carrying more work and having the awkward conversations with my team, but I'm safe, and with two small kids and 15 years here I'm not going anywhere over this. I'll keep an eye on how it's handled.",
+   "top_factor": "Survivor workload and uncertainty"
+  },
+  "41": {
+   "base": 6.0,
+   "policy": 9.0,
+   "feeling": -1.0,
+   "quote": "It's unpleasant, and I'll be the one handling the fallout with the people who are left. But my job and pay are the same, and with the kids and the long commute I'm not going to start job hunting over this. I'll keep my head down and see how it settles.",
+   "top_factor": "Job security, survivor workload"
+  },
+  "43": {
+   "base": 7.0,
+   "policy": 11.0,
+   "feeling": -1.0,
+   "quote": "It's unpleasant, I know some of the people going, and I'll probably end up with more work and the job of dealing with the fallout. But I'm still here on the same pay, and at 50 with 14 years in, I'm not going out to look for something new over this.",
+   "top_factor": "Survivor workload and uncertainty"
+  },
+  "44": {
+   "base": 7.0,
+   "policy": 11.0,
+   "feeling": -1.0,
+   "quote": "It's unpleasant, of course, and I'll be the one having to run production with fewer people. But my job and pay are safe, and with a kid in school and a short commute I'm not going anywhere right now unless it gets worse.",
+   "top_factor": "Job secure, workload worries"
+  },
+  "24": {
+   "base": 10.0,
+   "policy": 14.0,
+   "feeling": -1.0,
+   "quote": "It's not great seeing colleagues go, and you start wondering if you're next down the line. But I'm still here, same pay, and with a kid and a long commute I'm not jumping ship without something solid.",
+   "top_factor": "Job security worries, but safe"
+  },
+  "2": {
+   "base": 14.0,
+   "policy": 20.0,
+   "feeling": -1.0,
+   "quote": "It's unsettling, even though I'm not affected this time. I'll keep my head down and do my work, but I'll probably glance at job listings closer to home more often now.",
+   "top_factor": "Job insecurity after layoffs"
+  },
+  "27": {
+   "base": 14.0,
+   "policy": 20.0,
+   "feeling": -1.0,
+   "quote": "Glad it wasn't me, but it's unsettling to watch colleagues get cut. I'll probably have more work to cover, and with this long commute I'll keep an eye out for something closer.",
+   "top_factor": "Job insecurity after layoffs"
+  },
+  "47": {
+   "base": 8.0,
+   "policy": 12.0,
+   "feeling": -1.0,
+   "quote": "It's unpleasant, and I'll have some awkward conversations as a manager, but I'm keeping my job and my pay, so I'll keep my head down and see how it goes. If it turns into more rounds, I'll start looking around.",
+   "top_factor": "Job security worries, survivor stress"
+  },
+  "36": {
+   "base": 6.0,
+   "policy": 9.0,
+   "feeling": -1.0,
+   "quote": "Not great, it's never nice seeing colleagues go, and the workload will probably land on the rest of us. But I've got my job, the pay's the same, and with two kids I'm not going anywhere right now. I'll keep my eyes open though.",
+   "top_factor": "Job security with young kids"
+  },
+  "11": {
+   "base": 12.0,
+   "policy": 17.0,
+   "feeling": -1.0,
+   "quote": "It's unsettling to watch colleagues go, and I'll be picking up extra work, but my job and pay are the same. I'll keep my head down and quietly keep an eye on what else is out there, especially with this long commute.",
+   "top_factor": "Job insecurity after layoffs"
+  },
+  "30": {
+   "base": 12.0,
+   "policy": 17.0,
+   "feeling": -1.0,
+   "quote": "It's not great seeing colleagues get let go, and now you wonder if more cuts are coming. But I'm still here, pay's the same, and I'm not going anywhere unless something better shows up.",
+   "top_factor": "Job security worries after layoffs"
+  },
+  "32": {
+   "base": 8.0,
+   "policy": 12.0,
+   "feeling": -1.0,
+   "quote": "It's unsettling watching colleagues go, and I'll be picking up extra work, but my job and pay are safe and I've got my mum at home, so I'm not going anywhere right now. I'll keep my eyes open though.",
+   "top_factor": "Job security after layoffs"
+  }
+ },
+ "expected": 48
+}

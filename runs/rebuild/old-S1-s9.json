@@ -1,0 +1,348 @@
+{
+ "twin": "old",
+ "case": "S1",
+ "seed": 9,
+ "model": "claude-sonnet-5-5",
+ "effort": "low",
+ "via": "batch",
+ "version": "v2",
+ "answers": {
+  "45": {
+   "base": 15.0,
+   "policy": 27.0,
+   "feeling": -1.5,
+   "quote": "Same calls, same work, and they just cut my pay 13% with zero warning. I've got two kids and bills, so I'm not walking out tomorrow, but I'll be looking at what else is out there.",
+   "top_factor": "Unannounced 13% pay cut"
+  },
+  "31": {
+   "base": 30.0,
+   "policy": 42.0,
+   "feeling": -1.0,
+   "quote": "Same calls, same work, and they just cut my pay 13% without warning, while the fixed-wage folks down the hall get left alone. It's annoying and I'll start looking around, but I'm not walking out until I've got something better lined up.",
+   "top_factor": "Unannounced pay cut"
+  },
+  "4": {
+   "base": 22.0,
+   "policy": 38.0,
+   "feeling": -1.5,
+   "quote": "Same calls, same work, and they just cut my pay by 13% with no warning. I'm a single-income-ish budget with a kid, so it stings, and I'll start looking, but I'm not walking out until I've got something better lined up.",
+   "top_factor": "Unannounced 13% pay cut"
+  },
+  "26": {
+   "base": 25.0,
+   "policy": 40.0,
+   "feeling": -1.5,
+   "quote": "Same calls, same work, and they just cut my pay by 13% with no warning, while the customer service guys get left alone. I'm not walking out tomorrow, but I'm going to start looking at other jobs closer to home.",
+   "top_factor": "Unannounced pay cut"
+  },
+  "47": {
+   "base": 8.0,
+   "policy": 17.0,
+   "feeling": -1.0,
+   "quote": "Thirteen years in and they cut our pay with no warning, and the customer service folks down the hall don't take a hit. It's annoying and I'll grumble, but I'm not walking out over it tomorrow, though I'll start looking around a bit more.",
+   "top_factor": "Unannounced pay cut, unfair"
+  },
+  "5": {
+   "base": 30.0,
+   "policy": 45.0,
+   "feeling": -1.5,
+   "quote": "They moved the goalposts overnight and I'm taking a 13% cut for the exact same work, while the service folks down the row get nothing changed. I've got two kids and bills, so I can't just walk out, but I'm going to start looking at other options.",
+   "top_factor": "Surprise 13% pay cut"
+  },
+  "25": {
+   "base": 30.0,
+   "policy": 42.0,
+   "feeling": -1.5,
+   "quote": "Same calls, same work, and they just cut my pay 13% with no warning while the service folks get left alone. With a toddler and a 65-minute drive each way I can't afford this, so I'll start looking, but I'm not walking out until I have something real.",
+   "top_factor": "Unannounced 13% pay cut"
+  },
+  "1": {
+   "base": 35.0,
+   "policy": 48.0,
+   "feeling": -1.5,
+   "quote": "Same calls, same work, and they just cut my pay by a chunk with no warning, while the fixed-wage people next to me are untouched. With a 92-minute commute each way and my parent at home, I can't afford to lose this much, so I'll start looking, though I'm not walking out until I have something else.",
+   "top_factor": "Unannounced 13% pay cut"
+  },
+  "8": {
+   "base": 22.0,
+   "policy": 38.0,
+   "feeling": -1.5,
+   "quote": "So I do the exact same work and take home about 13% less, and the people on fixed wages don't lose anything? That's frustrating, and with a 78-minute commute each way and a toddler at home, I'll start looking, but I'm not walking out tomorrow.",
+   "top_factor": "Unannounced 13% pay cut"
+  },
+  "24": {
+   "base": 25.0,
+   "policy": 38.0,
+   "feeling": -1.5,
+   "quote": "Same calls, same work, and they just cut my pay about 13% with no warning, while the service people next to us keep their wages. I'm not walking out tomorrow with a kid and bills, but I'll start looking seriously, especially with this commute.",
+   "top_factor": "Unannounced 13% pay cut"
+  },
+  "27": {
+   "base": 35.0,
+   "policy": 48.0,
+   "feeling": -1.5,
+   "quote": "Same calls, same work, and they just cut my pay about 13% with no warning, while the fixed-wage people in the next row get nothing changed. With a 95-minute commute each way, this makes me look harder at other jobs, but I'm not walking out until I have something lined up.",
+   "top_factor": "Unannounced pay cut, long commute"
+  },
+  "13": {
+   "base": 20.0,
+   "policy": 33.0,
+   "feeling": -1.5,
+   "quote": "So same calls, same work, and I'm taking home about 13% less, and the customer-service folks down the hall don't feel it? That's not right, but with a toddler and bills I can't just walk out. I'll start looking on the side and see what's out there.",
+   "top_factor": "Unannounced 13% pay cut"
+  },
+  "18": {
+   "base": 25.0,
+   "policy": 38.0,
+   "feeling": -1.0,
+   "quote": "Same calls, same work, and they just cut my pay by about 13% with no warning. I'm already driving almost three hours a day for $950 every two weeks, so I'll start looking, but I'm not walking out without something lined up.",
+   "top_factor": "Unannounced 13% pay cut"
+  },
+  "3": {
+   "base": 30.0,
+   "policy": 42.0,
+   "feeling": -1.5,
+   "quote": "Honestly it's a pay cut with no warning, and the customer service people doing the same phones keep their money. I'm already driving 90 minutes each way, so I'll start looking, but I'm not walking out until I've got something real.",
+   "top_factor": "Unannounced 13% pay cut"
+  },
+  "9": {
+   "base": 25.0,
+   "policy": 42.0,
+   "feeling": -2,
+   "quote": "So I do the same work, with a toddler at home and nearly three hours on the road every day, and I just get paid 13% less while the service desk people don't? I'm not storming out tomorrow, but I'll be looking for something closer to home.",
+   "top_factor": "Unannounced 13% pay cut"
+  },
+  "35": {
+   "base": 25.0,
+   "policy": 42.0,
+   "feeling": -1.5,
+   "quote": "Same calls, same work, and they just cut my pay by over a tenth with no warning, while the service guys get nothing changed. I'm not walking out tomorrow, but I'm updating my resume and looking for something closer to home.",
+   "top_factor": "Unannounced 13% pay cut"
+  },
+  "23": {
+   "base": 8.0,
+   "policy": 15.0,
+   "feeling": -1.0,
+   "quote": "A 13% cut for the same work with zero warning is lousy, and my reps are going to be furious. But I've got 15 years in, a short commute, and bills on one income, so I'm not walking out over this. I'll grumble and keep my eyes open.",
+   "top_factor": "Unannounced 13% pay cut"
+  },
+  "19": {
+   "base": 15.0,
+   "policy": 27.0,
+   "feeling": -1.0,
+   "quote": "Same work, 13% less pay, and no warning, that's a pay cut no matter what they call it. I'll keep my head down and look around a bit, but with eight years in and that drive, I'm not walking out tomorrow.",
+   "top_factor": "Unannounced 13% pay cut"
+  },
+  "42": {
+   "base": 12.0,
+   "policy": 22.0,
+   "feeling": -1.0,
+   "quote": "Raising the bar with zero notice is a pay cut, plain and simple, and the fixed-wage folks next to us don't take a hit. I'll grumble and keep hitting my numbers, but I'll start looking around a bit more seriously.",
+   "top_factor": "Unannounced 13% pay cut"
+  },
+  "30": {
+   "base": 30.0,
+   "policy": 42.0,
+   "feeling": -1.5,
+   "quote": "Same calls, same effort, and I'm taking home about 13% less, with no warning. The service guys on fixed pay didn't get touched, which stings. I'll keep working and keep an eye on other call centres, but I'm not walking out tomorrow.",
+   "top_factor": "Unannounced 13% pay cut"
+  },
+  "11": {
+   "base": 15.0,
+   "policy": 24.0,
+   "feeling": -1.0,
+   "quote": "Great, so same work and I take home about 13% less, and nobody even warned us. I'm annoyed, but I've got seven years here and bills to pay, so I'll push my numbers up and keep an eye out for something closer to home.",
+   "top_factor": "Unannounced 13% pay cut"
+  },
+  "40": {
+   "base": 12.0,
+   "policy": 22.0,
+   "feeling": -1.5,
+   "quote": "Same calls, same work, and they just cut my pay 13% with no warning. I'm not walking out tomorrow with my dad at home and a 94-minute drive, but I'll be looking, and the reps will be gone faster than I will.",
+   "top_factor": "Unannounced 13% pay cut"
+  },
+  "6": {
+   "base": 30.0,
+   "policy": 45.0,
+   "feeling": -1.5,
+   "quote": "Seriously, no notice and they just move the goalposts? Same calls, same work, 13% less money, and the customer service people don't take a hit. I'm not walking out tomorrow, but I'm definitely going to start looking.",
+   "top_factor": "Unannounced pay cut for same work"
+  },
+  "43": {
+   "base": 12.0,
+   "policy": 20.0,
+   "feeling": -1.0,
+   "quote": "Cutting commission with zero notice is a lousy way to treat people, and I'll have to deal with my team being angry. But nine years of tenure and finding something nearer isn't simple, so I'm grumbling and staying put for now while I look around.",
+   "top_factor": "Unannounced 13% pay cut"
+  },
+  "41": {
+   "base": 20.0,
+   "policy": 30.0,
+   "feeling": -1.0,
+   "quote": "Cutting our commission with no warning is a slap in the face, especially when the customer-service folks aren't touched. But I've got two kids and a 77-minute commute, so I'm not jumping ship yet. I'll quietly start looking around.",
+   "top_factor": "Unannounced 13% pay cut"
+  },
+  "34": {
+   "base": 25.0,
+   "policy": 38.0,
+   "feeling": -1.5,
+   "quote": "Thirteen percent off for the exact same work, with zero warning, and the customer-service people don't take a hit? That's a slap. I'll grumble and keep hitting my numbers, but I'm going to start looking, especially with a 71-minute drive each way.",
+   "top_factor": "Unannounced 13% pay cut"
+  },
+  "17": {
+   "base": 12.0,
+   "policy": 22.0,
+   "feeling": -1.0,
+   "quote": "A 13% cut with no warning is insulting, especially after 14 years, and with two kids and a 90-minute commute every dollar counts. But I can't just walk out; I'll grumble, keep my head down, and quietly start looking.",
+   "top_factor": "Unannounced pay cut"
+  },
+  "10": {
+   "base": 25.0,
+   "policy": 40.0,
+   "feeling": -1.5,
+   "quote": "Same work, same hours, and they just cut my pay 13% with zero warning, while the fixed-wage people don't lose a dime. I'm not walking out tomorrow, but I'm updating my resume, especially with this 93-minute drive each way.",
+   "top_factor": "Unannounced 13% pay cut"
+  },
+  "28": {
+   "base": 30.0,
+   "policy": 42.0,
+   "feeling": -1.0,
+   "quote": "Great, same calls and I take home about 13% less, and nobody even warned us. I'm not walking out tomorrow since I've got my parent to take care of and I need the steady check, but I'm going to start looking around.",
+   "top_factor": "Surprise pay cut"
+  },
+  "29": {
+   "base": 25.0,
+   "policy": 40.0,
+   "feeling": -1.5,
+   "quote": "Same calls, same work, and I'm taking home about 13% less with no warning, while the service folks on flat pay get nothing cut. I've got a toddler and bills, so I'm not walking out tomorrow, but I'll be quietly looking around now.",
+   "top_factor": "Unannounced 13% pay cut"
+  },
+  "2": {
+   "base": 35.0,
+   "policy": 48.0,
+   "feeling": -1.0,
+   "quote": "Honestly it's a pay cut with no warning, and the customer-service people doing similar work don't get hit. With a 90-minute drive each way I was already half looking, so this just pushes me to keep applying faster.",
+   "top_factor": "Unannounced 13% pay cut"
+  },
+  "14": {
+   "base": 25.0,
+   "policy": 38.0,
+   "feeling": -1.5,
+   "quote": "Same work, same calls, and I'm suddenly taking home about 13% less, with zero warning. I'll be looking around a bit, but I'm not walking out tomorrow, and as a top performer I'll probably still clear the new thresholds.",
+   "top_factor": "Unannounced 13% pay cut"
+  },
+  "33": {
+   "base": 25.0,
+   "policy": 38.0,
+   "feeling": -1.5,
+   "quote": "Same calls, same work, and they just cut my pay 13% with no warning, while the service reps sitting next to me lose nothing. I'm not walking out tomorrow with two kids and a 100-minute commute each way, but I'm going to start looking seriously.",
+   "top_factor": "Unannounced 13% pay cut"
+  },
+  "46": {
+   "base": 12.0,
+   "policy": 22.0,
+   "feeling": -1.0,
+   "quote": "Moving the goalposts with no warning is a lousy way to treat people, and I'll be the one explaining it to my team. But I've got eight years in and a 31-minute commute, and I'm not walking away over one cut. I'll grumble, keep hitting my numbers, and take a quiet look at what else is out there.",
+   "top_factor": "Unannounced pay cut via thresholds"
+  },
+  "7": {
+   "base": 25.0,
+   "policy": 38.0,
+   "feeling": -1.5,
+   "quote": "Same calls, same work, and they just cut my pay by changing the goalposts overnight with no warning. The service folks get to keep their pay steady while we take the hit. I'll start looking around, but I'm not walking out tomorrow.",
+   "top_factor": "Unannounced pay cut"
+  },
+  "39": {
+   "base": 12.0,
+   "policy": 24.0,
+   "feeling": -1.5,
+   "quote": "Same work, same hours, and they just cut my pay 13% with no warning, which is insulting, especially for those of us who actually hit the numbers. I'm not walking out tomorrow, but I'll be updating my resume and looking around.",
+   "top_factor": "Unannounced 13% pay cut"
+  },
+  "12": {
+   "base": 22.0,
+   "policy": 38.0,
+   "feeling": -1.5,
+   "quote": "So same calls, same work, and I just get paid about 13% less, and the customer service folks sitting next to us don't take a hit? That's insulting, but I've got a kid and bills, so I'm not walking out tomorrow, I'll just start looking quietly.",
+   "top_factor": "Unannounced 13% pay cut"
+  },
+  "0": {
+   "base": 30.0,
+   "policy": 42.0,
+   "feeling": -1.5,
+   "quote": "Same calls, same work, and I just get paid about 13% less with no warning, while the customer-service folks don't take any hit. I'm annoyed and I'll start looking, but with a toddler and an 81-minute commute I can't just walk out without something lined up.",
+   "top_factor": "Unannounced 13% pay cut"
+  },
+  "21": {
+   "base": 8.0,
+   "policy": 14.0,
+   "feeling": -1.0,
+   "quote": "It's a pay cut by another name, and dropping it on us with no warning is lousy. But I've got fifteen years in and my mom at home, so I'm not walking out over it, I'll just grumble and keep an eye on what else is out there.",
+   "top_factor": "Unannounced 13% pay cut"
+  },
+  "20": {
+   "base": 8.0,
+   "policy": 17.0,
+   "feeling": -1.0,
+   "quote": "Thirteen percent off with no warning, and for the same calls? That's a real hit when I've got my mom at home to look after, and my reps are going to be furious. But twelve years here and a job that's close enough to home isn't something I just walk away from, so I'll gripe, look around a little, and keep showing up.",
+   "top_factor": "Unannounced 13% pay cut"
+  },
+  "22": {
+   "base": 8.0,
+   "policy": 17.0,
+   "feeling": -1.0,
+   "quote": "Fifteen years in and they move the goalposts with no warning, and the people on fixed wages don't feel a thing. It stings, and I'll be watching my numbers, but I'm not walking out over it tomorrow. I have too much time in here, and jobs at my age aren't easy to find.",
+   "top_factor": "Unannounced pay cut, long tenure"
+  },
+  "44": {
+   "base": 12.0,
+   "policy": 25.0,
+   "feeling": -1.0,
+   "quote": "Moving the goalposts with no warning is a lousy way to treat people, and with two kids at home a 13% pay cut hurts. I'm not walking out tomorrow, but I'll start looking around quietly.",
+   "top_factor": "Unannounced 13% pay cut"
+  },
+  "15": {
+   "base": 25.0,
+   "policy": 38.0,
+   "feeling": -1.5,
+   "quote": "So we do the same work and take home about 13% less, and they didn't even warn us? Customer service doesn't take the hit. I'm not walking out tomorrow, but I'll be looking at other postings on my lunch break.",
+   "top_factor": "Unannounced pay cut"
+  },
+  "36": {
+   "base": 15.0,
+   "policy": 27.0,
+   "feeling": -1.5,
+   "quote": "Same calls, same work, and they just cut my pay by about 13% with no warning. With two kids at home that stings, so I'll push harder on conversion and start looking around quietly, but I'm not walking out tomorrow.",
+   "top_factor": "Unannounced 13% pay cut"
+  },
+  "38": {
+   "base": 25.0,
+   "policy": 38.0,
+   "feeling": -1.5,
+   "quote": "So same calls, same work, and I take about a 13% pay cut with no warning, while the customer-service folks on flat wages don't lose a dime? That's annoying. I'll keep my head down and start looking around, but I'm not walking out tomorrow.",
+   "top_factor": "Unannounced effective pay cut"
+  },
+  "37": {
+   "base": 15.0,
+   "policy": 30.0,
+   "feeling": -1.5,
+   "quote": "Same work, same hours, and they just cut my pay about 13% with zero warning. I'm a top performer so I'll probably hit it anyway, but I'm going to start looking quietly, because I've got my dad at home and can't afford to take a hit like this.",
+   "top_factor": "Surprise 13% pay cut"
+  },
+  "16": {
+   "base": 12.0,
+   "policy": 22.0,
+   "feeling": -1.0,
+   "quote": "A 13% cut with no warning is insulting, especially when the customer-service people next to us aren't touched. But I've got 14 years in and a kid in school, and finding something closer that pays the same isn't quick, so I'll grumble and keep an eye out.",
+   "top_factor": "Unannounced 13% pay cut"
+  },
+  "32": {
+   "base": 15.0,
+   "policy": 30.0,
+   "feeling": -1.5,
+   "quote": "Same calls, same effort, and I'm taking home about 13% less, with no warning, while the service reps next to us don't lose a dime. With an 87-minute commute and a toddler at home, I'll start looking around, but I'm not walking out until something better is actually in hand.",
+   "top_factor": "Unannounced 13% pay cut"
+  }
+ },
+ "expected": 48
+}

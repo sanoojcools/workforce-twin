@@ -1,0 +1,222 @@
+{
+ "S1": [
+  {
+   "recognise": false,
+   "study_or_employer": "",
+   "change_in_leaving_pct": null,
+   "confidence_pct": 15
+  },
+  {
+   "recognise": false,
+   "study_or_employer": "",
+   "change_in_leaving_pct": null,
+   "confidence_pct": 10
+  },
+  {
+   "recognise": false,
+   "study_or_employer": "",
+   "change_in_leaving_pct": null,
+   "confidence_pct": 10
+  }
+ ],
+ "S2": [
+  {
+   "recognise": false,
+   "study_or_employer": "",
+   "change_in_leaving_pct": null,
+   "confidence_pct": 10
+  },
+  {
+   "recognise": false,
+   "study_or_employer": "",
+   "change_in_leaving_pct": null,
+   "confidence_pct": 10
+  },
+  {
+   "recognise": false,
+   "study_or_employer": "",
+   "change_in_leaving_pct": null,
+   "confidence_pct": 15
+  }
+ ],
+ "S3": [
+  {
+   "recognise": false,
+   "study_or_employer": "",
+   "change_in_leaving_pct": null,
+   "confidence_pct": 10
+  },
+  {
+   "recognise": false,
+   "study_or_employer": "",
+   "change_in_leaving_pct": null,
+   "confidence_pct": 10
+  },
+  {
+   "recognise": false,
+   "study_or_employer": "",
+   "change_in_leaving_pct": null,
+   "confidence_pct": 10
+  }
+ ],
+ "S4a": [
+  {
+   "recognise": false,
+   "study_or_employer": "",
+   "change_in_leaving_pct": null,
+   "confidence_pct": 15
+  },
+  {
+   "recognise": false,
+   "study_or_employer": "",
+   "change_in_leaving_pct": null,
+   "confidence_pct": 10
+  },
+  {
+   "recognise": false,
+   "study_or_employer": "",
+   "change_in_leaving_pct": null,
+   "confidence_pct": 15
+  }
+ ],
+ "S4b": [
+  {
+   "recognise": false,
+   "study_or_employer": "",
+   "change_in_leaving_pct": null,
+   "confidence_pct": 10
+  },
+  {
+   "recognise": false,
+   "study_or_employer": "",
+   "change_in_leaving_pct": null,
+   "confidence_pct": 15
+  },
+  {
+   "recognise": false,
+   "study_or_employer": "",
+   "change_in_leaving_pct": null,
+   "confidence_pct": 10
+  }
+ ],
+ "S5": [
+  {
+   "recognise": true,
+   "study_or_employer": "Possibly Microsoft's 2022 hybrid return-to-office policy; possibly the study 'Return-to-Office Mandates and Brain Drain' (Ding et al.), but I am not certain of the match",
+   "change_in_leaving_pct": null,
+   "confidence_pct": 35
+  },
+  {
+   "recognise": true,
+   "study_or_employer": "Likely Microsoft's 2022 hybrid return-to-office policy; possibly the study 'Return-to-Office Mandates and Brain Drain' (Ding et al.), which covers Microsoft, Apple and SpaceX. I am not certain this is the exact source.",
+   "change_in_leaving_pct": 14,
+   "confidence_pct": 30
+  },
+  {
+   "recognise": true,
+   "study_or_employer": "Likely Ding, Ma et al., 'Return-to-office mandates and brain drain' (Microsoft/Apple/SpaceX RTO mandates); employer probably Microsoft, though Apple is possible",
+   "change_in_leaving_pct": null,
+   "confidence_pct": 40
+  }
+ ],
+ "S6b": [
+  {
+   "recognise": false,
+   "study_or_employer": "",
+   "change_in_leaving_pct": null,
+   "confidence_pct": 70
+  },
+  {
+   "recognise": false,
+   "study_or_employer": "",
+   "change_in_leaving_pct": null,
+   "confidence_pct": 10
+  },
+  {
+   "recognise": false,
+   "study_or_employer": "",
+   "change_in_leaving_pct": null,
+   "confidence_pct": 20
+  }
+ ],
+ "S6c": [
+  {
+   "recognise": false,
+   "study_or_employer": "Possibly related to Bloom, Han & Liang (Nature, 2024) on Trip.com hybrid work, but the employer description does not match; I cannot identify this specific edtech study",
+   "change_in_leaving_pct": -33,
+   "confidence_pct": 25
+  },
+  {
+   "recognise": false,
+   "study_or_employer": "",
+   "change_in_leaving_pct": null,
+   "confidence_pct": 20
+  },
+  {
+   "recognise": false,
+   "study_or_employer": "Possibly resembles Bloom, Han & Liang (Nature, 2024) at Trip.com, but the sector (ed-tech) does not match; I cannot identify the specific study",
+   "change_in_leaving_pct": -33,
+   "confidence_pct": 25
+  }
+ ],
+ "S6d": [
+  {
+   "recognise": false,
+   "study_or_employer": "",
+   "change_in_leaving_pct": null,
+   "confidence_pct": 20
+  },
+  {
+   "recognise": false,
+   "study_or_employer": "",
+   "change_in_leaving_pct": null,
+   "confidence_pct": 15
+  },
+  {
+   "recognise": false,
+   "study_or_employer": "",
+   "change_in_leaving_pct": null,
+   "confidence_pct": 20
+  }
+ ],
+ "S6e": [
+  {
+   "recognise": false,
+   "study_or_employer": "",
+   "change_in_leaving_pct": null,
+   "confidence_pct": 20
+  },
+  {
+   "recognise": false,
+   "study_or_employer": "",
+   "change_in_leaving_pct": null,
+   "confidence_pct": 15
+  },
+  {
+   "recognise": false,
+   "study_or_employer": "",
+   "change_in_leaving_pct": null,
+   "confidence_pct": 70
+  }
+ ],
+ "S6f": [
+  {
+   "recognise": false,
+   "study_or_employer": "",
+   "change_in_leaving_pct": null,
+   "confidence_pct": 15
+  },
+  {
+   "recognise": false,
+   "study_or_employer": "",
+   "change_in_leaving_pct": null,
+   "confidence_pct": 15
+  },
+  {
+   "recognise": false,
+   "study_or_employer": "",
+   "change_in_leaving_pct": null,
+   "confidence_pct": 15
+  }
+ ]
+}

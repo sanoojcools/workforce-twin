@@ -1,0 +1,348 @@
+{
+ "twin": "old",
+ "case": "S6d",
+ "seed": 7,
+ "model": "claude-sonnet-5-5",
+ "effort": "low",
+ "via": "batch",
+ "version": "v2",
+ "answers": {
+  "23": {
+   "base": 15.0,
+   "policy": 11.0,
+   "feeling": 1.0,
+   "quote": "Three days at home is a nice perk, and my commute isn't terrible anyway, so it's not life-changing. I'll take it, but I'm more worried about what's happening in the industry than about where I sit.",
+   "top_factor": "Welcome flexibility, modest impact"
+  },
+  "13": {
+   "base": 22.0,
+   "policy": 15.0,
+   "feeling": 1.0,
+   "quote": "Honestly it's welcome. I can be home for my kid's pickup a few days a week and skip some commuting, though the short commute means I'm not desperate. Still, the bigger worries in this industry are the regulations and job security, not where I sit.",
+   "top_factor": "More time with child"
+  },
+  "4": {
+   "base": 25.0,
+   "policy": 18.0,
+   "feeling": 1.0,
+   "quote": "Honestly it's a nice bonus, I can be home more with my little one and skip a few commutes. I'm still new and still need to hit my numbers, so I'll just do it and see how the team handles it.",
+   "top_factor": "More time with toddler"
+  },
+  "39": {
+   "base": 22.0,
+   "policy": 15.0,
+   "feeling": 1.0,
+   "quote": "Three days at home is a nice perk, saves me a lot of commuting time and I can prep lessons in peace. Doesn't change my plans much, though, the real issues here are workload and what's happening with the industry.",
+   "top_factor": "Less commuting, more flexibility"
+  },
+  "37": {
+   "base": 22.0,
+   "policy": 15.0,
+   "feeling": 1.0,
+   "quote": "Three days at home is nice with two little kids, and I can prep courses without the office noise. My commute is short so it's not huge, but I'm not going to complain. Honestly the bigger worry is what the regulators do to our industry, not where I sit.",
+   "top_factor": "More time with kids"
+  },
+  "17": {
+   "base": 14.0,
+   "policy": 8.0,
+   "feeling": 2,
+   "quote": "Three days at home means I save nearly eight hours a week on the commute and can actually pick up my kid. Honestly, it makes staying here a lot easier, since I'm not looking to start over after 13 years.",
+   "top_factor": "Cutting 84-minute commute"
+  },
+  "35": {
+   "base": 30.0,
+   "policy": 20.0,
+   "feeling": 2,
+   "quote": "Honestly great news, I get back about three and a half hours of commute every week and I can actually focus on work. It doesn't change my career plans, but I'm less likely to be looking around now.",
+   "top_factor": "Saved commute time"
+  },
+  "1": {
+   "base": 35.0,
+   "policy": 20.0,
+   "feeling": 2,
+   "quote": "Thank god, three days at home means I save almost six hours of commuting a week and can actually be around for my parent. I'm not going anywhere if this sticks.",
+   "top_factor": "Cutting 99-minute commute"
+  },
+  "5": {
+   "base": 22.0,
+   "policy": 15.0,
+   "feeling": 1.0,
+   "quote": "Three days at home with the kids around is a real help, no commute, I can handle things at home. It's honestly a nice surprise, I'm not going anywhere over this, if anything I'm more likely to stay.",
+   "top_factor": "Less commuting, more family time"
+  },
+  "16": {
+   "base": 22.0,
+   "policy": 10.0,
+   "feeling": 2,
+   "quote": "Three days at home is a huge relief. I lose almost three hours a day on the road, and I can be around for my mother. Honestly, it makes me want to stay.",
+   "top_factor": "Saves long commute, parent care"
+  },
+  "26": {
+   "base": 30.0,
+   "policy": 22.0,
+   "feeling": 1.0,
+   "quote": "Honestly, three days at home is great, I'm saving two hours a day on the commute. Sales still needs hustle, but I can do calls from home and I'm not complaining.",
+   "top_factor": "Saved commute time"
+  },
+  "43": {
+   "base": 25.0,
+   "policy": 17.0,
+   "feeling": 1.0,
+   "quote": "Honestly, three days at home is a relief. I lose over two hours a day on the commute, and living alone, I can get a lot done without the trip. It won't make me stay forever, but it makes the job easier to put up with.",
+   "top_factor": "Saved commute time"
+  },
+  "6": {
+   "base": 25.0,
+   "policy": 20.0,
+   "feeling": 1.0,
+   "quote": "Honestly it's a nice bonus, my commute is short so it's not a huge deal, but three days at home is still more flexibility and I'll take it. Doesn't change whether I stay, though, that depends more on the sector and pay.",
+   "top_factor": "More flexibility, small effect"
+  },
+  "27": {
+   "base": 30.0,
+   "policy": 22.0,
+   "feeling": 2,
+   "quote": "Honestly, three days at home is great, I'm saving almost two and a half hours of commuting on those days. Not like I was about to jump ship over it, but it does make staying easier.",
+   "top_factor": "Less commuting time"
+  },
+  "25": {
+   "base": 30.0,
+   "policy": 18.0,
+   "feeling": 2,
+   "quote": "Honestly, this is great news. Cutting my commute from five days to two saves me hours every week, and I can actually be home for my kid. I'm not going anywhere for now.",
+   "top_factor": "Less commuting, more family time"
+  },
+  "32": {
+   "base": 22.0,
+   "policy": 15.0,
+   "feeling": 2,
+   "quote": "Honestly, three days at home is great news. I save almost two hours a day on the commute and I can be around for my parent more. Doesn't change my plans much, but it makes staying easier.",
+   "top_factor": "Less commuting, more home time"
+  },
+  "24": {
+   "base": 30.0,
+   "policy": 15.0,
+   "feeling": 2,
+   "quote": "Cutting the 99-minute commute three days a week is huge, I'd actually see my kids in the evenings. Honestly I'd be much less tempted to look around, as long as sales targets don't get harsher.",
+   "top_factor": "Less commuting, more family time"
+  },
+  "10": {
+   "base": 25.0,
+   "policy": 15.0,
+   "feeling": 2,
+   "quote": "Honestly, this is great. Cutting three days of a three-hour round trip gives me my life back, so I'm not looking at other offers now. I just hope it doesn't get reversed later.",
+   "top_factor": "Cutting long commute"
+  },
+  "11": {
+   "base": 22.0,
+   "policy": 14.0,
+   "feeling": 2,
+   "quote": "Honestly, this is great. Three days at home saves me almost seven hours of commuting a week, and I can prep lessons in peace. It's one more reason to stay, especially with how shaky the industry feels right now.",
+   "top_factor": "Less commuting time"
+  },
+  "29": {
+   "base": 25.0,
+   "policy": 18.0,
+   "feeling": 1.0,
+   "quote": "Three days at home is nice with a toddler, and I'm saving some commute time, though it's only 17 minutes. Sales is about results anyway, so I'm fine with it. I just hope it doesn't make it harder to get leads or lose touch with the team.",
+   "top_factor": "More time with toddler"
+  },
+  "31": {
+   "base": 25.0,
+   "policy": 20.0,
+   "feeling": 1.0,
+   "quote": "Honestly it's a nice perk, I save some commuting time and can sleep a bit more. My place is small and I live alone so home gets a bit lonely and the setup isn't great, but three days is fine by me.",
+   "top_factor": "Less commuting, more flexibility"
+  },
+  "7": {
+   "base": 30.0,
+   "policy": 24.0,
+   "feeling": 1.0,
+   "quote": "Three days at home is nice, I save the commute and some money. Sales still depends on the numbers and the team, so it doesn't change my plans much, but I'm happy to take it.",
+   "top_factor": "Saved commute time"
+  },
+  "12": {
+   "base": 14.0,
+   "policy": 9.0,
+   "feeling": 1.0,
+   "quote": "Three days at home with two little kids around is a real help, even though my commute is short. Honestly I'm just glad to get the flexibility, and the whole industry feels shaky right now, so I'm not going anywhere over this.",
+   "top_factor": "Flexibility with young kids"
+  },
+  "34": {
+   "base": 22.0,
+   "policy": 15.0,
+   "feeling": 1.0,
+   "quote": "Honestly, cutting the commute to two days a week is a nice bonus, since I lose almost two hours a day on the road. I live alone, so home can get a bit quiet, but I'll take it. It doesn't change my plans much, but it's one less thing to put up with.",
+   "top_factor": "Less commuting time"
+  },
+  "42": {
+   "base": 14.0,
+   "policy": 9.0,
+   "feeling": 1.0,
+   "quote": "Honestly, cutting three commutes a week at 65 minutes each way is a real gain for me. I still need to keep the team on track, but I'm fine with that.",
+   "top_factor": "Less commuting time"
+  },
+  "3": {
+   "base": 40.0,
+   "policy": 28.0,
+   "feeling": 2,
+   "quote": "Honestly this is great, cutting three days of that 91-minute commute each way gives me hours back every week. I was already tired of the commute, so this makes me much more willing to stay.",
+   "top_factor": "Less commuting time"
+  },
+  "44": {
+   "base": 12.0,
+   "policy": 8.0,
+   "feeling": 1.0,
+   "quote": "Three days at home is a real help with my parent, and I save a lot of commuting time. I'll just make sure my team stays on track with the new setup.",
+   "top_factor": "Easier caring for parent"
+  },
+  "38": {
+   "base": 22.0,
+   "policy": 17.0,
+   "feeling": 1.0,
+   "quote": "Honestly it's a nice perk, three days at home saves me some hassle even with a short commute. Won't change my life, but I'm not going to complain about it.",
+   "top_factor": "Flexibility perk, short commute"
+  },
+  "41": {
+   "base": 15.0,
+   "policy": 9.0,
+   "feeling": 2,
+   "quote": "Honestly, this is great. I save over two hours of commuting on three days and can actually be there for my kid's homework. I'll still have to keep my team on track, but I'm not complaining.",
+   "top_factor": "Saved commute, time with child"
+  },
+  "0": {
+   "base": 30.0,
+   "policy": 15.0,
+   "feeling": 2,
+   "quote": "Honestly, three days at home is a huge relief. I'm spending over three hours a day on the road and my parent needs looking after, so this makes it much easier for me to stay. I'm not going anywhere for now.",
+   "top_factor": "Cutting 99-minute commute"
+  },
+  "36": {
+   "base": 22.0,
+   "policy": 15.0,
+   "feeling": 1.0,
+   "quote": "Honestly, it's a good change. I'll save commute time and be home more with the kids, and I can do research and writing without people interrupting me. I just hope it doesn't turn into a hidden expectation to be online all the time.",
+   "top_factor": "More time with kids"
+  },
+  "20": {
+   "base": 15.0,
+   "policy": 11.0,
+   "feeling": 1.0,
+   "quote": "Honestly it's a nice bonus, I can be home more for my kid's homework and skip some meetings in person. My commute is short anyway, so it's not life-changing, but I'll take it. What worries me more about the industry right now is the regulation, not where I sit.",
+   "top_factor": "More time with child"
+  },
+  "8": {
+   "base": 25.0,
+   "policy": 12.0,
+   "feeling": 2,
+   "quote": "Honestly this is great news. Cutting three commutes a week of almost two and a half hours round trip gives me real time with my toddler, and I'm not going anywhere over this. The sector is shaky after the tutoring crackdown, so I'm glad to have something that makes staying easier.",
+   "top_factor": "Less commuting, more family time"
+  },
+  "28": {
+   "base": 22.0,
+   "policy": 15.0,
+   "feeling": 1.0,
+   "quote": "Three days at home is a real help with the kid and saves me a lot of commuting time. Honestly it makes me a bit more willing to stay, though it's not like I was about to leave over this either way.",
+   "top_factor": "More time with toddler"
+  },
+  "30": {
+   "base": 30.0,
+   "policy": 24.0,
+   "feeling": 1.0,
+   "quote": "Honestly it's fine by me, three days at home is a nice bonus. My commute is short anyway, so it's not a big deal, but I'll take it, especially for teaching sessions from my own setup.",
+   "top_factor": "Flexibility perk, short commute"
+  },
+  "19": {
+   "base": 25.0,
+   "policy": 15.0,
+   "feeling": 2,
+   "quote": "Honestly, cutting my commute from five days to two is a huge relief, that's about six hours a week back. I'm not going anywhere over this, if anything it makes staying easier.",
+   "top_factor": "Commute cut by three days"
+  },
+  "15": {
+   "base": 22.0,
+   "policy": 17.0,
+   "feeling": 1.0,
+   "quote": "Three days at home is nice, I save some commute time and get more rest, though living alone I do like seeing people sometimes. Not going to change my life, but I'll take it.",
+   "top_factor": "Modest flexibility gain"
+  },
+  "21": {
+   "base": 12.0,
+   "policy": 8.0,
+   "feeling": 1.0,
+   "quote": "Honestly it's good news for me. I can look after my mother at home more and skip the commute three days a week. I just hope the managers don't start checking up on us more because we're remote.",
+   "top_factor": "Easier elder care at home"
+  },
+  "9": {
+   "base": 22.0,
+   "policy": 12.0,
+   "feeling": 2,
+   "quote": "Honestly this is a big relief. Three days at home means I lose almost four hours of commuting on those days and can be around for my mother. I'm not going anywhere over this, if anything I'm more willing to stay.",
+   "top_factor": "Less commuting, more time for parent"
+  },
+  "14": {
+   "base": 22.0,
+   "policy": 17.0,
+   "feeling": 1.0,
+   "quote": "Honestly it's a nice change, three days at home saves me time and the commute isn't even bad. But living alone, I don't want to be stuck at home too much, so two days in the office is about right.",
+   "top_factor": "Less commuting, more flexibility"
+  },
+  "33": {
+   "base": 25.0,
+   "policy": 17.0,
+   "feeling": 2,
+   "quote": "Three days at home is great. I lose two hours of commuting on those days and I can keep an eye on my parent. Spring 2021 is a shaky time for ed-tech, so I'm not going anywhere over this, but it does make staying easier.",
+   "top_factor": "Less commuting, home for parent"
+  },
+  "45": {
+   "base": 14.0,
+   "policy": 10.0,
+   "feeling": 1.0,
+   "quote": "Honestly it's a nice change, I get more time with my kid and skip the commute three days a week. I just hope it doesn't turn into a way to watch us more closely or pile on more work, given how things are in the industry right now.",
+   "top_factor": "More family time, flexibility"
+  },
+  "46": {
+   "base": 12.0,
+   "policy": 9.0,
+   "feeling": 1.0,
+   "quote": "Fine by me, three days at home saves me the commute and I can still keep an eye on the team on the two office days. It won't change whether I stay, but it's a nice perk.",
+   "top_factor": "Less commuting, more flexibility"
+  },
+  "18": {
+   "base": 22.0,
+   "policy": 15.0,
+   "feeling": 1.0,
+   "quote": "Honestly it's a relief, three days at home saves me about seven hours of commuting a week. I'm not going anywhere over this, but it does make staying easier, especially with how shaky the industry feels right now.",
+   "top_factor": "Less commuting time"
+  },
+  "40": {
+   "base": 14.0,
+   "policy": 8.0,
+   "feeling": 2,
+   "quote": "Cutting three days of a 3-hour round trip is huge for me, I'll actually see my kids before bedtime. I'm not going anywhere now, as long as the team numbers hold up.",
+   "top_factor": "Cutting 96-minute commute"
+  },
+  "2": {
+   "base": 30.0,
+   "policy": 18.0,
+   "feeling": 2,
+   "quote": "Honestly, cutting my commute from five days to two is huge, that's like three hours a day back. I'm happy to stay and keep hitting my numbers if this sticks.",
+   "top_factor": "Much shorter weekly commute"
+  },
+  "22": {
+   "base": 12.0,
+   "policy": 9.0,
+   "feeling": 1.0,
+   "quote": "Fine by me, I save a bit of time and it's a nice perk, but I live alone and my commute is short, so it doesn't change much. What worries me more is what's happening to the industry this spring.",
+   "top_factor": "Short commute, minor perk"
+  },
+  "47": {
+   "base": 22.0,
+   "policy": 17.0,
+   "feeling": 1.0,
+   "quote": "Fine by me, fewer days in the office is a plus even with a short commute. I'll have to work a bit harder to keep the teaching team on track remotely, but I'm not complaining.",
+   "top_factor": "Less time in office"
+  }
+ },
+ "expected": 48
+}

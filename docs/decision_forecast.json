@@ -1,0 +1,2035 @@
+{
+ "learned": {
+  "gain": {
+   "mu": 1.6621965347618086,
+   "sd": 0.4637229793314781,
+   "n": 2
+  },
+  "loss": {
+   "mu": 0.4453234699437743,
+   "sd": 0.49386244937843193,
+   "n": 1
+  }
+ },
+ "pay": {
+  "low": 18.4,
+  "central": 23.5,
+  "high": 36.8,
+  "kind": "published",
+  "how": "Central: median for global technology centres in Bengaluru, 2026 (AIM Research). Low: the same report's all-India median. High: median total pay reported by Bengaluru software engineers (Levels.fyi, December 2026), which leans to well-paid firms.",
+  "url": "https://analyticsindiamag.com/ai-highlights/global-capability-centers-gccs-salary-trends-in-india-2026",
+  "hire_fee": "Agency fee in India: 8.33% to 15% of yearly pay plus 18% tax, so about 10% to 18%",
+  "hire_fee_url": "https://www.thehirehub.ai/blog/recruitment-agency-fees-india",
+  "url2": "https://www.levels.fyi/t/software-engineer/locations/greater-bengaluru"
+ },
+ "replacement": {
+  "low": 0.21,
+  "central": 0.4,
+  "high": 0.75,
+  "kind": "published",
+  "how": "21%: median of US case studies outside executives and physicians (Boushey & Glynn 2012). 40%: average in a 2020 review of later studies (Equitable Growth). 75%: upper end of an Indian vendor estimate for mid-level engineers, 50-75%, including agency fee and productivity ramp-up; weaker source.",
+  "url": "https://www.americanprogress.org/article/there-are-significant-business-costs-to-replacing-employees/",
+  "url2": "https://equitablegrowth.org/wp-content/uploads/2020/12/122120-turnover-costs-ib.pdf",
+  "url3": "https://stratedgeglobal.com/understanding-the-true-cost-of-employment-in-india/"
+ },
+ "base": {
+  "rate": [
+   0.107,
+   0.143,
+   0.165
+  ],
+  "kind": "published",
+  "where": "Bengaluru, engineering and R&D staff, voluntary exits",
+  "how": "14.3% (Zinnov 2026). Low: Aon 2026 technology products, 13.8% total x 78% voluntary. High: Zinnov 2026 high-performer attrition across India's centres, 16.5%",
+  "url": "https://zinnov.com/global-talent/high-performer-attrition-gcc-india-2026-zinnov-blog/",
+  "url2": "https://www.peoplematters.in/news/business/indian-companies-project-91percent-salary-hikes-in-2027-up-from-9percent-in-2026-52751"
+ },
+ "blr_days": {
+  "D3": {
+   "change": 0.07044253246919241,
+   "each_run": [
+    0.07044253246919241,
+    0.06756547009728053,
+    0.07643061460148726
+   ],
+   "range": [
+    -0.015450992547198325,
+    0.19193279185671533
+   ],
+   "start_rate": 0.143,
+   "quit_rate_points": 1.0073282143094513,
+   "leavers_before": 428.99999999999994,
+   "extra_leavers": 30.21984642928354,
+   "extra_range": [
+    -6.373218441955787,
+    79.96496165461484
+   ],
+   "pay_equivalent": -4.228583333333331,
+   "feeling": -0.8548333333333328,
+   "no_difference_share": 0,
+   "order_fixes": 0,
+   "segments": {
+    "High performers": {
+     "people": 600,
+     "start_rate": 0.16007462686567167,
+     "change": 0.062468403131491046,
+     "range": [
+      0.030521783989706154,
+      0.11543177013643524
+     ],
+     "extra_leavers": 5.999763793300666,
+     "extra_range": [
+      2.9314579100561042,
+      11.086618519820304
+     ]
+    },
+    "Everyone else (performance)": {
+     "people": 2400,
+     "start_rate": 0.13873134328358216,
+     "change": 0.07301198201759451,
+     "range": [
+      0.03322172362413778,
+      0.13390445415495997
+     ],
+     "extra_leavers": 24.309720818634297,
+     "extra_range": [
+      11.06134642697411,
+      44.58418751177382
+     ]
+    },
+    "Critical roles": {
+     "people": 450,
+     "start_rate": 0.14300000000000007,
+     "change": 0.07664158752490113,
+     "range": [
+      0.033122552306814004,
+      0.13423251086713164
+     ],
+     "extra_leavers": 4.931886157227386,
+     "extra_range": [
+      2.1314362409434806,
+      8.63786207429992
+     ]
+    },
+    "Other roles": {
+     "people": 2550,
+     "start_rate": 0.14300000000000004,
+     "change": 0.07276139465283293,
+     "range": [
+      0.03230874135589965,
+      0.13067275164821862
+     ],
+     "extra_leavers": 26.532442560155516,
+     "extra_range": [
+      11.781382535428802,
+      47.649818888522894
+     ]
+    },
+    "Strong outside options": {
+     "people": 900,
+     "start_rate": 0.20933449587858058,
+     "change": 0.09891544271372177,
+     "range": [
+      0.0416672479562811,
+      0.17769333711036128
+     ],
+     "extra_leavers": 18.63577290157519,
+     "extra_range": [
+      7.850153111018323,
+      33.47761063048211
+     ]
+    },
+    "Weak outside options": {
+     "people": 2100,
+     "start_rate": 0.11457093033775129,
+     "change": 0.05708998686149558,
+     "range": [
+      0.02570203667848339,
+      0.097883050237378
+     ],
+     "extra_leavers": 13.735791106152234,
+     "extra_range": [
+      6.183883133040577,
+      23.550559472985793
+     ]
+    },
+    "Product engineers": {
+     "people": 1800,
+     "start_rate": 0.14431560013999445,
+     "change": 0.07176073506772185,
+     "range": [
+      0.032600948730972766,
+      0.12702491894484133
+     ],
+     "extra_leavers": 18.64114838601376,
+     "extra_range": [
+      8.468685866238346,
+      32.99701933846607
+     ]
+    },
+    "Data and AI": {
+     "people": 450,
+     "start_rate": 0.13569893880683212,
+     "change": 0.05348867959235459,
+     "range": [
+      0.022780087000144,
+      0.10455554488736496
+     ],
+     "extra_leavers": 3.266260676487529,
+     "extra_range": [
+      1.3910551343310837,
+      6.384634419413487
+     ]
+    },
+    "Support functions": {
+     "people": 750,
+     "start_rate": 0.14727285872314735,
+     "change": 0.08689308622018466,
+     "range": [
+      0.03558124681694395,
+      0.1541802465253551
+     ],
+     "extra_leavers": 9.597744908192638,
+     "extra_range": [
+      3.9301139517489165,
+      17.02992424832149
+     ]
+    }
+   },
+   "trust": {
+    "trust": false,
+    "label": "Don't trust the number here",
+    "why": [
+     "the twin missed its targets on cases it had never seen, so the size and the range are not reliable",
+     "the range includes no change at all, so even the direction is unsure"
+    ]
+   },
+   "cost_crore": 2.840665564352653,
+   "cost_range": [
+    -0.6929652216521284,
+    9.77815690966523
+   ],
+   "planning": {
+    "cost_if_all_high": 46.247921566874105,
+    "change": [
+     -0.2497091849760954,
+     0.3905942499144802
+    ],
+    "extra_leavers": [
+     -107.12524035474492,
+     167.564933213312
+    ],
+    "cost_crore": [
+     -10.069772593346022,
+     15.751103722051328
+    ]
+   },
+   "regretted_extra": 10.199536942706434
+  },
+  "D4": {
+   "change": 0.16264653446702915,
+   "each_run": [
+    0.16264653446702915,
+    0.15630789683436297,
+    0.17856061252725586
+   ],
+   "range": [
+    0.04761346716120623,
+    0.3806223975521942
+   ],
+   "start_rate": 0.143,
+   "quit_rate_points": 2.3258454428785167,
+   "leavers_before": 428.99999999999994,
+   "extra_leavers": 69.7753632863555,
+   "extra_range": [
+    19.53823725003842,
+    159.02218312606345
+   ],
+   "pay_equivalent": -9.175749999999994,
+   "feeling": -1.2029166666666657,
+   "no_difference_share": 0,
+   "order_fixes": 0,
+   "segments": {
+    "High performers": {
+     "people": 600,
+     "start_rate": 0.16007462686567167,
+     "change": 0.1481114189072954,
+     "range": [
+      0.07041352029778872,
+      0.27985596168882637
+     ],
+     "extra_leavers": 14.225328069678287,
+     "extra_range": [
+      6.762850792780151,
+      26.87870318608353
+     ]
+    },
+    "Everyone else (performance)": {
+     "people": 2400,
+     "start_rate": 0.13873134328358216,
+     "change": 0.16852717819929164,
+     "range": [
+      0.07526072154142353,
+      0.31941976434832897
+     ],
+     "extra_leavers": 56.112004347310396,
+     "extra_range": [
+      25.058450390239937,
+      106.35247915048538
+     ]
+    },
+    "Critical roles": {
+     "people": 450,
+     "start_rate": 0.14300000000000007,
+     "change": 0.18011763870442787,
+     "range": [
+      0.07530396635682061,
+      0.31531174503370984
+     ],
+     "extra_leavers": 11.59057005062993,
+     "extra_range": [
+      4.845810235061405,
+      20.29031079291922
+     ]
+    },
+    "Other roles": {
+     "people": 2550,
+     "start_rate": 0.14300000000000004,
+     "change": 0.16821424403234908,
+     "range": [
+      0.07283872278786052,
+      0.31044073555228346
+     ],
+     "extra_leavers": 61.33932408639606,
+     "extra_range": [
+      26.560640264593324,
+      113.2022142191401
+     ]
+    },
+    "Strong outside options": {
+     "people": 900,
+     "start_rate": 0.20933449587858058,
+     "change": 0.2322682354518999,
+     "range": [
+      0.09386304913373923,
+      0.4331885882916443
+     ],
+     "extra_leavers": 43.7595785792378,
+     "extra_range": [
+      17.683896664833952,
+      81.61318327534676
+     ]
+    },
+    "Weak outside options": {
+     "people": 2100,
+     "start_rate": 0.11457093033775129,
+     "change": 0.13185352607240897,
+     "range": [
+      0.057631655922858085,
+      0.22976858292729063
+     ],
+     "extra_leavers": 31.723820415900537,
+     "extra_range": [
+      13.86611611557274,
+      55.28208064756948
+     ]
+    },
+    "Product engineers": {
+     "people": 1800,
+     "start_rate": 0.14431560013999445,
+     "change": 0.16565053831236254,
+     "range": [
+      0.07429911379698904,
+      0.306474231920327
+     ],
+     "extra_leavers": 43.03072233011114,
+     "extra_range": [
+      19.300538155467986,
+      79.6122228726465
+     ]
+    },
+    "Data and AI": {
+     "people": 450,
+     "start_rate": 0.13569893880683212,
+     "change": 0.12954680270265673,
+     "range": [
+      0.05425819043445501,
+      0.2535166811536802
+     ],
+     "extra_leavers": 7.910713643655856,
+     "extra_range": [
+      3.3132504885905494,
+      15.480875071072989
+     ]
+    },
+    "Support functions": {
+     "people": 750,
+     "start_rate": 0.14727285872314735,
+     "change": 0.19873434057727524,
+     "range": [
+      0.08105976586566264,
+      0.36972857439860546
+     ],
+     "extra_leavers": 21.95113084745618,
+     "extra_range": [
+      8.953427584848853,
+      40.838238077487375
+     ]
+    }
+   },
+   "trust": {
+    "trust": false,
+    "label": "Don't trust the number here",
+    "why": [
+     "the twin missed its targets on cases it had never seen, so the size and the range are not reliable"
+    ]
+   },
+   "cost_crore": 6.558884148917418,
+   "cost_range": [
+    2.0932190783539264,
+    19.645189156962825
+   ],
+   "planning": {
+    "cost_if_all_high": 57.165244219425965,
+    "change": [
+     -0.15750518297825866,
+     0.48279825191231696
+    ],
+    "extra_leavers": [
+     -67.56972349767295,
+     207.12045007038395
+    ],
+    "cost_crore": [
+     -6.351554008781258,
+     19.469322306616093
+    ]
+   },
+   "regretted_extra": 23.90150313174794
+  },
+  "D5": {
+   "change": 0.26854572551752565,
+   "each_run": [
+    0.26854572551752565,
+    0.2602893958895467,
+    0.299919546746408
+   ],
+   "range": [
+    0.10859387632521011,
+    0.6325695373134924
+   ],
+   "start_rate": 0.143,
+   "quit_rate_points": 3.840203874900616,
+   "leavers_before": 428.99999999999994,
+   "extra_leavers": 115.20611624701849,
+   "extra_range": [
+    44.873004487321715,
+    257.9774007709588
+   ],
+   "pay_equivalent": -14.210333333333327,
+   "feeling": -1.8116666666666654,
+   "no_difference_share": 0,
+   "order_fixes": 0,
+   "segments": {
+    "High performers": {
+     "people": 600,
+     "start_rate": 0.16007462686567167,
+     "change": 0.25038024252565294,
+     "range": [
+      0.11560491219197258,
+      0.4801073722667207
+     ],
+     "extra_leavers": 24.047714338098146,
+     "extra_range": [
+      11.10324790978124,
+      46.111805082632024
+     ]
+    },
+    "Everyone else (performance)": {
+     "people": 2400,
+     "start_rate": 0.13873134328358216,
+     "change": 0.2777397182422805,
+     "range": [
+      0.12349750593921471,
+      0.5473425523392448
+     ],
+     "extra_leavers": 92.47489006789242,
+     "extra_range": [
+      41.119139738686584,
+      182.24056205349058
+     ]
+    },
+    "Critical roles": {
+     "people": 450,
+     "start_rate": 0.14300000000000007,
+     "change": 0.3018339042238023,
+     "range": [
+      0.12389542385127149,
+      0.5457177406086047
+     ],
+     "extra_leavers": 19.423011736801673,
+     "extra_range": [
+      7.972670524829318,
+      35.1169366081637
+     ]
+    },
+    "Other roles": {
+     "people": 2550,
+     "start_rate": 0.14300000000000004,
+     "change": 0.27735478303079164,
+     "range": [
+      0.11884221487233818,
+      0.5353774565959458
+     ],
+     "extra_leavers": 101.13742163217812,
+     "extra_range": [
+      43.335813653198095,
+      195.22538954771153
+     ]
+    },
+    "Strong outside options": {
+     "people": 900,
+     "start_rate": 0.20933449587858058,
+     "change": 0.3863012458626447,
+     "range": [
+      0.15023305022747402,
+      0.7504648166795582
+     ],
+     "extra_leavers": 72.77955890393184,
+     "extra_range": [
+      28.304063850302754,
+      141.38835666680393
+     ]
+    },
+    "Weak outside options": {
+     "people": 2100,
+     "start_rate": 0.11457093033775129,
+     "change": 0.21801719604654513,
+     "range": [
+      0.09373286742301354,
+      0.38954151604655846
+     ],
+     "extra_leavers": 52.45470925942919,
+     "extra_range": [
+      22.55202983014748,
+      93.72328118712768
+     ]
+    },
+    "Product engineers": {
+     "people": 1800,
+     "start_rate": 0.14431560013999445,
+     "change": 0.27259846867012283,
+     "range": [
+      0.11946467039792966,
+      0.5230736414624961
+     ],
+     "extra_leavers": 70.81238088607004,
+     "extra_range": [
+      31.033108087206926,
+      135.87783567313033
+     ]
+    },
+    "Data and AI": {
+     "people": 450,
+     "start_rate": 0.13569893880683212,
+     "change": 0.21467586181820586,
+     "range": [
+      0.08834999315107606,
+      0.43718218200458825
+     ],
+     "extra_leavers": 13.1090789862777,
+     "extra_range": [
+      5.395050141386358,
+      26.696321173475084
+     ]
+    },
+    "Support functions": {
+     "people": 750,
+     "start_rate": 0.14727285872314735,
+     "change": 0.3311989379159568,
+     "range": [
+      0.13193706626200005,
+      0.6360538641002865
+     ],
+     "extra_leavers": 36.58246079471486,
+     "extra_range": [
+      14.573061689962548,
+      70.2551031509651
+     ]
+    }
+   },
+   "trust": {
+    "trust": false,
+    "label": "Don't trust the number here",
+    "why": [
+     "the twin missed its targets on cases it had never seen, so the size and the range are not reliable"
+    ]
+   },
+   "cost_crore": 10.829374927219739,
+   "cost_range": [
+    4.701751881645182,
+    31.947169864154795
+   ],
+   "planning": {
+    "cost_if_all_high": 69.70413203656895,
+    "change": [
+     -0.05160599192776216,
+     0.5886974429628135
+    ],
+    "extra_leavers": [
+     -22.138970537009964,
+     252.55120303104695
+    ],
+    "cost_crore": [
+     -2.0810632304789367,
+     23.739813084918413
+    ]
+   },
+   "regretted_extra": 40.29377830012313
+  }
+ },
+ "blr_fixes": {
+  "D3": {
+   "change": 0.0861793839519871,
+   "each_run": [
+    0.0861793839519871,
+    0.08499791688417702,
+    0.0893683416741502
+   ],
+   "range": [
+    0.000736400757495994,
+    0.20724722831013262
+   ],
+   "start_rate": 0.143,
+   "quit_rate_points": 1.2323651905134154,
+   "leavers_before": 428.99999999999994,
+   "extra_leavers": 36.97095571540246,
+   "extra_range": [
+    0.3090241508159261,
+    86.10614449527762
+   ],
+   "pay_equivalent": -5.532749999999996,
+   "feeling": -0.9375833333333327,
+   "no_difference_share": 0,
+   "order_fixes": 0,
+   "segments": {
+    "High performers": {
+     "people": 600,
+     "start_rate": 0.16007462686567167,
+     "change": 0.08804481337563153,
+     "range": [
+      0.03710077236536793,
+      0.15664971213677964
+     ],
+     "extra_leavers": 8.456244389137142,
+     "extra_range": [
+      3.5633353756886934,
+      15.045386531345915
+     ]
+    },
+    "Everyone else (performance)": {
+     "people": 2400,
+     "start_rate": 0.13873134328358216,
+     "change": 0.08975012868333843,
+     "range": [
+      0.044085918069739494,
+      0.17453472410344362
+     ],
+     "extra_leavers": 29.882774189073327,
+     "extra_range": [
+      14.678636720891767,
+      58.11224813880028
+     ]
+    },
+    "Critical roles": {
+     "people": 450,
+     "start_rate": 0.14300000000000007,
+     "change": 0.08621301157877492,
+     "range": [
+      0.042502463120204316,
+      0.16437236005245986
+     ],
+     "extra_leavers": 5.547807295094165,
+     "extra_range": [
+      2.735033501785147,
+      10.577361369375788
+     ]
+    },
+    "Other roles": {
+     "people": 2550,
+     "start_rate": 0.14300000000000004,
+     "change": 0.08679832984444924,
+     "range": [
+      0.04356500936947316,
+      0.1679098704295947
+     ],
+     "extra_leavers": 31.651010977778398,
+     "extra_range": [
+      15.88598066657838,
+      61.228334252151676
+     ]
+    },
+    "Strong outside options": {
+     "people": 900,
+     "start_rate": 0.20933449587858058,
+     "change": 0.10355781589122248,
+     "range": [
+      0.04851974972948572,
+      0.1989304300747342
+     ],
+     "extra_leavers": 19.51040086548831,
+     "extra_range": [
+      9.141171614799104,
+      37.47870116514331
+     ]
+    },
+    "Weak outside options": {
+     "people": 2100,
+     "start_rate": 0.11457093033775129,
+     "change": 0.07825727178960795,
+     "range": [
+      0.03851354471828284,
+      0.1469737944707295
+     ],
+     "extra_leavers": 18.82861771272223,
+     "extra_range": [
+      9.266318562854321,
+      35.36174117233991
+     ]
+    },
+    "Product engineers": {
+     "people": 1800,
+     "start_rate": 0.15146913751313315,
+     "change": 0.09557611571988267,
+     "range": [
+      0.04511847006983163,
+      0.17185824168075373
+     ],
+     "extra_leavers": 26.058297266902862,
+     "extra_range": [
+      12.301300345301115,
+      46.85619535543324
+     ]
+    },
+    "Data and AI": {
+     "people": 450,
+     "start_rate": 0.14388908030312653,
+     "change": 0.07208265788438117,
+     "range": [
+      0.03432664813071487,
+      0.13347796915622856
+     ],
+     "extra_leavers": 4.667358306954833,
+     "extra_range": [
+      2.22265342323792,
+      8.642710000178468
+     ]
+    },
+    "Support functions": {
+     "people": 750,
+     "start_rate": 0.1392922177215431,
+     "change": 0.08573878181040295,
+     "range": [
+      0.04029326894984313,
+      0.16526614781532967
+     ],
+     "extra_leavers": 8.957058797335895,
+     "extra_range": [
+      4.209404093455682,
+      17.265216182620218
+     ]
+    }
+   },
+   "trust": {
+    "trust": false,
+    "label": "Don't trust the number here",
+    "why": [
+     "the twin missed its targets on cases it had never seen, so the size and the range are not reliable"
+    ]
+   },
+   "cost_crore": 3.475269837247831,
+   "cost_range": [
+    0.026381595294612977,
+    10.60135348586308
+   ],
+   "planning": {
+    "cost_if_all_high": 48.11122772984293,
+    "change": [
+     -0.2339723334933007,
+     0.4063311013972749
+    ],
+    "extra_leavers": [
+     -100.37413106862599,
+     174.31604249943092
+    ],
+    "cost_crore": [
+     -9.435168320450842,
+     16.385707994946507
+    ]
+   },
+   "regretted_extra": 12.578870975617836
+  },
+  "D3S": {
+   "change": 0.030357586933619007,
+   "each_run": [
+    0.028630718619558904,
+    0.030545622641450665,
+    0.030357586933619007
+   ],
+   "range": [
+    -0.046685994285096254,
+    0.11824613018228858
+   ],
+   "start_rate": 0.143,
+   "quit_rate_points": 0.43411349315075176,
+   "leavers_before": 428.99999999999994,
+   "extra_leavers": 13.023404794522552,
+   "extra_range": [
+    -19.42587368516947,
+    49.702872367181754
+   ],
+   "pay_equivalent": -1.9099166666666656,
+   "feeling": -0.15908333333333324,
+   "no_difference_share": 0,
+   "order_fixes": 0,
+   "segments": {
+    "High performers": {
+     "people": 600,
+     "start_rate": 0.16007462686567167,
+     "change": 0.033001935277568784,
+     "range": [
+      0.016765376915144438,
+      0.062381125833492666
+     ],
+     "extra_leavers": 3.169663485241119,
+     "extra_range": [
+      1.6102268723724535,
+      5.991381264754105
+     ]
+    },
+    "Everyone else (performance)": {
+     "people": 2400,
+     "start_rate": 0.13873134328358216,
+     "change": 0.027940672182831694,
+     "range": [
+      0.014399865236111298,
+      0.054573746999119016
+     ],
+     "extra_leavers": 9.302992762009094,
+     "extra_range": [
+      4.794510353539862,
+      18.170614150094725
+     ]
+    },
+    "Critical roles": {
+     "people": 450,
+     "start_rate": 0.14300000000000007,
+     "change": 0.030287120794200595,
+     "range": [
+      0.015518016573911187,
+      0.05704193053141729
+     ],
+     "extra_leavers": 1.9489762231068077,
+     "extra_range": [
+      0.9985843665311845,
+      3.6706482296967016
+     ]
+    },
+    "Other roles": {
+     "people": 2550,
+     "start_rate": 0.14300000000000004,
+     "change": 0.02994426688948426,
+     "range": [
+      0.015218708255505375,
+      0.0562237505871998
+     ],
+     "extra_leavers": 10.91917692125043,
+     "extra_range": [
+      5.549501965370032,
+      20.501990651622396
+     ]
+    },
+    "Strong outside options": {
+     "people": 900,
+     "start_rate": 0.20933449587858058,
+     "change": 0.03604692318915559,
+     "range": [
+      0.017828426276722365,
+      0.06884235573187941
+     ],
+     "extra_leavers": 6.791278044398216,
+     "extra_range": [
+      3.3588941642515016,
+      12.96997184900419
+     ]
+    },
+    "Weak outside options": {
+     "people": 2100,
+     "start_rate": 0.11457093033775129,
+     "change": 0.024640523861554797,
+     "range": [
+      0.012510794471637143,
+      0.047744811331958896
+     ],
+     "extra_leavers": 5.928484259938569,
+     "extra_range": [
+      3.0100840599477094,
+      11.487351651516166
+     ]
+    },
+    "Product engineers": {
+     "people": 1800,
+     "start_rate": 0.15146913751313315,
+     "change": 0.029745650358928843,
+     "range": [
+      0.015467749961102917,
+      0.06019464626081379
+     ],
+     "extra_leavers": 8.109986408341507,
+     "extra_range": [
+      4.217196142578704,
+      16.4117360736605
+     ]
+    },
+    "Data and AI": {
+     "people": 450,
+     "start_rate": 0.14388908030312653,
+     "change": 0.027753871828457344,
+     "range": [
+      0.014847059841715549,
+      0.058158313086080875
+     ],
+     "extra_leavers": 1.7970655915114109,
+     "extra_range": [
+      0.9613484036234701,
+      3.765755781871859
+     ]
+    },
+    "Support functions": {
+     "people": 750,
+     "start_rate": 0.1392922177215431,
+     "change": 0.02552613048609298,
+     "range": [
+      0.012080392654574857,
+      0.05136790201697853
+     ],
+     "extra_leavers": 2.6666934939430367,
+     "extra_range": [
+      1.2620285128520783,
+      5.3663617437359
+     ]
+    }
+   },
+   "trust": {
+    "trust": false,
+    "label": "Don't trust the number here",
+    "why": [
+     "the twin missed its targets on cases it had never seen, so the size and the range are not reliable",
+     "the range includes no change at all, so even the direction is unsure"
+    ]
+   },
+   "cost_crore": 1.2242000506851198,
+   "cost_range": [
+    -2.1821532053238553,
+    5.977098653510097
+   ],
+   "planning": {
+    "cost_if_all_high": 41.501703675680076,
+    "change": [
+     -0.2897941305116688,
+     0.3505093043789068
+    ],
+    "extra_leavers": [
+     -124.3216819895059,
+     150.36849157855102
+    ],
+    "cost_crore": [
+     -11.686238107013555,
+     14.134638208383796
+    ]
+   },
+   "regretted_extra": 4.584131780665398
+  },
+  "D3E": {
+   "change": 0.062128135603732204,
+   "each_run": [
+    0.062128135603732204,
+    0.06149689516988355,
+    0.0707611106630317
+   ],
+   "range": [
+    -0.017367455287973853,
+    0.17163282167110047
+   ],
+   "start_rate": 0.143,
+   "quit_rate_points": 0.8884323391333705,
+   "leavers_before": 428.99999999999994,
+   "extra_leavers": 26.652970174001112,
+   "extra_range": [
+    -6.970680728342643,
+    71.94648462274623
+   ],
+   "pay_equivalent": -3.904999999999998,
+   "feeling": -0.5935833333333329,
+   "no_difference_share": 0.1638333333333332,
+   "order_fixes": 0,
+   "segments": {
+    "High performers": {
+     "people": 600,
+     "start_rate": 0.16007462686567167,
+     "change": 0.033934770614407306,
+     "range": [
+      0.011729789682798187,
+      0.07992837588725357
+     ],
+     "extra_leavers": 3.259257446324043,
+     "extra_range": [
+      1.126585024012034,
+      7.676702967678753
+     ]
+    },
+    "Everyone else (performance)": {
+     "people": 2400,
+     "start_rate": 0.13873134328358216,
+     "change": 0.07383811680755814,
+     "range": [
+      0.03380679788740524,
+      0.1478123476538829
+     ],
+     "extra_leavers": 24.584786712582186,
+     "extra_range": [
+      11.256149959287102,
+      49.21489330541521
+     ]
+    },
+    "Critical roles": {
+     "people": 450,
+     "start_rate": 0.14300000000000007,
+     "change": 0.001021454458589588,
+     "range": [
+      -0.0008439046144982586,
+      0.0024986574236387504
+     ],
+     "extra_leavers": 0.06573059441023997,
+     "extra_range": [
+      -0.054305261942962924,
+      0.16078860521115354
+     ]
+    },
+    "Other roles": {
+     "people": 2550,
+     "start_rate": 0.14300000000000004,
+     "change": 0.07290773796445982,
+     "range": [
+      0.03759792743721964,
+      0.1500987668691017
+     ],
+     "extra_leavers": 26.58580664874026,
+     "extra_range": [
+      13.710084239982134,
+      54.73351533881791
+     ]
+    },
+    "Strong outside options": {
+     "people": 900,
+     "start_rate": 0.20933449587858058,
+     "change": 0.08083490301643748,
+     "range": [
+      0.03449879020244995,
+      0.1615678492170794
+     ],
+     "extra_leavers": 15.229380305105892,
+     "extra_range": [
+      6.4996081699056925,
+      30.439551839439428
+     ]
+    },
+    "Weak outside options": {
+     "people": 2100,
+     "start_rate": 0.11457093033775129,
+     "change": 0.05381920380800431,
+     "range": [
+      0.023219680302245572,
+      0.10375319122932358
+     ],
+     "extra_leavers": 12.9488441256722,
+     "extra_range": [
+      5.586630786184204,
+      24.962909253773837
+     ]
+    },
+    "Product engineers": {
+     "people": 1800,
+     "start_rate": 0.15146913751313315,
+     "change": 0.07304504235151499,
+     "range": [
+      0.030700249536646164,
+      0.13264446232727276
+     ],
+     "extra_leavers": 19.915325216269665,
+     "extra_range": [
+      8.370252573756767,
+      36.16477614828951
+     ]
+    },
+    "Data and AI": {
+     "people": 450,
+     "start_rate": 0.14388908030312653,
+     "change": 0.05294781796873416,
+     "range": [
+      0.011714889215881864,
+      0.10863342545669925
+     ],
+     "extra_leavers": 3.4283757742103314,
+     "extra_range": [
+      0.7585400858068154,
+      7.034023655614218
+     ]
+    },
+    "Support functions": {
+     "people": 750,
+     "start_rate": 0.1392922177215431,
+     "change": 0.07313666463162782,
+     "range": [
+      0.02227087233461329,
+      0.12761858067028975
+     ],
+     "extra_leavers": 7.640526159972138,
+     "extra_range": [
+      2.326619398561234,
+      13.332206343030235
+     ]
+    }
+   },
+   "trust": {
+    "trust": false,
+    "label": "Don't trust the number here",
+    "why": [
+     "the twin missed its targets on cases it had never seen, so the size and the range are not reliable",
+     "the range includes no change at all, so even the direction is unsure"
+    ]
+   },
+   "cost_crore": 2.5053791963561043,
+   "cost_range": [
+    -0.7647585592597119,
+    8.78460517283797
+   ],
+   "planning": {
+    "cost_if_all_high": 45.263463720416155,
+    "change": [
+     -0.2580235818415556,
+     0.38227985304902
+    ],
+    "extra_leavers": [
+     -110.69211661002734,
+     163.99805695802957
+    ],
+    "cost_crore": [
+     -10.40505896134257,
+     15.415817354054779
+    ]
+   },
+   "regretted_extra": 3.3863577795130726
+  },
+  "D3H": {
+   "change": 0.038049910345913984,
+   "each_run": [
+    0.03700746755200779,
+    0.038049910345913984,
+    0.041220219426797655
+   ],
+   "range": [
+    -0.040251004270917504,
+    0.13103856850517717
+   ],
+   "start_rate": 0.143,
+   "quit_rate_points": 0.5441137179465699,
+   "leavers_before": 428.99999999999994,
+   "extra_leavers": 16.323411538397096,
+   "extra_range": [
+    -16.000417090381138,
+    54.70498699390869
+   ],
+   "pay_equivalent": -2.5892499999999985,
+   "feeling": -0.22394999999999987,
+   "no_difference_share": 0,
+   "order_fixes": 0,
+   "segments": {
+    "High performers": {
+     "people": 600,
+     "start_rate": 0.16007462686567167,
+     "change": 0.038047524107249764,
+     "range": [
+      0.016505768738873217,
+      0.06718416587015977
+     ],
+     "extra_leavers": 3.654265934778389,
+     "extra_range": [
+      1.5852928632037178,
+      6.452688169768326
+     ]
+    },
+    "Everyone else (performance)": {
+     "people": 2400,
+     "start_rate": 0.13873134328358216,
+     "change": 0.04086296798980027,
+     "range": [
+      0.020072962076953884,
+      0.0779364169003028
+     ],
+     "extra_leavers": 13.605538655469614,
+     "extra_range": [
+      6.6833975822789125,
+      25.949337137491856
+     ]
+    },
+    "Critical roles": {
+     "people": 450,
+     "start_rate": 0.14300000000000007,
+     "change": 0.03558386991022355,
+     "range": [
+      0.018430621278591342,
+      0.07045051216410916
+     ],
+     "extra_leavers": 2.289822028722885,
+     "extra_range": [
+      1.1860104792773525,
+      4.533490457760423
+     ]
+    },
+    "Other roles": {
+     "people": 2550,
+     "start_rate": 0.14300000000000004,
+     "change": 0.038563724452791215,
+     "range": [
+      0.019873280295439576,
+      0.0759030547047309
+     ],
+     "extra_leavers": 14.06226212171031,
+     "extra_range": [
+      7.246791659732038,
+      27.678048898080107
+     ]
+    },
+    "Strong outside options": {
+     "people": 900,
+     "start_rate": 0.20933449587858058,
+     "change": 0.046254123769428945,
+     "range": [
+      0.021660103545429223,
+      0.0872157193521222
+     ],
+     "extra_leavers": 8.714325313420986,
+     "extra_range": [
+      4.0807861707242505,
+      16.431532778937825
+     ]
+    },
+    "Weak outside options": {
+     "people": 2100,
+     "start_rate": 0.11457093033775129,
+     "change": 0.03610097774942922,
+     "range": [
+      0.01670508788686802,
+      0.06521569528378403
+     ],
+     "extra_leavers": 8.685857474394577,
+     "extra_range": [
+      4.019226667201971,
+      15.6908280507015
+     ]
+    },
+    "Product engineers": {
+     "people": 1800,
+     "start_rate": 0.15146913751313315,
+     "change": 0.04284074652217318,
+     "range": [
+      0.020793924319713875,
+      0.07777821271339194
+     ],
+     "extra_leavers": 11.680291667038194,
+     "extra_range": [
+      5.669348007996764,
+      21.20579783461887
+     ]
+    },
+    "Data and AI": {
+     "people": 450,
+     "start_rate": 0.14388908030312653,
+     "change": 0.030837391652908996,
+     "range": [
+      0.015295509221789082,
+      0.06139602893941616
+     ],
+     "extra_leavers": 1.9967237657479737,
+     "extra_range": [
+      0.9903855396110497,
+      3.9753981622605292
+     ]
+    },
+    "Support functions": {
+     "people": 750,
+     "start_rate": 0.1392922177215431,
+     "change": 0.03765521104743885,
+     "range": [
+      0.015152673661852979,
+      0.06914402606538365
+     ],
+     "extra_leavers": 3.9338083916778808,
+     "extra_range": [
+      1.5829871390777377,
+      7.223418549632604
+     ]
+    }
+   },
+   "trust": {
+    "trust": false,
+    "label": "Don't trust the number here",
+    "why": [
+     "the twin missed its targets on cases it had never seen, so the size and the range are not reliable",
+     "the range includes no change at all, so even the direction is unsure"
+    ]
+   },
+   "cost_crore": 1.534400684609327,
+   "cost_range": [
+    -1.782140109658471,
+    6.608116159953792
+   ],
+   "planning": {
+    "cost_if_all_high": 42.41250553698944,
+    "change": [
+     -0.2821018070993738,
+     0.3582016277912018
+    ],
+    "extra_leavers": [
+     -121.02167524563136,
+     153.66849832242553
+    ],
+    "cost_crore": [
+     -11.376037473089347,
+     14.444838842308
+    ]
+   },
+   "regretted_extra": 5.318700285590583
+  },
+  "D5": {
+   "change": 0.27026713079661047,
+   "each_run": [
+    0.2703345630626999,
+    0.26372744439558105,
+    0.27026713079661047
+   ],
+   "range": [
+    0.10980405913641308,
+    0.5760902906537778
+   ],
+   "start_rate": 0.143,
+   "quit_rate_points": 3.8648199703915296,
+   "leavers_before": 428.99999999999994,
+   "extra_leavers": 115.94459911174587,
+   "extra_range": [
+    44.28862539136461,
+    239.65161293954097
+   ],
+   "pay_equivalent": -14.953999999999992,
+   "feeling": -1.921333333333332,
+   "no_difference_share": 0,
+   "order_fixes": 0,
+   "segments": {
+    "High performers": {
+     "people": 600,
+     "start_rate": 0.16007462686567167,
+     "change": 0.27457511975978277,
+     "range": [
+      0.11658118624913809,
+      0.5215023339332552
+     ],
+     "extra_leavers": 26.371505905286583,
+     "extra_range": [
+      11.197013933032883,
+      50.087574908365596
+     ]
+    },
+    "Everyone else (performance)": {
+     "people": 2400,
+     "start_rate": 0.13873134328358216,
+     "change": 0.2690244416726184,
+     "range": [
+      0.1310365568754766,
+      0.5668587567744577
+     ],
+     "extra_leavers": 89.57309320645925,
+     "extra_range": [
+      43.62930613101688,
+      188.7385842705164
+     ]
+    },
+    "Critical roles": {
+     "people": 450,
+     "start_rate": 0.14300000000000007,
+     "change": 0.27280888109626766,
+     "range": [
+      0.13098650383701146,
+      0.5625082248188253
+     ],
+     "extra_leavers": 17.55525149854482,
+     "extra_range": [
+      8.428981521911686,
+      36.1974042670914
+     ]
+    },
+    "Other roles": {
+     "people": 2550,
+     "start_rate": 0.14300000000000004,
+     "change": 0.26981858662608293,
+     "range": [
+      0.13089456682623843,
+      0.5455498781255894
+     ],
+     "extra_leavers": 98.3893476132011,
+     "extra_range": [
+      47.730703793187814,
+      198.9347630584961
+     ]
+    },
+    "Strong outside options": {
+     "people": 900,
+     "start_rate": 0.20933449587858058,
+     "change": 0.3116713276495673,
+     "range": [
+      0.14351104316690738,
+      0.6592920545220436
+     ],
+     "extra_leavers": 58.719204227997025,
+     "extra_range": [
+      27.037630686918376,
+      124.21131288311301
+     ]
+    },
+    "Weak outside options": {
+     "people": 2100,
+     "start_rate": 0.11457093033775129,
+     "change": 0.23784556832651882,
+     "range": [
+      0.11496784885819238,
+      0.48723373686069954
+     ],
+     "extra_leavers": 57.2253948837489,
+     "extra_range": [
+      27.661144145487437,
+      117.22792730054573
+     ]
+    },
+    "Product engineers": {
+     "people": 1800,
+     "start_rate": 0.15146913751313315,
+     "change": 0.3015313252416285,
+     "range": [
+      0.13362742268826563,
+      0.5820905199298089
+     ],
+     "extra_leavers": 82.21084158157471,
+     "extra_range": [
+      36.43277483285006,
+      158.7037482150109
+     ]
+    },
+    "Data and AI": {
+     "people": 450,
+     "start_rate": 0.14388908030312653,
+     "change": 0.22600310609508,
+     "range": [
+      0.10517021448641994,
+      0.4371732490753103
+     ],
+     "extra_leavers": 14.633720586751945,
+     "extra_range": [
+      6.809780446980084,
+      28.307005534159224
+     ]
+    },
+    "Support functions": {
+     "people": 750,
+     "start_rate": 0.1392922177215431,
+     "change": 0.25511154940154124,
+     "range": [
+      0.1211529569441803,
+      0.5041792474995719
+     ],
+     "extra_leavers": 26.65129011188976,
+     "extra_range": [
+      12.656748042208125,
+      52.6711841350456
+     ]
+    }
+   },
+   "trust": {
+    "trust": false,
+    "label": "Don't trust the number here",
+    "why": [
+     "the twin missed its targets on cases it had never seen, so the size and the range are not reliable"
+    ]
+   },
+   "cost_crore": 10.898792316504112,
+   "cost_range": [
+    4.642523969276981,
+    29.857923865384006
+   ],
+   "planning": {
+    "cost_if_all_high": 69.90795330723371,
+    "change": [
+     -0.04988458664867734,
+     0.5904188482418983
+    ],
+    "extra_leavers": [
+     -21.400487672282576,
+     253.28968589577434
+    ],
+    "cost_crore": [
+     -2.011645841194562,
+     23.80923047420279
+    ]
+   },
+   "regretted_extra": 39.2473081824661
+  },
+  "D5S": {
+   "change": 0.13325117837940503,
+   "each_run": [
+    0.134852283374288,
+    0.13325117837940503,
+    0.13313998103265523
+   ],
+   "range": [
+    0.03157687802591822,
+    0.29222174220386976
+   ],
+   "start_rate": 0.143,
+   "quit_rate_points": 1.9054918508254919,
+   "leavers_before": 428.99999999999994,
+   "extra_leavers": 57.16475552476475,
+   "extra_range": [
+    13.075986828651466,
+    121.28263900204875
+   ],
+   "pay_equivalent": -8.040166666666664,
+   "feeling": -1.1236333333333328,
+   "no_difference_share": 0,
+   "order_fixes": 0,
+   "segments": {
+    "High performers": {
+     "people": 600,
+     "start_rate": 0.16007462686567167,
+     "change": 0.13835818459642968,
+     "range": [
+      0.06861129047215873,
+      0.2577541471114473
+     ],
+     "extra_leavers": 13.288580863851111,
+     "extra_range": [
+      6.589756032661809,
+      24.7559393531666
+     ]
+    },
+    "Everyone else (performance)": {
+     "people": 2400,
+     "start_rate": 0.13873134328358216,
+     "change": 0.13384096571405513,
+     "range": [
+      0.06566364636569302,
+      0.2560695255030126
+     ],
+     "extra_leavers": 44.56304870371852,
+     "extra_range": [
+      21.863054076505666,
+      85.25968619285378
+     ]
+    },
+    "Critical roles": {
+     "people": 450,
+     "start_rate": 0.14300000000000007,
+     "change": 0.1420257123458193,
+     "range": [
+      0.06869139182891873,
+      0.272712904293817
+     ],
+     "extra_leavers": 9.139354589453468,
+     "extra_range": [
+      4.420291064190919,
+      17.54907539130712
+     ]
+    },
+    "Other roles": {
+     "people": 2550,
+     "start_rate": 0.14300000000000004,
+     "change": 0.13170273120886167,
+     "range": [
+      0.0668416400759347,
+      0.25626344197796436
+     ],
+     "extra_leavers": 48.02540093531138,
+     "extra_range": [
+      24.373804053689575,
+      93.44646411726465
+     ]
+    },
+    "Strong outside options": {
+     "people": 900,
+     "start_rate": 0.20933449587858058,
+     "change": 0.15639176344797723,
+     "range": [
+      0.0772195250384835,
+      0.30817068990561675
+     ],
+     "extra_leavers": 29.46437186485006,
+     "extra_range": [
+      14.548239311322927,
+      58.05968041435195
+     ]
+    },
+    "Weak outside options": {
+     "people": 2100,
+     "start_rate": 0.11457093033775129,
+     "change": 0.11493266937300395,
+     "range": [
+      0.05917658918699245,
+      0.22503552369632976
+     ],
+     "extra_leavers": 27.65267999815907,
+     "extra_range": [
+      14.237825442474128,
+      54.14331154875626
+     ]
+    },
+    "Product engineers": {
+     "people": 1800,
+     "start_rate": 0.15146913751313315,
+     "change": 0.14114735565532666,
+     "range": [
+      0.06814830639335179,
+      0.274541009798174
+     ],
+     "extra_leavers": 38.483042802069214,
+     "extra_range": [
+      18.58025734628712,
+      74.85208193900529
+     ]
+    },
+    "Data and AI": {
+     "people": 450,
+     "start_rate": 0.14388908030312653,
+     "change": 0.12917746771580552,
+     "range": [
+      0.06268898426681917,
+      0.2497424488918869
+     ],
+     "extra_leavers": 8.364252161481334,
+     "extra_range": [
+      4.0591171310804,
+      16.170845077666883
+     ]
+    },
+    "Support functions": {
+     "people": 750,
+     "start_rate": 0.1392922177215431,
+     "change": 0.12549205004171693,
+     "range": [
+      0.059532780452284204,
+      0.24008860323130204
+     ],
+     "extra_leavers": 13.110049467550214,
+     "extra_range": [
+      6.219339762246298,
+      25.081855495316777
+     ]
+    }
+   },
+   "trust": {
+    "trust": false,
+    "label": "Don't trust the number here",
+    "why": [
+     "the twin missed its targets on cases it had never seen, so the size and the range are not reliable"
+    ]
+   },
+   "cost_crore": 5.373487019327887,
+   "cost_range": [
+    1.4086133579639135,
+    15.079973135366924
+   ],
+   "planning": {
+    "cost_if_all_high": 53.684716477226914,
+    "change": [
+     -0.18690053906588278,
+     0.45340289582469284
+    ],
+    "extra_leavers": [
+     -80.1803312592637,
+     194.5098423087932
+    ],
+    "cost_crore": [
+     -7.536951138370787,
+     18.28392517702656
+    ]
+   },
+   "regretted_extra": 19.44527098635733
+  },
+  "D5E": {
+   "change": 0.18985624675558044,
+   "each_run": [
+    0.18985624675558044,
+    0.18210736656100113,
+    0.20821293563930277
+   ],
+   "range": [
+    0.06442800181306721,
+    0.4348228413729049
+   ],
+   "start_rate": 0.143,
+   "quit_rate_points": 2.7149443286048,
+   "leavers_before": 428.99999999999994,
+   "extra_leavers": 81.44832985814399,
+   "extra_range": [
+    26.352898560710457,
+    177.11880473378477
+   ],
+   "pay_equivalent": -10.327833333333329,
+   "feeling": -1.2888166666666656,
+   "no_difference_share": 0.08549999999999994,
+   "order_fixes": 0,
+   "segments": {
+    "High performers": {
+     "people": 600,
+     "start_rate": 0.16007462686567167,
+     "change": 0.10597139283548418,
+     "range": [
+      0.03718368634196243,
+      0.2517510692411454
+     ],
+     "extra_leavers": 10.177998699945377,
+     "extra_range": [
+      3.571298830007882,
+      24.17937508308611
+     ]
+    },
+    "Everyone else (performance)": {
+     "people": 2400,
+     "start_rate": 0.13873134328358216,
+     "change": 0.2172639784514685,
+     "range": [
+      0.09933557874305503,
+      0.4561886117789081
+     ],
+     "extra_leavers": 72.33917658649789,
+     "extra_range": [
+      33.07429985970255,
+      151.89038136662506
+     ]
+    },
+    "Critical roles": {
+     "people": 450,
+     "start_rate": 0.14300000000000007,
+     "change": 0.006540637386521553,
+     "range": [
+      0.0027974962520093795,
+      0.013459959106100473
+     ],
+     "extra_leavers": 0.4208900158226618,
+     "extra_range": [
+      0.1800188838168035,
+      0.8661483684775652
+     ]
+    },
+    "Other roles": {
+     "people": 2550,
+     "start_rate": 0.14300000000000004,
+     "change": 0.22222632192807246,
+     "range": [
+      0.10895782472161664,
+      0.4643520853288686
+     ],
+     "extra_leavers": 81.03482829107158,
+     "extra_range": [
+      39.73147078473748,
+      169.32598791517185
+     ]
+    },
+    "Strong outside options": {
+     "people": 900,
+     "start_rate": 0.20933449587858058,
+     "change": 0.241991063377045,
+     "range": [
+      0.09685848487686417,
+      0.5007973312704106
+     ],
+     "extra_leavers": 45.59136953323979,
+     "extra_range": [
+      18.24823989293532,
+      94.35074119094685
+     ]
+    },
+    "Weak outside options": {
+     "people": 2100,
+     "start_rate": 0.11457093033775129,
+     "change": 0.1652184684704301,
+     "range": [
+      0.0666207625507649,
+      0.3252075618766137
+     ],
+     "extra_leavers": 39.75139064743473,
+     "extra_range": [
+      16.028885765028253,
+      78.24459912585837
+     ]
+    },
+    "Product engineers": {
+     "people": 1800,
+     "start_rate": 0.15146913751313315,
+     "change": 0.22128536580315816,
+     "range": [
+      0.09225156077019724,
+      0.4366830532668968
+     ],
+     "extra_leavers": 60.33222630446856,
+     "extra_range": [
+      25.151875819383896,
+      119.05920980088919
+     ]
+    },
+    "Data and AI": {
+     "people": 450,
+     "start_rate": 0.14388908030312653,
+     "change": 0.15682977973394863,
+     "range": [
+      0.03583836412436031,
+      0.3258717067824763
+     ],
+     "extra_leavers": 10.1547417465269,
+     "extra_range": [
+      2.320537164040246,
+      21.100221083583286
+     ]
+    },
+    "Support functions": {
+     "people": 750,
+     "start_rate": 0.1392922177215431,
+     "change": 0.19782023517906167,
+     "range": [
+      0.06839751909556384,
+      0.377058509404415
+     ],
+     "extra_leavers": 20.66611445121654,
+     "extra_range": [
+      7.1454315911045105,
+      39.39098698929021
+     ]
+    }
+   },
+   "trust": {
+    "trust": false,
+    "label": "Don't trust the number here",
+    "why": [
+     "the twin missed its targets on cases it had never seen, so the size and the range are not reliable"
+    ]
+   },
+   "cost_crore": 7.656143006665536,
+   "cost_range": [
+    2.8031264766576105,
+    21.984999864181322
+   ],
+   "planning": {
+    "cost_if_all_high": 60.386982993239585,
+    "change": [
+     -0.13029547068970737,
+     0.5100079642008682
+    ],
+    "extra_leavers": [
+     -55.89675692588445,
+     218.79341664217245
+    ],
+    "cost_crore": [
+     -5.254295151033139,
+     20.56658116436421
+    ]
+   },
+   "regretted_extra": 10.622324342131757
+  },
+  "D5H": {
+   "change": 0.1333598923676529,
+   "each_run": [
+    0.1333598923676529,
+    0.1324933183880579,
+    0.13664820568573655
+   ],
+   "range": [
+    0.03157744243253844,
+    0.2953616595221463
+   ],
+   "start_rate": 0.143,
+   "quit_rate_points": 1.907046460857436,
+   "leavers_before": 428.99999999999994,
+   "extra_leavers": 57.21139382572308,
+   "extra_range": [
+    12.86692120711122,
+    123.37760536959112
+   ],
+   "pay_equivalent": -8.260666666666662,
+   "feeling": -0.9958999999999993,
+   "no_difference_share": 0,
+   "order_fixes": 0,
+   "segments": {
+    "High performers": {
+     "people": 600,
+     "start_rate": 0.16007462686567167,
+     "change": 0.1334044437136066,
+     "range": [
+      0.05960248527692642,
+      0.23186592917290888
+     ],
+     "extra_leavers": 12.812799929806834,
+     "extra_range": [
+      5.724507354582407,
+      22.26951125712937
+     ]
+    },
+    "Everyone else (performance)": {
+     "people": 2400,
+     "start_rate": 0.13873134328358216,
+     "change": 0.1362640366525627,
+     "range": [
+      0.06784536112927664,
+      0.2696287680840192
+     ],
+     "extra_leavers": 45.36982283052788,
+     "extra_range": [
+      22.58946740405825,
+      89.77430684206416
+     ]
+    },
+    "Critical roles": {
+     "people": 450,
+     "start_rate": 0.14300000000000007,
+     "change": 0.1319675474162283,
+     "range": [
+      0.06416844396642463,
+      0.2530383400518293
+     ],
+     "extra_leavers": 8.492111676234288,
+     "extra_range": [
+      4.129239369239423,
+      16.28301718233521
+     ]
+    },
+    "Other roles": {
+     "people": 2550,
+     "start_rate": 0.14300000000000004,
+     "change": 0.13546732414295404,
+     "range": [
+      0.06780137603671477,
+      0.26638023700420016
+     ],
+     "extra_leavers": 49.39815974872816,
+     "extra_range": [
+      24.723771771788027,
+      97.13555342358154
+     ]
+    },
+    "Strong outside options": {
+     "people": 900,
+     "start_rate": 0.20933449587858058,
+     "change": 0.158039435598764,
+     "range": [
+      0.07558624094333806,
+      0.3105277338494996
+     ],
+     "extra_leavers": 29.774795022002372,
+     "extra_range": [
+      14.240526878907529,
+      58.50374995953269
+     ]
+    },
+    "Weak outside options": {
+     "people": 2100,
+     "start_rate": 0.11457093033775129,
+     "change": 0.11989779993821403,
+     "range": [
+      0.058506936042136304,
+      0.23288064956264354
+     ],
+     "extra_leavers": 28.84728521717857,
+     "extra_range": [
+      14.07670759647361,
+      56.030840623908944
+     ]
+    },
+    "Product engineers": {
+     "people": 1800,
+     "start_rate": 0.15146913751313315,
+     "change": 0.15021580708749416,
+     "range": [
+      0.07009917178077107,
+      0.2785304953381119
+     ],
+     "extra_leavers": 40.95550573268748,
+     "extra_range": [
+      19.11214996203304,
+      75.93979301994521
+     ]
+    },
+    "Data and AI": {
+     "people": 450,
+     "start_rate": 0.14388908030312653,
+     "change": 0.10748657849588072,
+     "range": [
+      0.05366669206340653,
+      0.2144352128517955
+     ],
+     "extra_leavers": 6.959765216115942,
+     "extra_range": [
+      3.4749229337615994,
+      13.884698502832515
+     ]
+    },
+    "Support functions": {
+     "people": 750,
+     "start_rate": 0.1392922177215431,
+     "change": 0.12674786993867104,
+     "range": [
+      0.06073607095600613,
+      0.24833637555770055
+     ],
+     "extra_leavers": 13.241243921429396,
+     "extra_range": [
+      6.345046514366323,
+      25.94349336927159
+     ]
+    }
+   },
+   "trust": {
+    "trust": false,
+    "label": "Don't trust the number here",
+    "why": [
+     "the twin missed its targets on cases it had never seen, so the size and the range are not reliable"
+    ]
+   },
+   "cost_crore": 5.377871019617969,
+   "cost_range": [
+    1.3888748698977214,
+    15.319616233623064
+   ],
+   "planning": {
+    "cost_if_all_high": 53.697588648291415,
+    "change": [
+     -0.18679182507763492,
+     0.4535116098129407
+    ],
+    "extra_leavers": [
+     -80.13369295830537,
+     194.55648060975153
+    ],
+    "cost_crore": [
+     -7.532567138080705,
+     18.288309177316645
+    ]
+   },
+   "regretted_extra": 18.50583633256935
+  }
+ }
+}

@@ -1,0 +1,1548 @@
+{
+ "twin": "new",
+ "case": "S6",
+ "seed": 8,
+ "model": "claude-sonnet-5-5",
+ "effort": "low",
+ "via": "batch",
+ "version": "r1",
+ "answers": {
+  "14": {
+   "S6b": {
+    "pay": 4.0,
+    "feeling": 1.0,
+    "quote": "One day at home helps a bit, I get my sleep back and skip a long commute.",
+    "what_changes": "One fewer commute day; about 2.3 hours back weekly"
+   },
+   "S6c": {
+    "pay": 8.0,
+    "feeling": 1.0,
+    "quote": "Two days at home is real time back, and I can teach from home without the subway.",
+    "what_changes": "Two commute days saved; about 4.5 hours back weekly"
+   },
+   "S6d": {
+    "pay": 12.0,
+    "feeling": 2,
+    "quote": "Three days at home makes the week feel much easier, more sleep and time with my partner.",
+    "what_changes": "Three commute days saved; about 7 hours back weekly"
+   },
+   "S6e": {
+    "pay": 15.0,
+    "feeling": 2,
+    "quote": "Almost all home, I'd save hours every week and still show my face once.",
+    "what_changes": "Only one office day; about 9 hours of commuting saved"
+   },
+   "S6f": {
+    "pay": 16.0,
+    "feeling": 2,
+    "quote": "Fully home is great for time, though I'd miss some team chatter and visibility.",
+    "what_changes": "No commute at all; about 11 hours back weekly"
+   }
+  },
+  "10": {
+   "S6b": {
+    "pay": 4.0,
+    "feeling": 1.0,
+    "quote": "One day at home gives me back almost three hours and a bit of breathing room, which I'd take.",
+    "what_changes": "One fewer commute day: about 3 hours saved weekly"
+   },
+   "S6c": {
+    "pay": 8.0,
+    "feeling": 1.0,
+    "quote": "Two days at home really changes my week, less time on the subway and more sleep.",
+    "what_changes": "Two commute days cut; about 6 hours saved weekly"
+   },
+   "S6d": {
+    "pay": 11.0,
+    "feeling": 2,
+    "quote": "Only two days in the office is great, I'd get hours back and still keep contact with the team.",
+    "what_changes": "Three commute days cut; about 9 hours saved weekly"
+   },
+   "S6e": {
+    "pay": 13.0,
+    "feeling": 2,
+    "quote": "Going in just once a week would save me a huge amount of travel time and tiredness.",
+    "what_changes": "Four commute days cut; office only once weekly"
+   },
+   "S6f": {
+    "pay": 14.0,
+    "feeling": 2,
+    "quote": "No commute at all is wonderful, though I'd miss a little of the in-person side of teaching and team contact.",
+    "what_changes": "No commute at all; about 14 hours saved weekly"
+   }
+  },
+  "44": {
+   "S6b": {
+    "pay": 6.0,
+    "feeling": 1.0,
+    "quote": "One day at home gives me three hours back and a bit of time with my little one, which really helps.",
+    "what_changes": "Save one 3-hour commute day weekly; home with toddler once."
+   },
+   "S6c": {
+    "pay": 11.0,
+    "feeling": 1.0,
+    "quote": "Two days without that 90-minute each-way ride would make my week noticeably easier.",
+    "what_changes": "Two commute-free days weekly; more time with toddler, less exhaustion."
+   },
+   "S6d": {
+    "pay": 15.0,
+    "feeling": 2,
+    "quote": "Three days at home means I'm actually there for my child and sleeping properly.",
+    "what_changes": "Only two office days; three days saved from six-hour commuting."
+   },
+   "S6e": {
+    "pay": 18.0,
+    "feeling": 2,
+    "quote": "Going in just once a week would change my life; I'd get hours back every day.",
+    "what_changes": "One office day; four days saved from commuting, more family time."
+   },
+   "S6f": {
+    "pay": 18.0,
+    "feeling": 2,
+    "quote": "No commute is wonderful, though I worry a bit about being forgotten when cuts come.",
+    "what_changes": "No commute at all; but less visibility as a manager."
+   }
+  },
+  "9": {
+   "S6b": {
+    "pay": 1.5,
+    "feeling": 0.5,
+    "quote": "One day at home is nice, saves a bit of time, but my week looks much the same.",
+    "what_changes": "One commute-free day; four office days remain"
+   },
+   "S6c": {
+    "pay": 3.0,
+    "feeling": 1.0,
+    "quote": "Two days at home gives me quiet time to prep lessons and get some rest.",
+    "what_changes": "Two home days, three office days weekly"
+   },
+   "S6d": {
+    "pay": 4.0,
+    "feeling": 1.0,
+    "quote": "Mostly home would be comfortable, though my commute is short so the gain is limited.",
+    "what_changes": "Three home days, only two office days"
+   },
+   "S6e": {
+    "pay": 4.0,
+    "feeling": 1.0,
+    "quote": "Nice flexibility, but I'd miss some team contact and a clear work-home boundary.",
+    "what_changes": "Four home days, one office day"
+   },
+   "S6f": {
+    "pay": 2.0,
+    "feeling": 0.5,
+    "quote": "Fully home is convenient, but my commute is short and I'd lose the separation and team feel.",
+    "what_changes": "Fully remote, no office, no team contact"
+   }
+  },
+  "15": {
+   "S6b": {
+    "pay": 2.0,
+    "feeling": 1.0,
+    "quote": "One day at home helps a bit with the kids, but it's hardly a big change with a 10-minute commute.",
+    "what_changes": "One commute-free day; home with kids once a week"
+   },
+   "S6c": {
+    "pay": 3.5,
+    "feeling": 1.0,
+    "quote": "Two days at home gives me real breathing room with two little ones, and I'd still see the team.",
+    "what_changes": "Two days at home, three in office"
+   },
+   "S6d": {
+    "pay": 4.5,
+    "feeling": 1.0,
+    "quote": "Mostly home is nice for the family, though teaching and course work go fine either way.",
+    "what_changes": "Three days at home, two in office"
+   },
+   "S6e": {
+    "pay": 4.0,
+    "feeling": 1.0,
+    "quote": "Mostly home is great for the kids, but the house is noisy and work blurs into evenings.",
+    "what_changes": "Four days at home, one in office"
+   },
+   "S6f": {
+    "pay": 2.0,
+    "feeling": 0.0,
+    "quote": "Fully home saves little commute time, and with two small kids around it's hard to focus or switch off.",
+    "what_changes": "Fully remote, no office; work blends with home life"
+   }
+  },
+  "22": {
+   "S6b": {
+    "pay": 2.5,
+    "feeling": 1.0,
+    "quote": "One day at home saves me almost an hour of commuting and gives me a bit of breathing room.",
+    "what_changes": "One fewer commute day, work from home Fridays"
+   },
+   "S6c": {
+    "pay": 4.5,
+    "feeling": 1.0,
+    "quote": "Two days at home is nice, I get more rest and still see the team for sales energy.",
+    "what_changes": "Two days home, three in office; save two commutes"
+   },
+   "S6d": {
+    "pay": 5.0,
+    "feeling": 1.0,
+    "quote": "Mostly home is comfortable, though I'd worry a bit about being less visible on the team.",
+    "what_changes": "Three days home, only two in office"
+   },
+   "S6e": {
+    "pay": 4.0,
+    "feeling": 1.0,
+    "quote": "Great on convenience, but sales is about momentum and I'd miss the team floor a bit.",
+    "what_changes": "Four days home, one office day weekly"
+   },
+   "S6f": {
+    "pay": 2.0,
+    "feeling": 0.0,
+    "quote": "No commute is nice, but with no team around I'd feel isolated and less visible for promotion.",
+    "what_changes": "Fully remote, no office, no commute at all"
+   }
+  },
+  "31": {
+   "S6b": {
+    "pay": 2.0,
+    "feeling": 1.0,
+    "quote": "One day at home is nice, I could see the kids at lunch, but my commute is short so it's not huge.",
+    "what_changes": "One day at home, saving only a 20-minute commute that day"
+   },
+   "S6c": {
+    "pay": 3.0,
+    "feeling": 1.0,
+    "quote": "Two days at home helps with the kids, though with two little ones the house isn't exactly quiet.",
+    "what_changes": "Two home days; a bit more family time, less office face time"
+   },
+   "S6d": {
+    "pay": 3.0,
+    "feeling": 1.0,
+    "quote": "Three days is a decent balance, though I'd still want enough office days to keep my team in sync.",
+    "what_changes": "Three days home, two in office; mixed focus and family time"
+   },
+   "S6e": {
+    "pay": 1.0,
+    "feeling": 0.0,
+    "quote": "Four days at home sounds great but with the kids around, focus and team collaboration get harder.",
+    "what_changes": "Only one office day; most work at home with young kids"
+   },
+   "S6f": {
+    "pay": -1.0,
+    "feeling": 0.0,
+    "quote": "Fully remote is a mixed bag for me, since my commute is tiny and home with two kids is chaotic.",
+    "what_changes": "Fully remote; no office, home distractions, less visibility with colleagues"
+   }
+  },
+  "36": {
+   "S6b": {
+    "pay": 1.5,
+    "feeling": 1.0,
+    "quote": "One day at home is nice, I get to sleep a bit more and skip the office, but it's not a big deal with a 14-minute commute.",
+    "what_changes": "One day at home, saving a short commute once a week"
+   },
+   "S6c": {
+    "pay": 2.5,
+    "feeling": 1.0,
+    "quote": "Two days at home would be pleasant, more relaxed, and I'd save a little time and lunch money.",
+    "what_changes": "Two days at home, three in office"
+   },
+   "S6d": {
+    "pay": 3.0,
+    "feeling": 1.0,
+    "quote": "Mostly home is comfortable, though since I live alone I'd still like to see people a couple of days.",
+    "what_changes": "Three days at home, two in office"
+   },
+   "S6e": {
+    "pay": 2.5,
+    "feeling": 1.0,
+    "quote": "It's pretty comfortable, but living alone I'd start feeling a bit isolated and the work and home lines blur.",
+    "what_changes": "Four days at home, one in office"
+   },
+   "S6f": {
+    "pay": 1.0,
+    "feeling": 0.0,
+    "quote": "Fully home is convenient, but I live alone, so it'd get lonely and I'd miss the team and being seen.",
+    "what_changes": "Fully remote, no office, living alone"
+   }
+  },
+  "27": {
+   "S6b": {
+    "pay": 2.0,
+    "feeling": 1.0,
+    "quote": "One day at home is nice for focused research, but my commute is short so it's a small perk.",
+    "what_changes": "One fewer commute day; one day at home weekly"
+   },
+   "S6c": {
+    "pay": 3.5,
+    "feeling": 1.0,
+    "quote": "Two days at home lets me get deep work done and sleep a bit more, I'd like that.",
+    "what_changes": "Two home days, three office days weekly"
+   },
+   "S6d": {
+    "pay": 4.5,
+    "feeling": 1.0,
+    "quote": "Mostly home with a couple of office days for meetings is a good balance for me.",
+    "what_changes": "Three home days, two office days weekly"
+   },
+   "S6e": {
+    "pay": 5.0,
+    "feeling": 1.0,
+    "quote": "Nearly all remote is comfortable, though I'd still want some face time with the team.",
+    "what_changes": "Four home days, one office day weekly"
+   },
+   "S6f": {
+    "pay": 4.0,
+    "feeling": 1.0,
+    "quote": "Fully home is fine and saves time, but I'd miss colleagues and the line between work and home blurs.",
+    "what_changes": "Fully remote, no office, no commute at all"
+   }
+  },
+  "39": {
+   "S6b": {
+    "pay": 2.0,
+    "feeling": 1.0,
+    "quote": "One day at home is nice, I can sleep a bit more and get focused work done, but it's not a big deal.",
+    "what_changes": "One day at home, saving a 30-minute commute that day"
+   },
+   "S6c": {
+    "pay": 4.0,
+    "feeling": 1.0,
+    "quote": "Two days at home would be pleasant, quieter for research work and a bit more time for myself.",
+    "what_changes": "Two home days; three office days; save an hour of commuting weekly"
+   },
+   "S6d": {
+    "pay": 5.0,
+    "feeling": 1.0,
+    "quote": "Mostly working from home suits research, and my commute was short anyway, so it's a modest gain.",
+    "what_changes": "Three home days, only two in office"
+   },
+   "S6e": {
+    "pay": 5.0,
+    "feeling": 1.0,
+    "quote": "Nice flexibility, though I'd lose some of the team contact and the line between work and home blurs.",
+    "what_changes": "Four home days, one office day weekly"
+   },
+   "S6f": {
+    "pay": 3.0,
+    "feeling": 0.0,
+    "quote": "Fully at home is comfortable, but I'd miss colleagues and the commute was never my problem.",
+    "what_changes": "Fully remote, no office; lose team contact and routine"
+   }
+  },
+  "29": {
+   "S6b": {
+    "pay": 5.0,
+    "feeling": 1.0,
+    "quote": "One day without that long commute is already a real relief, even if it's only one.",
+    "what_changes": "One fewer commute day: saves about 3.3 hours of travel weekly."
+   },
+   "S6c": {
+    "pay": 9.0,
+    "feeling": 1.0,
+    "quote": "Two days at home gives me my evenings and some sleep back, that's worth a lot.",
+    "what_changes": "Two days at home, saving about 6.6 commute hours weekly."
+   },
+   "S6d": {
+    "pay": 13.0,
+    "feeling": 2,
+    "quote": "Three days at home would change my week; I'd be much less worn out.",
+    "what_changes": "Three days home; only two long commutes each week."
+   },
+   "S6e": {
+    "pay": 16.0,
+    "feeling": 2,
+    "quote": "Going in just once a week would be great, I'd get almost all that travel time back.",
+    "what_changes": "Four days home; one commute weekly, mostly remote work."
+   },
+   "S6f": {
+    "pay": 17.0,
+    "feeling": 2,
+    "quote": "No commute at all is wonderful, though I'd miss seeing the team a bit.",
+    "what_changes": "No commute at all; fully remote, nearly 17 hours saved weekly."
+   }
+  },
+  "37": {
+   "S6b": {
+    "pay": 2.5,
+    "feeling": 1.0,
+    "quote": "One day at home is nice, I get a bit more sleep and a quiet day for focused work.",
+    "what_changes": "One commute-free day weekly; four days still onsite"
+   },
+   "S6c": {
+    "pay": 4.5,
+    "feeling": 1.0,
+    "quote": "Two days at home would make my week noticeably easier, and the office days still keep me visible.",
+    "what_changes": "Two home days weekly; three days in office"
+   },
+   "S6d": {
+    "pay": 6.0,
+    "feeling": 2,
+    "quote": "Three days at home is a real benefit, though my commute is short so I save less than others.",
+    "what_changes": "Three home days weekly; two days in office"
+   },
+   "S6e": {
+    "pay": 6.5,
+    "feeling": 2,
+    "quote": "Almost fully home is great, but I'd miss some teamwork and worry slightly about being overlooked.",
+    "what_changes": "Four home days; one office day weekly"
+   },
+   "S6f": {
+    "pay": 5.0,
+    "feeling": 1.0,
+    "quote": "Fully remote is comfortable, but marketing needs people, and I'd feel more replaceable and isolated.",
+    "what_changes": "Fully remote; no office, no commute, less team contact"
+   }
+  },
+  "12": {
+   "S6b": {
+    "pay": 2.5,
+    "feeling": 1.0,
+    "quote": "One day at home saves me almost an hour on the road and I see the kids at dinner, so it's a nice bonus.",
+    "what_changes": "One day less commuting, home one day weekly"
+   },
+   "S6c": {
+    "pay": 5.0,
+    "feeling": 1.0,
+    "quote": "Two days at home is a real help with the kids, and I can still focus on research without interruptions.",
+    "what_changes": "Two home days, three office days weekly"
+   },
+   "S6d": {
+    "pay": 7.0,
+    "feeling": 2,
+    "quote": "Three days at home gives me back hours every week, and I'd still come in for the meetings that matter.",
+    "what_changes": "Three home days, two office days weekly"
+   },
+   "S6e": {
+    "pay": 8.0,
+    "feeling": 2,
+    "quote": "Almost all home is great for the family, though I'd miss a bit of the team contact.",
+    "what_changes": "Four home days, one office day weekly"
+   },
+   "S6f": {
+    "pay": 7.0,
+    "feeling": 1.0,
+    "quote": "Fully home saves the most time, but at home with two small kids it gets noisy and work spills into the evenings.",
+    "what_changes": "Fully remote, no commute, no office days"
+   }
+  },
+  "24": {
+   "S6b": {
+    "pay": 5.0,
+    "feeling": 1.0,
+    "quote": "One day at home is nice, I get a bit of rest and can check on my parent, but it's not life-changing.",
+    "what_changes": "One fewer commute day: saves about 2.8 hours and some home time"
+   },
+   "S6c": {
+    "pay": 10.0,
+    "feeling": 1.0,
+    "quote": "Two days at home gives me real time back and I'm much less worn out by Friday.",
+    "what_changes": "Two commute days saved, about 5.7 hours a week back"
+   },
+   "S6d": {
+    "pay": 14.0,
+    "feeling": 2,
+    "quote": "Three days at home means I can sleep more, look after my parent, and prep lessons without the commute.",
+    "what_changes": "Three days at home, only two 85-minute commutes each way"
+   },
+   "S6e": {
+    "pay": 17.0,
+    "feeling": 2,
+    "quote": "Only going in once a week would change my life, I'd get nearly 11 hours back.",
+    "what_changes": "Four days at home, one office day a week"
+   },
+   "S6f": {
+    "pay": 18.0,
+    "feeling": 2,
+    "quote": "Fully remote is wonderful for me and my parent, though I'd miss a little of the team contact.",
+    "what_changes": "No commute at all; fully remote, about 14 hours a week back"
+   }
+  },
+  "16": {
+   "S6b": {
+    "pay": 4.0,
+    "feeling": 1.0,
+    "quote": "One day at home helps a bit, since I get back almost three hours and can catch up on sleep.",
+    "what_changes": "One fewer commute day: save about 2.7 hours weekly"
+   },
+   "S6c": {
+    "pay": 8.0,
+    "feeling": 1.0,
+    "quote": "Two days at home would really make my week easier, with less time on the subway and more rest.",
+    "what_changes": "Two commute days saved; about 5.4 hours back weekly"
+   },
+   "S6d": {
+    "pay": 11.0,
+    "feeling": 2,
+    "quote": "Only two days in the office is a great balance, I'd have real time for myself again.",
+    "what_changes": "Three commute days saved; about 8 hours back weekly"
+   },
+   "S6e": {
+    "pay": 13.0,
+    "feeling": 2,
+    "quote": "Going in just once a week would save me a huge amount of time and energy.",
+    "what_changes": "Four commute days saved; office just one day weekly"
+   },
+   "S6f": {
+    "pay": 13.0,
+    "feeling": 2,
+    "quote": "Fully remote is great for time, though I'd miss some team contact and visibility with managers.",
+    "what_changes": "No commute at all; fully remote, about 13.5 hours saved"
+   }
+  },
+  "17": {
+   "S6b": {
+    "pay": 3.0,
+    "feeling": 1.0,
+    "quote": "One day at home is nice, saves me two hours on the road, but it's not life-changing.",
+    "what_changes": "One fewer commute day: saves about 2 hours weekly"
+   },
+   "S6c": {
+    "pay": 6.0,
+    "feeling": 1.0,
+    "quote": "Two days at home gives me real time back and I'd still be around the team.",
+    "what_changes": "Two commutes dropped, saving about 4 hours weekly"
+   },
+   "S6d": {
+    "pay": 8.0,
+    "feeling": 2,
+    "quote": "Three days at home is a clear improvement, I'd get hours back every week.",
+    "what_changes": "Three days at home, only two commutes weekly"
+   },
+   "S6e": {
+    "pay": 9.0,
+    "feeling": 2,
+    "quote": "Almost all remote saves me nearly 8 hours of commuting a week, I'd really feel that.",
+    "what_changes": "Four days at home, one office day weekly"
+   },
+   "S6f": {
+    "pay": 9.0,
+    "feeling": 2,
+    "quote": "Fully remote is great for time, though managing my team without any face time is a bit harder.",
+    "what_changes": "Fully remote, no commute, about 10 hours saved weekly"
+   }
+  },
+  "41": {
+   "S6b": {
+    "pay": 4.0,
+    "feeling": 1.0,
+    "quote": "One day at home helps a bit, I'd get some of my evening back.",
+    "what_changes": "One commute-free day weekly, saving about 2.2 hours"
+   },
+   "S6c": {
+    "pay": 8.0,
+    "feeling": 1.0,
+    "quote": "Two days at home really cuts the exhausting travel time.",
+    "what_changes": "Two commute-free days weekly, saving about 4.5 hours"
+   },
+   "S6d": {
+    "pay": 11.0,
+    "feeling": 2,
+    "quote": "Three days at home would make my week feel far more manageable.",
+    "what_changes": "Three days at home, only two commuting days"
+   },
+   "S6e": {
+    "pay": 13.0,
+    "feeling": 2,
+    "quote": "Just one day in the office is great, I'd barely miss the commute.",
+    "what_changes": "Four days at home, one office day weekly"
+   },
+   "S6f": {
+    "pay": 13.0,
+    "feeling": 2,
+    "quote": "No commute at all is wonderful, though I might miss some team contact.",
+    "what_changes": "Fully remote, no commute, but less visibility and contact"
+   }
+  },
+  "2": {
+   "S6b": {
+    "pay": 1.0,
+    "feeling": 0.0,
+    "quote": "One day at home is nice, but with a 10-minute commute it barely changes my week.",
+    "what_changes": "One day at home, four in office; saves a 20-minute commute once."
+   },
+   "S6c": {
+    "pay": 2.0,
+    "feeling": 1.0,
+    "quote": "Two days at home is pleasant, a bit more rest and flexibility, though the commute is short anyway.",
+    "what_changes": "Two days at home, three in office; slightly more flexibility."
+   },
+   "S6d": {
+    "pay": 2.0,
+    "feeling": 1.0,
+    "quote": "Mostly home is comfortable, but living alone I still like seeing people at the office.",
+    "what_changes": "Three days at home, two in office; mostly remote."
+   },
+   "S6e": {
+    "pay": 1.0,
+    "feeling": 0.0,
+    "quote": "It's convenient, but I'd get lonely at home and lose some contact with the team.",
+    "what_changes": "Four days at home, one in office; very little office time."
+   },
+   "S6f": {
+    "pay": -1.0,
+    "feeling": 0.0,
+    "quote": "Working from home every day alone gets isolating, and the short commute means I save almost nothing.",
+    "what_changes": "Fully remote; no office, living alone, less team contact."
+   }
+  },
+  "43": {
+   "S6b": {
+    "pay": 2.5,
+    "feeling": 1.0,
+    "quote": "One day at home is nice, I'd get a bit more sleep and save some commute time.",
+    "what_changes": "One fewer commute day, about 62 minutes saved weekly"
+   },
+   "S6c": {
+    "pay": 4.5,
+    "feeling": 1.0,
+    "quote": "Two days at home would make my week noticeably easier and save me some money.",
+    "what_changes": "Two commute days saved, about two hours weekly"
+   },
+   "S6d": {
+    "pay": 6.0,
+    "feeling": 1.0,
+    "quote": "Three days at home is really comfortable, though living alone I still like seeing people some days.",
+    "what_changes": "Three days at home, only two commuting"
+   },
+   "S6e": {
+    "pay": 6.5,
+    "feeling": 1.0,
+    "quote": "Mostly home is great, I save lots of time, but it gets a little lonely.",
+    "what_changes": "Four days home, one office day"
+   },
+   "S6f": {
+    "pay": 5.0,
+    "feeling": 1.0,
+    "quote": "No commute is great, but I live alone and I'd miss the team, and being invisible worries me a bit.",
+    "what_changes": "Fully remote, no commute, alone at home all week"
+   }
+  },
+  "34": {
+   "S6b": {
+    "pay": 3.0,
+    "feeling": 1.0,
+    "quote": "One day at home is nice, I get an hour back and can sleep a bit more.",
+    "what_changes": "One commute-free day weekly, about 54 minutes saved."
+   },
+   "S6c": {
+    "pay": 5.5,
+    "feeling": 1.0,
+    "quote": "Two days at home really helps, less commuting and I can get chores done.",
+    "what_changes": "Two days at home, three in office, saving about 1.8 hours weekly."
+   },
+   "S6d": {
+    "pay": 7.0,
+    "feeling": 2,
+    "quote": "Three days at home is great, I save time and money and still see people.",
+    "what_changes": "Three days at home, only two commutes per week."
+   },
+   "S6e": {
+    "pay": 7.5,
+    "feeling": 2,
+    "quote": "Almost fully home is great, though living alone I'd want some office contact.",
+    "what_changes": "Four days at home, one office day weekly."
+   },
+   "S6f": {
+    "pay": 6.0,
+    "feeling": 1.0,
+    "quote": "Fully remote saves a lot of time, but I live alone and it might get lonely.",
+    "what_changes": "Fully remote, no commute, but no in-person contact; living alone."
+   }
+  },
+  "4": {
+   "S6b": {
+    "pay": 4.0,
+    "feeling": 1.0,
+    "quote": "One day at home is nice, I get a bit of my week back, but it's not life-changing.",
+    "what_changes": "One commute-free day weekly, about 2.4 hours saved"
+   },
+   "S6c": {
+    "pay": 7.0,
+    "feeling": 1.0,
+    "quote": "Two days at home really cuts the travel and I'd feel less worn out by Friday.",
+    "what_changes": "Two commute-free days weekly, about 4.7 hours saved"
+   },
+   "S6d": {
+    "pay": 9.0,
+    "feeling": 2,
+    "quote": "Three days home gives me real time back, and I can still be with the team when it matters.",
+    "what_changes": "Three days home, only two commutes weekly"
+   },
+   "S6e": {
+    "pay": 10.0,
+    "feeling": 2,
+    "quote": "Almost all my commute gone is great, though managing the team from home takes some effort.",
+    "what_changes": "Four days home, one commute weekly"
+   },
+   "S6f": {
+    "pay": 9.0,
+    "feeling": 1.0,
+    "quote": "No commute is wonderful, but as a manager I'd miss being around my team in person.",
+    "what_changes": "No commute at all; fully remote, less team contact"
+   }
+  },
+  "8": {
+   "S6b": {
+    "pay": 6.0,
+    "feeling": 1.0,
+    "quote": "One day at home gives me back almost three hours and a bit of breathing room with my little one.",
+    "what_changes": "Save one 160-minute commute day weekly; home with toddler once"
+   },
+   "S6c": {
+    "pay": 11.0,
+    "feeling": 1.0,
+    "quote": "Two days without that long commute would really change how tired I am and how much time I see my child.",
+    "what_changes": "Two commute-free days weekly; three days in office"
+   },
+   "S6d": {
+    "pay": 15.0,
+    "feeling": 2,
+    "quote": "Three days at home means I'm actually present for my toddler and not exhausted from the road.",
+    "what_changes": "Three days at home, only two commuting"
+   },
+   "S6e": {
+    "pay": 18.0,
+    "feeling": 2,
+    "quote": "Only one trip in a week is a huge relief; I'd still see my team face to face.",
+    "what_changes": "Four days at home, one office day weekly"
+   },
+   "S6f": {
+    "pay": 18.0,
+    "feeling": 2,
+    "quote": "No commute is wonderful, though managing my teachers without any in-person contact would be harder.",
+    "what_changes": "Fully remote, no commute at all"
+   }
+  },
+  "1": {
+   "S6b": {
+    "pay": 3.0,
+    "feeling": 1.0,
+    "quote": "One day at home means I can do the school pickup and catch up on sleep, which is nice.",
+    "what_changes": "One fewer commute day weekly, saving about 2 hours"
+   },
+   "S6c": {
+    "pay": 6.0,
+    "feeling": 1.0,
+    "quote": "Two days at home really eases the week and gives me time with my child.",
+    "what_changes": "Two commute days dropped, about 4 hours saved weekly"
+   },
+   "S6d": {
+    "pay": 9.0,
+    "feeling": 2,
+    "quote": "Three days home would make the week much calmer, and I can still be seen in the office.",
+    "what_changes": "Three days at home, only two commutes"
+   },
+   "S6e": {
+    "pay": 11.0,
+    "feeling": 2,
+    "quote": "Almost all my time back and focused research work, I'd really feel the difference.",
+    "what_changes": "Four days home, one office day"
+   },
+   "S6f": {
+    "pay": 11.0,
+    "feeling": 2,
+    "quote": "Fully at home is great, though I'd miss some team contact and being visible.",
+    "what_changes": "Fully remote, no commute, full flexibility with my child"
+   }
+  },
+  "38": {
+   "S6b": {
+    "pay": 4.0,
+    "feeling": 1.0,
+    "quote": "One day at home is nice, I get three hours back and sleep in a bit.",
+    "what_changes": "One commute fewer weekly: save 3 hours, work from home Fridays."
+   },
+   "S6c": {
+    "pay": 8.0,
+    "feeling": 1.0,
+    "quote": "Two days at home really cuts the commuting, I'd feel the difference.",
+    "what_changes": "Two fewer commutes weekly: save 6 hours, office three days."
+   },
+   "S6d": {
+    "pay": 11.0,
+    "feeling": 2,
+    "quote": "Only two days of that 90-minute commute each way would be a big relief.",
+    "what_changes": "Three fewer commutes weekly, office only two days."
+   },
+   "S6e": {
+    "pay": 13.0,
+    "feeling": 2,
+    "quote": "Nearly all my commuting time becomes mine, that's worth a lot.",
+    "what_changes": "Four fewer commutes weekly, office just one day."
+   },
+   "S6f": {
+    "pay": 13.0,
+    "feeling": 2,
+    "quote": "No commute is great, though living alone I'd miss some of the team energy.",
+    "what_changes": "No commute at all; fully remote, living alone, less team contact."
+   }
+  },
+  "0": {
+   "S6b": {
+    "pay": 1.5,
+    "feeling": 1.0,
+    "quote": "One day at home is nice, saves a bit of time, but my week mostly stays the same.",
+    "what_changes": "One fewer commute day; teach from home once a week"
+   },
+   "S6c": {
+    "pay": 3.0,
+    "feeling": 1.0,
+    "quote": "Two days at home would be pleasant, I'd rest more and skip the commute.",
+    "what_changes": "Two home days, three office days weekly"
+   },
+   "S6d": {
+    "pay": 4.0,
+    "feeling": 1.0,
+    "quote": "Mostly working from home suits me, though my commute is short so it's not huge.",
+    "what_changes": "Three home days, only two office days weekly"
+   },
+   "S6e": {
+    "pay": 4.5,
+    "feeling": 1.0,
+    "quote": "Nearly all at home is comfortable, I'd still pop in once for team contact.",
+    "what_changes": "Four home days, one office day weekly"
+   },
+   "S6f": {
+    "pay": 4.0,
+    "feeling": 1.0,
+    "quote": "Fully home is fine, but my home setup and lack of colleagues might wear on me.",
+    "what_changes": "Fully remote, never in office"
+   }
+  },
+  "19": {
+   "S6b": {
+    "pay": 4.0,
+    "feeling": 1.0,
+    "quote": "One day at home is nice, I'd get an evening back and some quiet to focus.",
+    "what_changes": "One fewer commute day: save about 2.2 hours weekly"
+   },
+   "S6c": {
+    "pay": 8.0,
+    "feeling": 1.0,
+    "quote": "Two days at home really helps, since the commute eats so much of my week.",
+    "what_changes": "Two commute days saved, about 4.5 hours weekly"
+   },
+   "S6d": {
+    "pay": 11.0,
+    "feeling": 2,
+    "quote": "Three days at home would give me back my evenings and I'd still be seen in the office.",
+    "what_changes": "Three commute days saved, about 6.7 hours weekly"
+   },
+   "S6e": {
+    "pay": 13.0,
+    "feeling": 2,
+    "quote": "Almost fully home is great, though I live alone so I'd miss some contact.",
+    "what_changes": "Four commute days saved, office only one day"
+   },
+   "S6f": {
+    "pay": 12.0,
+    "feeling": 1.0,
+    "quote": "No commute is wonderful, but living alone, five days at home gets isolating and I worry about being forgotten.",
+    "what_changes": "No commute, fully home, living alone, less visibility"
+   }
+  },
+  "33": {
+   "S6b": {
+    "pay": 1.5,
+    "feeling": 1.0,
+    "quote": "One day at home is nice, but with a 13-minute commute it doesn't change much.",
+    "what_changes": "One day a week at home, saving a 26-minute commute."
+   },
+   "S6c": {
+    "pay": 3.0,
+    "feeling": 1.0,
+    "quote": "Two days at home is pleasant, I'd sleep a bit more and teach from my own place.",
+    "what_changes": "Two days at home, three in the office."
+   },
+   "S6d": {
+    "pay": 4.0,
+    "feeling": 1.0,
+    "quote": "Mostly home is comfortable, though I'd lose some of the team contact in the office.",
+    "what_changes": "Three days at home, two in the office."
+   },
+   "S6e": {
+    "pay": 4.0,
+    "feeling": 1.0,
+    "quote": "Nearly all home is good, but my place isn't ideal for teaching all week.",
+    "what_changes": "Four days at home, one in the office."
+   },
+   "S6f": {
+    "pay": 3.0,
+    "feeling": 1.0,
+    "quote": "It's convenient, but I'd miss seeing people and the line between work and home blurs.",
+    "what_changes": "Fully remote, no office, working from home every day."
+   }
+  },
+  "30": {
+   "S6b": {
+    "pay": 5.0,
+    "feeling": 1.0,
+    "quote": "One day without the two-hour-plus commute is nice, I'd see the kids before bedtime at least once.",
+    "what_changes": "Lose one commute day weekly: about 2.3 hours saved, home for kids."
+   },
+   "S6c": {
+    "pay": 9.0,
+    "feeling": 1.0,
+    "quote": "Two days at home really changes my week, more sleep and time with my kids.",
+    "what_changes": "Two commute days saved weekly; three office days remain."
+   },
+   "S6d": {
+    "pay": 12.0,
+    "feeling": 2,
+    "quote": "Only two days commuting would be great, I'd get so much of my life back.",
+    "what_changes": "Three days home, two in office; commuting cut by sixty percent."
+   },
+   "S6e": {
+    "pay": 14.0,
+    "feeling": 2,
+    "quote": "Almost fully home, and I still show my face once a week, that's close to ideal.",
+    "what_changes": "Four days home, one office day for meetings and teamwork."
+   },
+   "S6f": {
+    "pay": 14.0,
+    "feeling": 2,
+    "quote": "No commute is wonderful, though I'd worry a bit about being forgotten and the kids' noise at home.",
+    "what_changes": "No commute at all; fully remote, no office presence."
+   }
+  },
+  "28": {
+   "S6b": {
+    "pay": 4.0,
+    "feeling": 1.0,
+    "quote": "One day at home is nice, I get a bit of my life back from the commute.",
+    "what_changes": "One fewer commute day: save about 3 hours weekly"
+   },
+   "S6c": {
+    "pay": 8.0,
+    "feeling": 1.0,
+    "quote": "Two days at home makes the week feel much more bearable.",
+    "what_changes": "Two commute days cut; about 6 hours saved weekly"
+   },
+   "S6d": {
+    "pay": 12.0,
+    "feeling": 2,
+    "quote": "Three days at home would save me so much time and tiredness.",
+    "what_changes": "Only two office days; about 9 hours saved weekly"
+   },
+   "S6e": {
+    "pay": 15.0,
+    "feeling": 2,
+    "quote": "Just one day in the office, that's almost like a different job.",
+    "what_changes": "Only one office day; about 12 hours saved weekly"
+   },
+   "S6f": {
+    "pay": 17.0,
+    "feeling": 2,
+    "quote": "No three-hour commute daily would be huge, though I'd miss some team contact.",
+    "what_changes": "No commute at all; about 15 hours saved weekly"
+   }
+  },
+  "46": {
+   "S6b": {
+    "pay": 2.5,
+    "feeling": 1.0,
+    "quote": "One day at home saves me a bit of time and energy, nice but not life-changing.",
+    "what_changes": "One fewer commute day; teach from home Fridays, say."
+   },
+   "S6c": {
+    "pay": 4.5,
+    "feeling": 1.0,
+    "quote": "Two days at home would make my week noticeably easier and I'd still see people.",
+    "what_changes": "Two home days, three office days; commute cut by 40%."
+   },
+   "S6d": {
+    "pay": 6.0,
+    "feeling": 1.0,
+    "quote": "Mostly working from home suits me, though living alone I still want some office days.",
+    "what_changes": "Three home days, only two days in the office."
+   },
+   "S6e": {
+    "pay": 6.5,
+    "feeling": 1.0,
+    "quote": "Almost all at home saves time, but I'd get lonelier and my work would be less visible.",
+    "what_changes": "Four home days; office just one day weekly."
+   },
+   "S6f": {
+    "pay": 5.0,
+    "feeling": 1.0,
+    "quote": "No commute is great, but alone at home every day would wear on me and hurt my visibility.",
+    "what_changes": "Fully remote; no office, no commute, living alone."
+   }
+  },
+  "45": {
+   "S6b": {
+    "pay": 3.0,
+    "feeling": 1.0,
+    "quote": "One day at home is nice, I'd get an hour back and sleep a bit more.",
+    "what_changes": "One fewer commute day; four days in office."
+   },
+   "S6c": {
+    "pay": 6.0,
+    "feeling": 1.0,
+    "quote": "Two days at home would really make my week easier and save some money.",
+    "what_changes": "Two fewer commute days; three days in office."
+   },
+   "S6d": {
+    "pay": 8.0,
+    "feeling": 1.0,
+    "quote": "Mostly working from home suits me fine, and I'd still see people twice a week.",
+    "what_changes": "Three days at home, only two commuting days."
+   },
+   "S6e": {
+    "pay": 9.0,
+    "feeling": 1.0,
+    "quote": "Nearly all at home is great, though I'd worry a little about being forgotten.",
+    "what_changes": "Four days at home, one office day."
+   },
+   "S6f": {
+    "pay": 8.0,
+    "feeling": 1.0,
+    "quote": "No commute is great, but I'd miss the team and wonder how I'm seen.",
+    "what_changes": "Fully remote, no commute, no office contact."
+   }
+  },
+  "23": {
+   "S6b": {
+    "pay": 3.0,
+    "feeling": 1.0,
+    "quote": "One day at home is nice, I get two hours back and can sleep a bit more.",
+    "what_changes": "One fewer commute day; about two hours saved weekly"
+   },
+   "S6c": {
+    "pay": 5.5,
+    "feeling": 1.0,
+    "quote": "Two days at home really takes the edge off the week, less tiring.",
+    "what_changes": "Two commute days dropped; about four hours saved weekly"
+   },
+   "S6d": {
+    "pay": 7.0,
+    "feeling": 1.0,
+    "quote": "Three days at home is great, though sales is easier when we're all in the room.",
+    "what_changes": "Three days at home; about six hours saved weekly"
+   },
+   "S6e": {
+    "pay": 7.0,
+    "feeling": 1.0,
+    "quote": "Mostly home is comfortable, but living alone I'd miss the team energy a bit.",
+    "what_changes": "Four days at home; only one commute day"
+   },
+   "S6f": {
+    "pay": 5.0,
+    "feeling": 1.0,
+    "quote": "No commute is great, but alone at home all week and less visible to my manager is a worry.",
+    "what_changes": "Fully remote; no commute, but isolated and less visible"
+   }
+  },
+  "18": {
+   "S6b": {
+    "pay": 3.0,
+    "feeling": 1.0,
+    "quote": "One day at home is nice, I get a bit of my evening back, but it's not a big change.",
+    "what_changes": "One fewer commute day; about 2.5 hours saved weekly"
+   },
+   "S6c": {
+    "pay": 6.0,
+    "feeling": 1.0,
+    "quote": "Two days at home really helps with sleep and time, and I can still be seen in the office.",
+    "what_changes": "Two commute days cut; about 5 hours saved weekly"
+   },
+   "S6d": {
+    "pay": 8.0,
+    "feeling": 1.0,
+    "quote": "Only two days commuting is much better, and I'd still stay visible to my manager and clients.",
+    "what_changes": "Three commute days cut; about 7.5 hours saved weekly"
+   },
+   "S6e": {
+    "pay": 9.0,
+    "feeling": 1.0,
+    "quote": "That's a lot of time back, though I'd worry a bit about sales energy and being seen.",
+    "what_changes": "Commute only once weekly; about 10 hours saved"
+   },
+   "S6f": {
+    "pay": 7.0,
+    "feeling": 1.0,
+    "quote": "No commute is great, but for sales I'd miss the team buzz and it could hurt my standing.",
+    "what_changes": "No commute at all; about 12 hours saved weekly"
+   }
+  },
+  "25": {
+   "S6b": {
+    "pay": 5.0,
+    "feeling": 1.0,
+    "quote": "One day at home is nice, I get an evening back and can do the deep research work in peace.",
+    "what_changes": "One fewer commute day: save about 2.8 hours that day"
+   },
+   "S6c": {
+    "pay": 9.0,
+    "feeling": 1.0,
+    "quote": "Two days at home makes the week much more bearable, less time on the subway and more sleep.",
+    "what_changes": "Two commute days saved, about 5.5 hours less travel weekly"
+   },
+   "S6d": {
+    "pay": 13.0,
+    "feeling": 2,
+    "quote": "Three days at home is a real change, I would have time for my partner and for myself.",
+    "what_changes": "Three commute days saved, about 8 hours less travel weekly"
+   },
+   "S6e": {
+    "pay": 16.0,
+    "feeling": 2,
+    "quote": "Only one day in the office is great, I'd get back most of those commute hours.",
+    "what_changes": "Four commute days saved, about 11 hours less travel weekly"
+   },
+   "S6f": {
+    "pay": 17.0,
+    "feeling": 2,
+    "quote": "Fully remote saves me the whole commute, though I'd miss a little of the team contact.",
+    "what_changes": "No commute at all, about 14 hours back weekly"
+   }
+  },
+  "26": {
+   "S6b": {
+    "pay": 3.0,
+    "feeling": 1.0,
+    "quote": "One day at home is nice, I get two hours back and can sleep a bit more.}",
+    "what_changes": "One fewer commute day; about two hours saved weekly"
+   },
+   "S6c": {
+    "pay": 6.0,
+    "feeling": 1.0,
+    "quote": "Two days at home would really make my week easier, less tired and cheaper too.",
+    "what_changes": "Two commute days saved; about four hours back weekly"
+   },
+   "S6d": {
+    "pay": 8.0,
+    "feeling": 2,
+    "quote": "Three days at home is great, I'd still see the team but save so much time.",
+    "what_changes": "Three days at home; six hours less commuting weekly"
+   },
+   "S6e": {
+    "pay": 9.0,
+    "feeling": 2,
+    "quote": "Almost all at home is lovely, though living alone I'd want some office contact.",
+    "what_changes": "Four days home; only one commute day weekly"
+   },
+   "S6f": {
+    "pay": 7.0,
+    "feeling": 1.0,
+    "quote": "No commute is great, but alone at home all week gets lonely and sales needs the team.",
+    "what_changes": "Fully remote; no commute, but isolated living alone"
+   }
+  },
+  "20": {
+   "S6b": {
+    "pay": 5.0,
+    "feeling": 1.0,
+    "quote": "One day at home gives me back a bit of sleep and a breather, and I'd take it.",
+    "what_changes": "One fewer commute day: save about 3 hours a week"
+   },
+   "S6c": {
+    "pay": 9.0,
+    "feeling": 1.0,
+    "quote": "Two days at home really changes my week, I'm far less worn out.",
+    "what_changes": "Two commute days saved: about 6.5 hours back weekly"
+   },
+   "S6d": {
+    "pay": 12.0,
+    "feeling": 2,
+    "quote": "Only two days in the office is a huge relief with this commute.",
+    "what_changes": "Three commute days saved: about 10 hours back weekly"
+   },
+   "S6e": {
+    "pay": 14.0,
+    "feeling": 2,
+    "quote": "Going in once a week would give me my life back, honestly.",
+    "what_changes": "Four commute days saved: about 13 hours back weekly"
+   },
+   "S6f": {
+    "pay": 13.0,
+    "feeling": 2,
+    "quote": "No commute is wonderful, though living alone I'd miss some people contact and visibility.",
+    "what_changes": "No commute at all: about 16 hours back weekly"
+   }
+  },
+  "42": {
+   "S6b": {
+    "pay": 1.0,
+    "feeling": 0.5,
+    "quote": "One day at home is nice, but my commute is only 12 minutes, so it barely changes my week.",
+    "what_changes": "One commute-free day at home; four office days remain"
+   },
+   "S6c": {
+    "pay": 1.5,
+    "feeling": 0.5,
+    "quote": "Two days at home is pleasant, though I live alone and like seeing people at the office.",
+    "what_changes": "Two days at home, three in office"
+   },
+   "S6d": {
+    "pay": 0.5,
+    "feeling": 0.0,
+    "quote": "It's fine, but in sales I'd worry about being less visible and missing out on team energy.",
+    "what_changes": "Three days at home, two in office"
+   },
+   "S6e": {
+    "pay": -1.5,
+    "feeling": -0.5,
+    "quote": "Living alone, I'd be isolated most of the week, and selling from home is harder without the team around.",
+    "what_changes": "Four days at home, one in office"
+   },
+   "S6f": {
+    "pay": -3.0,
+    "feeling": -1.0,
+    "quote": "Working alone at home every day would be lonely and I'd feel easy to replace.",
+    "what_changes": "Fully remote, no office, living alone"
+   }
+  },
+  "3": {
+   "S6b": {
+    "pay": 3.0,
+    "feeling": 1.0,
+    "quote": "One day at home is nice, I'd get some sleep back, but it's a small change.",
+    "what_changes": "One fewer commute day: save about 130 minutes weekly"
+   },
+   "S6c": {
+    "pay": 6.0,
+    "feeling": 1.0,
+    "quote": "Two days at home really helps, I'm not so wiped out by the commute.",
+    "what_changes": "Two fewer commute days: save about 4+ hours weekly"
+   },
+   "S6d": {
+    "pay": 9.0,
+    "feeling": 2,
+    "quote": "Three days at home would give me real time and energy back.",
+    "what_changes": "Only two office days; save about 6.5 hours commuting weekly"
+   },
+   "S6e": {
+    "pay": 10.0,
+    "feeling": 2,
+    "quote": "Almost all at home is great, though I'd miss some of the team energy for sales.",
+    "what_changes": "One office day; commute nearly gone, less team contact"
+   },
+   "S6f": {
+    "pay": 9.0,
+    "feeling": 1.0,
+    "quote": "No commute is wonderful, but I'd worry about being out of sight and losing team momentum.",
+    "what_changes": "No commute at all; fully remote, less in-person sales support"
+   }
+  },
+  "13": {
+   "S6b": {
+    "pay": 4.0,
+    "feeling": 1.0,
+    "quote": "One day at home is nice, I get a breather and some time back, but it's not life-changing.",
+    "what_changes": "One fewer commute day; about 2.3 hours saved weekly"
+   },
+   "S6c": {
+    "pay": 8.0,
+    "feeling": 1.0,
+    "quote": "Two days at home gives me real time back and I can focus on research without interruptions.",
+    "what_changes": "Two commute days saved; about 4.6 hours back weekly"
+   },
+   "S6d": {
+    "pay": 11.0,
+    "feeling": 2,
+    "quote": "Three days at home is great, I'd sleep more and still keep contact with the team.",
+    "what_changes": "Three commute days saved; about 7 hours back weekly"
+   },
+   "S6e": {
+    "pay": 12.0,
+    "feeling": 2,
+    "quote": "Almost fully remote, I save loads of time, though living alone it gets a bit quiet.",
+    "what_changes": "Four commute days saved; office just one day weekly"
+   },
+   "S6f": {
+    "pay": 11.0,
+    "feeling": 1.0,
+    "quote": "No commute is great, but I live alone and would miss people and being visible to managers.",
+    "what_changes": "No commute at all; fully remote, living alone"
+   }
+  },
+  "47": {
+   "S6b": {
+    "pay": 5.0,
+    "feeling": 1.0,
+    "quote": "One day at home means I'm back for my kid's evening once a week, and I'll gladly take that.",
+    "what_changes": "One fewer commute day: saves about 3 hours of travel weekly"
+   },
+   "S6c": {
+    "pay": 9.0,
+    "feeling": 1.0,
+    "quote": "Two days at home gives me real time with my child and some sleep back.",
+    "what_changes": "Two fewer commute days: about 6 hours back each week"
+   },
+   "S6d": {
+    "pay": 12.0,
+    "feeling": 2,
+    "quote": "Three days at home would change my week: less tiredness, more time for homework with my child.",
+    "what_changes": "Only two commute days; about 9 hours saved weekly"
+   },
+   "S6e": {
+    "pay": 14.0,
+    "feeling": 2,
+    "quote": "Just one trip in a week is a huge relief, and I'd still be seen by the team.",
+    "what_changes": "One office day; about 12 hours saved weekly"
+   },
+   "S6f": {
+    "pay": 14.0,
+    "feeling": 2,
+    "quote": "No commute is great, though being out of sight worries me a bit when cuts come.",
+    "what_changes": "No commute at all; about 15 hours saved weekly"
+   }
+  },
+  "7": {
+   "S6b": {
+    "pay": 2.5,
+    "feeling": 1.0,
+    "quote": "One day at home is nice, I save the commute and can catch up on sleep, but it's not a big shift.",
+    "what_changes": "One fewer commute day; four office days weekly"
+   },
+   "S6c": {
+    "pay": 5.0,
+    "feeling": 1.0,
+    "quote": "Two days at home would really ease my week, less commuting and more time with my partner.",
+    "what_changes": "Two home days, three office days; commute cut by 40%"
+   },
+   "S6d": {
+    "pay": 7.0,
+    "feeling": 2,
+    "quote": "Mostly working from home is a real improvement, and I'd still see the team enough to stay in the loop.",
+    "what_changes": "Three home days, only two office days weekly"
+   },
+   "S6e": {
+    "pay": 8.0,
+    "feeling": 2,
+    "quote": "Almost fully home is great; I'd save lots of time and still come in for key meetings.",
+    "what_changes": "Four home days, one office day weekly"
+   },
+   "S6f": {
+    "pay": 7.0,
+    "feeling": 2,
+    "quote": "No commute at all is wonderful, though I'd miss some teamwork and support work can blur into evenings.",
+    "what_changes": "Fully remote, no commute, no office presence"
+   }
+  },
+  "21": {
+   "S6b": {
+    "pay": 3.0,
+    "feeling": 1.0,
+    "quote": "One day at home saves me almost an hour of travel and a bit of breathing room, which is nice.",
+    "what_changes": "One commute-free day; four days onsite instead of five"
+   },
+   "S6c": {
+    "pay": 6.0,
+    "feeling": 1.0,
+    "quote": "Two days at home gives me real focus time for research and more evening time with my partner.",
+    "what_changes": "Two days at home, three onsite; saves four commutes weekly"
+   },
+   "S6d": {
+    "pay": 8.0,
+    "feeling": 2,
+    "quote": "Three days at home would make my week much easier, and I could still keep in touch with the team.",
+    "what_changes": "Three days at home, two onsite; commute cut by more than half"
+   },
+   "S6e": {
+    "pay": 9.0,
+    "feeling": 2,
+    "quote": "Almost all home is great for my research work, though I'd worry a bit about being seen.",
+    "what_changes": "Four days at home; only one office day weekly"
+   },
+   "S6f": {
+    "pay": 8.0,
+    "feeling": 1.0,
+    "quote": "Fully remote saves the most time, but I'd feel cut off and easier to replace.",
+    "what_changes": "Fully remote; no commute, no office presence at all"
+   }
+  },
+  "32": {
+   "S6b": {
+    "pay": 2.5,
+    "feeling": 1.0,
+    "quote": "One day at home saves me an hour of commuting and gives me a quieter day to prepare lessons.",
+    "what_changes": "One commute-free day a week, four days onsite"
+   },
+   "S6c": {
+    "pay": 5.0,
+    "feeling": 1.0,
+    "quote": "Two days at home would give me real time back and I'd work better on my course material.",
+    "what_changes": "Two days at home, three onsite"
+   },
+   "S6d": {
+    "pay": 7.0,
+    "feeling": 2,
+    "quote": "Three days at home is a clear improvement, with much less commuting and more rest.",
+    "what_changes": "Three days at home, two onsite"
+   },
+   "S6e": {
+    "pay": 8.0,
+    "feeling": 2,
+    "quote": "Mostly working from home suits me, and one day in the office is enough to stay connected.",
+    "what_changes": "Four days at home, one onsite"
+   },
+   "S6f": {
+    "pay": 8.0,
+    "feeling": 2,
+    "quote": "Fully remote saves a lot of time, though I'd miss some team contact and worry a bit about being overlooked.",
+    "what_changes": "Fully remote, no office, no commute"
+   }
+  },
+  "40": {
+   "S6b": {
+    "pay": 5.0,
+    "feeling": 1.0,
+    "quote": "One day at home helps a bit, I can see my parent and sleep longer, but it's still mostly the same grind.",
+    "what_changes": "One commute-free day weekly, saving 160 minutes and some costs."
+   },
+   "S6c": {
+    "pay": 9.0,
+    "feeling": 1.0,
+    "quote": "Two days at home really lightens the week and makes caring for my parent far easier.",
+    "what_changes": "Two days at home, three in office; save 320 minutes weekly."
+   },
+   "S6d": {
+    "pay": 13.0,
+    "feeling": 2,
+    "quote": "Three days at home is a big change, I'd get hours back and be less exhausted.",
+    "what_changes": "Three days home, only two commutes; much more time back."
+   },
+   "S6e": {
+    "pay": 16.0,
+    "feeling": 2,
+    "quote": "Only one commute a week would be wonderful, it's like getting a real raise.",
+    "what_changes": "Four days home, one office day; commuting nearly gone."
+   },
+   "S6f": {
+    "pay": 17.0,
+    "feeling": 2,
+    "quote": "No commute at all is the best for my family and sleep, though I'd miss some office contact.",
+    "what_changes": "No commute at all; fully home, 160 minutes daily regained."
+   }
+  },
+  "6": {
+   "S6b": {
+    "pay": 2.5,
+    "feeling": 1.0,
+    "quote": "One day at home is nice, I'd get some focused work done and save an hour of travel.",
+    "what_changes": "One commute-free day weekly; four days onsite."
+   },
+   "S6c": {
+    "pay": 4.5,
+    "feeling": 1.0,
+    "quote": "Two days at home would make my week noticeably easier without hurting my work.",
+    "what_changes": "Two days at home, three in office; saves about 1.5 hours weekly."
+   },
+   "S6d": {
+    "pay": 6.0,
+    "feeling": 1.0,
+    "quote": "Three days at home is a real perk, though I'd still want enough office time to stay visible.",
+    "what_changes": "Three days at home, only two in the office."
+   },
+   "S6e": {
+    "pay": 6.5,
+    "feeling": 1.0,
+    "quote": "Mostly home is great, I just worry a little about collaboration and being seen.",
+    "what_changes": "Four days at home, one office day weekly."
+   },
+   "S6f": {
+    "pay": 5.0,
+    "feeling": 1.0,
+    "quote": "Fully remote saves time, but I'd miss the team and worry about my visibility.",
+    "what_changes": "Fully remote; no commute, no office presence at all."
+   }
+  },
+  "11": {
+   "S6b": {
+    "pay": 1.5,
+    "feeling": 0.5,
+    "quote": "One day at home is nice, saves a little time, but it hardly changes my week.",
+    "what_changes": "One commute-free day a week, otherwise same office routine"
+   },
+   "S6c": {
+    "pay": 3.0,
+    "feeling": 1.0,
+    "quote": "Two days at home gives me some breathing room and I still see the team.",
+    "what_changes": "Two home days, three office days weekly"
+   },
+   "S6d": {
+    "pay": 4.0,
+    "feeling": 1.0,
+    "quote": "Mostly home with a couple of office days sounds like a good balance.",
+    "what_changes": "Three home days, two office days weekly"
+   },
+   "S6e": {
+    "pay": 4.0,
+    "feeling": 1.0,
+    "quote": "Nice to be home most days, though I'd miss some of the quick chats in person.",
+    "what_changes": "Four home days, one office day weekly"
+   },
+   "S6f": {
+    "pay": 2.0,
+    "feeling": 0.5,
+    "quote": "The commute is short anyway, and being out of sight worries me a bit for promotion.",
+    "what_changes": "Fully remote, no office, no commute, less visibility"
+   }
+  },
+  "5": {
+   "S6b": {
+    "pay": 4.0,
+    "feeling": 1.0,
+    "quote": "One day at home gives me back three hours and a bit of breathing room, which is nice.",
+    "what_changes": "One fewer commute day: saves about 3 hours of travel weekly"
+   },
+   "S6c": {
+    "pay": 8.0,
+    "feeling": 1.0,
+    "quote": "Two days at home really changes my week, I'd sleep more and actually cook.",
+    "what_changes": "Two fewer commute days: about 6 hours back weekly"
+   },
+   "S6d": {
+    "pay": 11.0,
+    "feeling": 2,
+    "quote": "Only two days of that long commute would feel like a real improvement in my life.",
+    "what_changes": "Three days at home, only two commute days"
+   },
+   "S6e": {
+    "pay": 13.0,
+    "feeling": 2,
+    "quote": "Going in once a week is plenty, I'd get nearly all my time back.",
+    "what_changes": "Four days at home, one office day weekly"
+   },
+   "S6f": {
+    "pay": 14.0,
+    "feeling": 2,
+    "quote": "No commute at all is wonderful, though living alone I might miss seeing people a bit.",
+    "what_changes": "Fully remote, no commute, about 15 hours saved weekly"
+   }
+  },
+  "35": {
+   "S6b": {
+    "pay": 2.0,
+    "feeling": 1.0,
+    "quote": "One day at home helps with my kid, even though my commute is short.",
+    "what_changes": "One fewer office day; save 30 minutes commuting, more toddler time"
+   },
+   "S6c": {
+    "pay": 4.0,
+    "feeling": 1.0,
+    "quote": "Two days at home would make childcare and chores much easier to manage.",
+    "what_changes": "Two home days, three office days weekly"
+   },
+   "S6d": {
+    "pay": 5.0,
+    "feeling": 1.0,
+    "quote": "Mostly home is good, though I'd still want enough face time with the team for sales.",
+    "what_changes": "Three home days, only two office days weekly"
+   },
+   "S6e": {
+    "pay": 5.0,
+    "feeling": 1.0,
+    "quote": "Nearly all home is nice with the toddler, but I might miss out on leads and coaching.",
+    "what_changes": "Four home days, one office day weekly"
+   },
+   "S6f": {
+    "pay": 3.0,
+    "feeling": 1.0,
+    "quote": "Fully home saves time, but with a toddler around it's hard to focus and I'd feel isolated.",
+    "what_changes": "Fully remote, no office; blurred work-home boundaries with toddler"
+   }
+  }
+ },
+ "expected": 48
+}

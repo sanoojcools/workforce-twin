@@ -1,0 +1,348 @@
+{
+ "twin": "old",
+ "case": "fourday_uk",
+ "seed": 8,
+ "model": "claude-sonnet-5-5",
+ "effort": "low",
+ "via": "batch",
+ "version": "v2",
+ "answers": {
+  "27": {
+   "base": 20.0,
+   "policy": 10.0,
+   "feeling": 2,
+   "quote": "A day back every week with a 60-minute commute each way is a big deal, and I'm not turning down the same pay for fewer hours. The 'keep output the same' bit might mean a squeeze on testing, but I'm happy to give it a go.",
+   "top_factor": "Extra day off, no commute"
+  },
+  "14": {
+   "base": 15.0,
+   "policy": 8.0,
+   "feeling": 1.0,
+   "quote": "Honestly, a day back every week with the same pay is great, and I'm not going to turn it down. I just hope 'keep output the same' doesn't mean cramming five days of work into four, because then it's a trial I'll quietly resent.",
+   "top_factor": "Extra day off, same pay"
+  },
+  "25": {
+   "base": 20.0,
+   "policy": 9.0,
+   "feeling": 2,
+   "quote": "A day off every week with the same pay is brilliant, that's a whole commute I don't have to do and I get more time with my kid. Only worry is cramming the same work into four days, but I'm not complaining.",
+   "top_factor": "Extra day off, same pay"
+  },
+  "9": {
+   "base": 15.0,
+   "policy": 6.0,
+   "feeling": 2,
+   "quote": "Honestly, a day back with my kid and no 83-minute commute each way is huge for me. I'm a bit nervous about cramming the same output into four days, but I'm not complaining.",
+   "top_factor": "Extra day, no commute"
+  },
+  "46": {
+   "base": 8.0,
+   "policy": 5.0,
+   "feeling": 1.0,
+   "quote": "Nice perk, no complaints, though as finance manager I'm wary that month-end and audit deadlines won't shrink just because we're off on Fridays. If it works, great; if it quietly turns into the same work in fewer hours, I'll be less keen.",
+   "top_factor": "Extra day off, workload worry"
+  },
+  "36": {
+   "base": 14.0,
+   "policy": 7.0,
+   "feeling": 1.0,
+   "quote": "Honestly, a day back with my toddler at no pay cut is great, and I'm not going to complain. I just worry that 'same output' means I'll be cramming five days of work into four, and I'm the one they lean on.",
+   "top_factor": "Extra day with toddler"
+  },
+  "18": {
+   "base": 12.0,
+   "policy": 6.0,
+   "feeling": 1.0,
+   "quote": "Honestly, a day back with no commute and no pay cut is a big win for me, 65 minutes each way adds up. I'm a bit wary of keeping output the same as a director, because I'll probably end up squeezing five days of work into four, but I'm happy to give it a go.",
+   "top_factor": "Day less commuting, same pay"
+  },
+  "40": {
+   "base": 12.0,
+   "policy": 5.0,
+   "feeling": 2,
+   "quote": "Honestly, a day back with my kid and no 3-hour round trip that day is huge for me. I'm a bit wary about squeezing the same output into fewer hours, but I'm not complaining, and I'm definitely less likely to be looking around.",
+   "top_factor": "Extra day, less commuting"
+  },
+  "32": {
+   "base": 15.0,
+   "policy": 6.0,
+   "feeling": 2,
+   "quote": "Honestly, a day back with my kid and no 3-hour round trip on that day is huge. I'll happily keep the output up if it means I'm not wiped out, and it makes me a lot less likely to start looking elsewhere.",
+   "top_factor": "Day back, no commute"
+  },
+  "17": {
+   "base": 10.0,
+   "policy": 5.0,
+   "feeling": 1.0,
+   "quote": "A day back each week with no pay cut is brilliant for me, with the school run and that commute. I'm a bit wary about keeping output the same as a manager, but I'll give it a proper go.",
+   "top_factor": "Extra day off, no pay cut"
+  },
+  "21": {
+   "base": 10.0,
+   "policy": 5.0,
+   "feeling": 2,
+   "quote": "Honestly, a day a week back with the kids at no pay cut is brilliant, and I'll happily work smarter to make it work. I'm a bit wary about keeping the same output as a manager, but I'm not complaining.",
+   "top_factor": "Extra day with kids"
+  },
+  "23": {
+   "base": 8.0,
+   "policy": 4.0,
+   "feeling": 1.0,
+   "quote": "Honestly, a day back every week for the same pay is hard to complain about, though I'll be the one figuring out how my team keeps campaigns on schedule with fewer hours. Let's see how the six months go.",
+   "top_factor": "Extra day off, same pay"
+  },
+  "0": {
+   "base": 15.0,
+   "policy": 6.0,
+   "feeling": 2,
+   "quote": "Honestly, an extra day with my little one and one less 128-minute commute day a week is huge for me. I'm a bit nervous about keeping output the same, but I'll make it work, and it makes me much less likely to go looking elsewhere.",
+   "top_factor": "Extra day with toddler"
+  },
+  "34": {
+   "base": 15.0,
+   "policy": 7.0,
+   "feeling": 2,
+   "quote": "Honestly this is brilliant, I lose nearly three hours a day to commuting so a day back is huge. I'll happily make sure my output holds up, and it makes me less tempted to look elsewhere.",
+   "top_factor": "Day back from commuting"
+  },
+  "11": {
+   "base": 15.0,
+   "policy": 6.0,
+   "feeling": 2,
+   "quote": "Honestly, a day back with no pay cut is huge when you spend nearly three hours commuting every day. I'll be watching how they measure output, but I'm not going anywhere if this sticks.",
+   "top_factor": "Day off, less commuting"
+  },
+  "30": {
+   "base": 15.0,
+   "policy": 8.0,
+   "feeling": 2,
+   "quote": "A day off every week for the same pay is a no-brainer, I'm not complaining. I just hope the output target doesn't mean cramming five days into four, especially around month-end.",
+   "top_factor": "Extra day off, same pay"
+  },
+  "22": {
+   "base": 12.0,
+   "policy": 7.0,
+   "feeling": 1.0,
+   "quote": "A day back each week for the same pay is hard to argue with, and I live alone so I'll happily use it. My worry is keeping output flat with the same headcount, because as a manager that falls on me to sort out. I'll try it, though.",
+   "top_factor": "Extra day off, same pay"
+  },
+  "29": {
+   "base": 15.0,
+   "policy": 8.0,
+   "feeling": 2,
+   "quote": "Honestly, a day off every week with the same pay is brilliant, especially with a kid in primary school. I'll just have to be sharp about getting the same output done in less time, but I'm happy to try.",
+   "top_factor": "Extra day with my kid"
+  },
+  "3": {
+   "base": 30.0,
+   "policy": 15.0,
+   "feeling": 2,
+   "quote": "Honestly this is brilliant for me. I'm spending over three hours a day commuting, so losing a whole day of that is like getting my life back, and I'm fine squeezing the work into four days. It makes me a lot more likely to stay.",
+   "top_factor": "One less long commute"
+  },
+  "15": {
+   "base": 12.0,
+   "policy": 7.0,
+   "feeling": 1.0,
+   "quote": "A day off a week for the same pay is lovely, and I'm not going to complain. I'm just wondering how we hold output steady without cramming five days into four, because that's where the stress will show up.",
+   "top_factor": "Extra day off, output pressure"
+  },
+  "24": {
+   "base": 15.0,
+   "policy": 6.0,
+   "feeling": 2,
+   "quote": "A day back with my kid and no commute for a day, for the same money? Brilliant. I'll just have to be sharp about getting the work done in four days, but I'm happy with that trade.",
+   "top_factor": "Extra day, no commute"
+  },
+  "42": {
+   "base": 12.0,
+   "policy": 5.0,
+   "feeling": 2,
+   "quote": "A day back every week with no pay cut and no 59-minute commute on it? Brilliant. I'll make sure my team hits the numbers, because I don't want this trial to fail on my watch.",
+   "top_factor": "Extra day off, no pay cut"
+  },
+  "47": {
+   "base": 8.0,
+   "policy": 5.0,
+   "feeling": 1.0,
+   "quote": "Same pay for a day less is hard to complain about, though as ops director I'll be the one making sure output holds up and the rota works. Let's see how the six months go, but I'm happy to give it a proper go.",
+   "top_factor": "Free day, but output pressure"
+  },
+  "33": {
+   "base": 15.0,
+   "policy": 6.0,
+   "feeling": 2,
+   "quote": "Honestly, a day back with my kid and no 3-hour round trip on that day is huge. I'll happily make the output work, though I'll be watching that it doesn't just turn into the same workload crammed into four days.",
+   "top_factor": "Day off, less commuting"
+  },
+  "2": {
+   "base": 22.0,
+   "policy": 10.0,
+   "feeling": 2,
+   "quote": "Honestly, brilliant. I lose a whole day of that 57-minute-each-way commute and keep my pay, so I'm not going anywhere soon. I just hope 'same output' doesn't quietly turn into us cramming five days of work into four.",
+   "top_factor": "Extra day off, same pay"
+  },
+  "37": {
+   "base": 12.0,
+   "policy": 5.0,
+   "feeling": 2,
+   "quote": "Honestly, a day a week with my toddler and no pay cut is brilliant, and it takes some pressure off our childcare juggling. I'm a bit wary about keeping output the same in fewer hours, but I'll happily give it a go.",
+   "top_factor": "Extra day with toddler"
+  },
+  "8": {
+   "base": 18.0,
+   "policy": 7.0,
+   "feeling": 2,
+   "quote": "Honestly, a day back with no pay cut is huge with a 76-minute commute each way and a kid at primary school. I'm a bit nervous about cramming the same output into four days, but I'm not complaining.",
+   "top_factor": "Extra day saves commute, childcare"
+  },
+  "45": {
+   "base": 8.0,
+   "policy": 4.0,
+   "feeling": 1.0,
+   "quote": "A day back each week would make a real difference with Dad at home, and I'm not going to complain about it. I'm a bit wary about keeping output the same with fewer hours, because as a manager that pressure lands on me, but I'd rather try it than not.",
+   "top_factor": "Extra day for caring"
+  },
+  "7": {
+   "base": 15.0,
+   "policy": 8.0,
+   "feeling": 2,
+   "quote": "A day off every week with the same pay is brilliant, and I'm happy to try it. I just hope the workload doesn't get squeezed into four days, because month-end is already tight for us.",
+   "top_factor": "Extra day off, same pay"
+  },
+  "44": {
+   "base": 8.0,
+   "policy": 4.0,
+   "feeling": 1.0,
+   "quote": "Honestly, a day a week with the kids and no pay cut is hard to complain about. As ops director I'm the one who has to make the 'same output' promise stick, so I'll be watching that closely, but I'm up for giving it a go.",
+   "top_factor": "Extra day with kids"
+  },
+  "38": {
+   "base": 10.0,
+   "policy": 7.0,
+   "feeling": 1.0,
+   "quote": "Honestly, a day off a week for the same pay is hard to complain about. I just hope 'keep output the same' doesn't mean cramming five days of work into four, especially around month-end close.",
+   "top_factor": "Extra day off, same pay"
+  },
+  "5": {
+   "base": 12.0,
+   "policy": 6.0,
+   "feeling": 2,
+   "quote": "Honestly, an extra day off with the same pay is brilliant, especially with Mum at home and needing me around. I'll make sure my work gets done, but I'm a bit wary of the pressure to hit the same output in fewer hours, especially at month-end.",
+   "top_factor": "Extra day for caring"
+  },
+  "31": {
+   "base": 22.0,
+   "policy": 14.0,
+   "feeling": 1.0,
+   "quote": "Honestly, a day off every week for the same pay is great, though I'm a bit wary about hitting the same output in fewer hours, and what happens if the trial ends. I'm new here so I'll just see how it goes.",
+   "top_factor": "Free day, same pay"
+  },
+  "13": {
+   "base": 12.0,
+   "policy": 6.0,
+   "feeling": 1.0,
+   "quote": "A day back each week is brilliant with Mum at home, and I'm not going to complain about the same pay. I'm just wary about being asked to deliver the same output in fewer hours, because in engineering that usually means the work gets squeezed into four longer days.",
+   "top_factor": "Extra day for caring"
+  },
+  "43": {
+   "base": 8.0,
+   "policy": 4.0,
+   "feeling": 1.0,
+   "quote": "A day back with no pay cut and I lose a 150-minute commute on it, so I'm not complaining. The catch is keeping output the same, and as a manager I'll be the one making that work, but I'll give it a go.",
+   "top_factor": "Extra day off, less commuting"
+  },
+  "28": {
+   "base": 15.0,
+   "policy": 8.0,
+   "feeling": 2,
+   "quote": "Honestly, a day extra with the kids and no pay cut is a no-brainer. I'll just need to be sharp about how I use my time to keep output up, but that's fine by me.",
+   "top_factor": "Extra day with kids"
+  },
+  "19": {
+   "base": 12.0,
+   "policy": 6.0,
+   "feeling": 2,
+   "quote": "A day back with no pay cut, and I'm spending over two hours a day on the commute anyway, so I'm thrilled. As a finance manager I'll want to see how we keep output level, especially at month-end, but I'm happy to make it work.",
+   "top_factor": "Extra day off, no pay cut"
+  },
+  "12": {
+   "base": 12.0,
+   "policy": 6.0,
+   "feeling": 1.0,
+   "quote": "Honestly, a day back for me and Mum's appointments is brilliant, but I'm a bit wary about keeping the same output with my team in 32 hours. If it works, I'm not going anywhere.",
+   "top_factor": "Extra day for caring"
+  },
+  "26": {
+   "base": 25.0,
+   "policy": 12.0,
+   "feeling": 2,
+   "quote": "Honestly, a day back every week with no pay cut is brilliant, especially with my 86-minute commute each way. Sure, we've got to keep output up, but I'll take that deal in a heartbeat.",
+   "top_factor": "Extra day saves commute"
+  },
+  "1": {
+   "base": 25.0,
+   "policy": 10.0,
+   "feeling": 2,
+   "quote": "Honestly, this is huge for me. One fewer day of a 98-minute each way commute and more time with my parent at home, and I still get paid the same. I'll work hard to keep output up, because I don't want to lose this.",
+   "top_factor": "Fewer commute days, more home time"
+  },
+  "39": {
+   "base": 12.0,
+   "policy": 6.0,
+   "feeling": 1.0,
+   "quote": "Honestly, a day off a week for the same pay is hard to complain about, though I'm a bit wary about keeping output the same without some work being dropped. Let's see how the trial goes and make sure we agree what we're actually stopping doing.",
+   "top_factor": "Extra day off, same pay"
+  },
+  "6": {
+   "base": 15.0,
+   "policy": 8.0,
+   "feeling": 2,
+   "quote": "Honestly, a day off every week for the same pay is brilliant. I'm a bit wary about squeezing the same month-end work into fewer days, but I'm not complaining.",
+   "top_factor": "Extra day off, same pay"
+  },
+  "41": {
+   "base": 12.0,
+   "policy": 6.0,
+   "feeling": 1.0,
+   "quote": "A day less of that 90-minute each-way commute and more time with Dad is a big deal for me. As ops director I'm a bit wary about how we hold output steady and who ends up covering the gaps, but I'd rather be the one working out the logistics than not get the day at all.",
+   "top_factor": "Day back from commute"
+  },
+  "4": {
+   "base": 12.0,
+   "policy": 6.0,
+   "feeling": 2,
+   "quote": "Honestly, a day back with the kids at no pay cut is brilliant, and it saves me a commute too. I just hope the workload doesn't get squeezed into four days, especially around month-end.",
+   "top_factor": "Extra day with kids"
+  },
+  "20": {
+   "base": 10.0,
+   "policy": 5.0,
+   "feeling": 1.0,
+   "quote": "Honestly, a day back with my little one for no pay cut is brilliant, and I'll make it work. I just worry about fitting the same output into fewer hours, and what happens if the trial gets pulled.",
+   "top_factor": "Extra day with toddler"
+  },
+  "10": {
+   "base": 15.0,
+   "policy": 7.0,
+   "feeling": 2,
+   "quote": "Honestly, a day back with no pay cut is brilliant, especially with that 67-minute commute each way. I'm a bit nervous about keeping output the same with my team, but I'm definitely up for giving it a go.",
+   "top_factor": "Extra day, no commute"
+  },
+  "16": {
+   "base": 12.0,
+   "policy": 6.0,
+   "feeling": 2,
+   "quote": "Honestly, an extra day without that 75-minute commute each way with a toddler at home is huge for me. I'm a bit wary about keeping output the same with my team, but I'm absolutely willing to make it work.",
+   "top_factor": "Day back, no commute"
+  },
+  "35": {
+   "base": 14.0,
+   "policy": 6.0,
+   "feeling": 2,
+   "quote": "Honestly, a day back with no pay cut is brilliant, especially with my commute, that's nearly three hours of my life saved every week. I'll just have to be smart about how we keep output up, but I'm not complaining.",
+   "top_factor": "Extra day saves commute"
+  }
+ },
+ "expected": 48
+}
